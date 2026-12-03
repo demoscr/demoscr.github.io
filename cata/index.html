@@ -3,79 +3,103 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Nails Studio by Cata · Moravia</title>
-<meta name="description" content="Uñas acrílicas, Gel X y esmalte semipermanente en Moravia.">
+<meta name="description" content="Acrílicas, Gel X, semipermanente, manicure y pedicure.">
+<meta name="theme-color" content="#effaf6">
+<meta property="og:title" content="Nails Studio by Cata"><meta property="og:description" content="Acrílicas, Gel X, semipermanente, manicure y pedicure.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23ff4e17%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%3ENS%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pangolin:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pangolin&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#effaf6;--fg:#0f3d33;--ac:#e76f51}
+:root{--bg:#effaf6;--fg:#0f3d33;--ac:#ff4e17;--on:#ffffff;--soft:color-mix(in srgb,#ff4e17 14%,#effaf6);--line:color-mix(in srgb,#0f3d33 18%,transparent);--fh:"Pangolin";--fb:"Pangolin"}
+
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--fg);font:17px/1.55 "Pangolin",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,.marca{font-family:"Pangolin",serif;font-weight:400;line-height:1.02}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.marca{font-size:1.35rem;letter-spacing:.02em}
-header a.tel{text-decoration:none;font-weight:600;border-bottom:2px solid var(--ac)}
-.hero{padding:44px 0 56px}
-.zona{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;opacity:.75}
-.hero h1{font-size:clamp(2.7rem,11vw,6.2rem);margin:14px 0 18px;max-width:12ch}
-.hero p{max-width:34ch;font-size:1.1rem;opacity:.9}
-.franja{height:14px;background:radial-gradient(circle at 20% 30%, var(--ac) 0 3px, transparent 4px) 0 0/34px 34px}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ac);color:var(--bg);font-weight:700;text-decoration:none;padding:15px 22px;border-radius:999px;margin-top:26px;border:0;font:inherit;font-weight:700;cursor:pointer}
-.btn svg{width:20px;height:20px}
-section{padding:52px 0;border-top:1px solid color-mix(in srgb,var(--fg) 14%,transparent)}
-h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:12px}
-.sub{opacity:.8;max-width:42ch;margin-bottom:22px}
-form{display:grid;gap:14px;max-width:520px}
-label span{display:block;font-size:.85rem;opacity:.75;margin-bottom:5px}
-select,input{width:100%;font:inherit;padding:13px 14px;border-radius:10px;border:1.5px solid color-mix(in srgb,var(--fg) 30%,transparent);background:color-mix(in srgb,var(--bg) 88%,var(--fg));color:var(--fg)}
-.serv ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.serv li{border:1.5px solid var(--ac);padding:9px 16px;border-radius:999px}
-.donde{display:grid;gap:26px}
-@media(min-width:800px){.donde{grid-template-columns:1fr 1.3fr}}
-.dato{margin-bottom:14px}.dato b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ac)}
-iframe{width:100%;height:320px;border:0;border-radius:14px;filter:saturate(.85)}
-footer{padding:30px 0 110px;font-size:.9rem;opacity:.8}
-.muestra{position:fixed;left:0;right:0;bottom:0;background:var(--fg);color:var(--bg);font-size:.82rem;text-align:center;padding:8px 70px 8px 12px}
-.flota{position:fixed;right:16px;bottom:44px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.tit{font-family:var(--fh),serif;font-weight:400;line-height:1.04;letter-spacing:-.005em}
+.ilu{display:block;width:100%;height:auto}
+.ilu .a{fill:var(--ac)}.ilu .f{fill:var(--fg)}.ilu .b{fill:var(--bg)}.ilu .s{fill:var(--soft)}
+.ilu .l{stroke:var(--fg)}.ilu .la{stroke:var(--ac)}.ilu .lb{stroke:var(--bg)}.ilu .la2{stroke:var(--fg);opacity:.25}.ilu .la2fill{fill:var(--fg);opacity:.7}
+header .w{gap:12px}header a{white-space:nowrap;flex:none}.marca{min-width:0;overflow-wrap:anywhere}
+@media(max-width:420px){.marca{font-size:1.05rem!important}}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:0;padding:15px 22px;background:var(--ac);color:var(--on)}
+.btn svg,.btn2 svg{width:20px;height:20px;flex:none}
+.btn2{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;padding:13px 18px;border:2px solid currentColor}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.sellos{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem}
+.sellos span{display:inline-flex;align-items:center;gap:7px}
+.sellos svg{width:16px;height:16px;color:var(--ac);flex:none}
+.pasos{display:grid;gap:14px;counter-reset:p;padding:0;list-style:none}
+@media(min-width:760px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.pasos li{counter-increment:p;position:relative;padding-left:46px}
+.pasos li::before{content:counter(p);position:absolute;left:0;top:-2px;width:32px;height:32px;display:grid;place-items:center;font-weight:800;background:var(--fg);color:var(--bg);border-radius:50%}
+form{display:grid;gap:14px}
+label span{display:block;font-size:.84rem;font-weight:600;opacity:.8;margin-bottom:5px}
+select,input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);border-radius:var(--r)}
+.donde{display:grid;gap:24px;align-items:start}
+@media(min-width:820px){.donde{grid-template-columns:1fr 1.25fr}}
+.ref{font-family:var(--fh),serif;font-size:clamp(1.7rem,5.5vw,2.6rem);line-height:1.1}
+.dato{margin-top:16px}.dato b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ac)}
+iframe{width:100%;height:320px;border:0;border-radius:var(--r);filter:saturate(.8)}
+section{padding:56px 0}
+h2.tit{font-size:clamp(2rem,7vw,3.3rem);margin-bottom:18px}
+.sub{opacity:.82;max-width:46ch;margin-bottom:22px}
+footer{padding:28px 0 110px;font-size:.9rem;border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.flota{position:fixed;right:16px;bottom:48px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.28);z-index:4}
 .flota svg{width:30px;height:30px;fill:#fff}
+.muestra{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--fg);color:var(--bg);font-size:.8rem;text-align:center;padding:8px 80px 8px 12px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:var(--r)}
+.gnota{opacity:.8;margin:-6px 0 18px}
+.rs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.rs figure{margin:0;padding:18px;border:1.5px solid var(--line);border-radius:var(--r)}
+.rs blockquote{margin:0 0 10px;font-size:1.05rem}.rs figcaption{font-size:.85rem;opacity:.8}.rs figcaption span{color:var(--ac);font-weight:700}
+
+:root{--r:18px}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-block:18px}
+.marca{font-family:var(--fh);font-size:1.6rem;line-height:1.1}
+header a{font-size:.95rem;text-decoration:none;border-bottom:1px solid var(--ac)}
+.hero{display:grid;gap:30px;padding:30px 0 56px;align-items:end}
+@media(min-width:820px){.hero{grid-template-columns:1fr 1fr}.hero.v1 .arco{order:-1}}
+.kick{font-size:.82rem;letter-spacing:.24em;text-transform:uppercase;opacity:.75}
+.hero h1{font-size:clamp(2.5rem,9vw,5rem);margin:12px 0 16px}
+.hero p.lead{font-size:1.1rem;max-width:36ch;opacity:.88}
+.arco{background:var(--soft);border-radius:999px 999px 24px 24px;padding:46px 34px 26px;max-width:360px;width:100%;justify-self:center}
+.btn{border-radius:999px}.btn2{border-radius:999px;border-width:1.5px}
+.sellos{margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
+.swatch{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.swatch div{background:var(--soft);border-radius:var(--r);padding:16px;display:flex;flex-direction:column;gap:12px;font-weight:600}
+.swatch i{display:block;width:44px;height:44px;border-radius:50%;background:var(--c);box-shadow:inset -6px -6px 0 rgba(0,0,0,.12)}
+.cita{background:var(--soft);border-radius:28px;padding:28px 24px;max-width:600px}
+.cita form{margin-top:8px}
+.pasos li::before{background:var(--ac);color:var(--on)}
+
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><span class="marca">Nails Studio by Cata</span><a class="tel" href="tel:+50671045834">7104-5834</a></header>
-<div class="hero">
-<p class="zona">Moravia</p>
-<h1>Acrílicas, Gel X y semipermanente en Moravia</h1>
-<p>Uñas acrílicas, Gel X y esmalte semipermanente en Moravia.</p>
-<a class="btn" href="https://wa.me/50671045834?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Escríbanos por WhatsApp</a>
-</div>
-</div>
-<div class="franja"></div>
-<div class="wrap">
-<section class="serv"><h2>Lo que hacemos</h2><ul><li>Acrílicas</li><li>Gel X</li><li>Esmalte semipermanente</li></ul></section>
-<section>
-<h2>Elija su diseño</h2>
-<p class="sub">Cuéntenos qué quiere y mande la foto del diseño por WhatsApp.</p>
-<form id="f"><label><span>¿Qué se quiere hacer?</span><select data-i="0"><option>Acrílicas</option><option>Gel X</option><option>Esmalte semipermanente</option></select></label><label><span>¿Para cuándo?</span><select data-i="1"><option>Esta semana</option><option>Para una fecha especial</option><option>Para diciembre</option></select></label><label><span>¿Tiene foto del diseño?</span><select data-i="2"><option>Sí, se la mando</option><option>No, quiero ideas</option></select></label><button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar por WhatsApp</button></form>
-</section>
-<section class="donde">
-<div>
-<h2>Dónde estamos</h2>
-<p class="dato"><b>Dirección</b>Moravia, San José</p>
+<header><div class="w"><span class="marca">Nails Studio by Cata</span><a href="tel:+50671045834">7104-5834</a></div></header>
+<main>
+<div class="w"><div class="hero v0"><div><p class="kick">Moravia</p><h1 class="tit">Nails Studio by Cata, en Moravia</h1><p class="lead">Acrílicas, Gel X, semipermanente, manicure y pedicure.</p><div class="acc"><a class="btn" href="https://wa.me/50671045834?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Escríbanos por WhatsApp</a><a class="btn2" href="tel:+50671045834"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>7104-5834</a></div><div class="sellos"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Moravia</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Citas por WhatsApp</span></div></div><div class="arco"><svg class="ilu" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="176" rx="70" ry="8" class="s"/>
+<rect x="58" y="34" width="34" height="58" rx="5" class="f"/><rect x="52" y="88" width="46" height="12" rx="3" class="f"/>
+<path d="M46 104 h58 q8 0 8 9 v50 q0 13 -13 13 h-48 q-13 0 -13 -13 v-50 q0 -9 8 -9z" class="a"/>
+<path d="M50 116 q0 -6 6 -6 h6 v54 h-6 q-6 0 -6 -6z" class="b" opacity=".35"/>
+<rect x="126" y="70" width="22" height="40" rx="4" class="f"/><rect x="122" y="106" width="30" height="9" rx="2" class="f"/>
+<path d="M118 118 h38 q6 0 6 6 v40 q0 10 -10 10 h-30 q-10 0 -10 -10 v-40 q0 -6 6 -6z" class="s"/>
+<path d="M150 40 q14 -6 18 8 q-12 -2 -18 -8z" class="a"/><circle cx="36" cy="60" r="4" class="a"/><circle cx="170" cy="96" r="3" class="f"/></svg></div></div></div>
+<section><div class='w'><h2 class='tit'>Servicios</h2><div class='swatch'><div><i style="--c:color-mix(in srgb,var(--ac) 80%,var(--fg))"></i>Uñas acrílicas</div><div><i style="--c:color-mix(in srgb,var(--ac) 55%,var(--fg))"></i>Gel X</div><div><i style="--c:color-mix(in srgb,var(--ac) 100%,var(--fg))"></i>Esmaltado semipermanente</div><div><i style="--c:color-mix(in srgb,var(--ac) 35%,var(--fg))"></i>Manicure</div><div><i style="--c:color-mix(in srgb,var(--ac) 68%,var(--fg))"></i>Pedicure</div></div></div></section><section><div class="w duo"><div><h2 class="tit">Cómo sacar su cita</h2><ol class="pasos" style="grid-template-columns:1fr"><li>Escoja lo que se quiere hacer.</li><li>Mande por WhatsApp la foto del diseño que le gustó.</li><li>Le confirman el día y la hora.</li></ol></div><div class="cita"><h2 class="tit" style="font-size:clamp(1.8rem,5vw,2.5rem)">Elija su diseño</h2><p class="sub">Cuéntenos qué quiere y mande la foto del diseño por WhatsApp.</p><form id="f"><label><span>¿Qué se quiere hacer?</span><select data-i="0"><option>Uñas acrílicas</option><option>Gel X</option><option>Esmaltado semipermanente</option><option>Manicure</option><option>Pedicure</option></select></label><label><span>¿Para cuándo?</span><select data-i="1"><option>Esta semana</option><option>Para una fecha especial</option><option>Para diciembre</option></select></label><label><span>¿Tiene foto del diseño?</span><select data-i="2"><option>Sí, se la mando</option><option>No, quiero ideas</option></select></label><button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar por WhatsApp</button></form></div></div></section>
 
-<p class="dato"><b>WhatsApp</b><a href="https://wa.me/50671045834?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web">7104-5834</a></p>
-<p class="dato"><b>Facebook</b><a href="https://www.facebook.com/p/Nails-Studio-by-Cata-100070929440732/" rel="noopener">Ver nuestra página</a></p>
-</div>
-<iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Moravia%2C%20San%20Jos%C3%A9%2C%20Costa%20Rica&output=embed"></iframe>
-</section>
-<footer>© Nails Studio by Cata · Moravia</footer>
-</div>
-<a class="flota" href="https://wa.me/50671045834?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<section style="border-top:1px solid var(--line)"><div class="w donde"><div><h2 class="tit">Cómo llegar</h2><p class="ref">Moravia, San José</p><p class="dato"><b>WhatsApp</b><a href="https://wa.me/50671045834?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web">7104-5834</a></p><p class="dato"><b>Facebook</b><a href="https://www.facebook.com/p/Nails-Studio-by-Cata-100070929440732/" rel="noopener">Ver su página</a></p></div><iframe loading="lazy" title="Mapa de Nails Studio by Cata" src="https://www.google.com/maps?q=Moravia%2C%20San%20Jos%C3%A9%2C%20Costa%20Rica&output=embed"></iframe></div></section>
+</main>
+<footer><div class="w"><span>© Nails Studio by Cata</span><span>Moravia</span></div></footer>
+<a class="flota" href="https://wa.me/50671045834?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
 <div class="muestra">Página de muestra hecha para Nails Studio by Cata · Si le gusta, es suya</div>
 <script>
 document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
-var v=[].map.call(this.querySelectorAll('[data-i]'),function(x){return x.value.trim()||x.placeholder});
+var v=[].map.call(this.querySelectorAll('[data-i]'),function(x){return x.value.trim()||x.placeholder.replace(/^ej\. /,'')});
 var t="Hola, vengo de su p\u00e1gina web. Me interesa: {0}, {1}. {2}.".replace(/\{(\d)\}/g,function(_,i){return v[i].toLowerCase()});
 location.href='https://wa.me/50671045834?text='+encodeURIComponent(t);});
 </script>

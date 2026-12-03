@@ -3,79 +3,107 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Happy Food · Alajuelita</title>
-<meta name="description" content="Comida casera. Express gratis en Alajuelita y alrededores.">
+<meta name="description" content="Express gratis en Alajuelita y alrededores.">
+<meta name="theme-color" content="#fff6e5">
+<meta property="og:title" content="Happy Food"><meta property="og:description" content="Express gratis en Alajuelita y alrededores.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23E64A19%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%3EHF%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff6e5;--fg:#2d2a1f;--ac:#f28c28}
+:root{--bg:#fff6e5;--fg:#2d2a1f;--ac:#E64A19;--on:#ffffff;--soft:color-mix(in srgb,#E64A19 14%,#fff6e5);--line:color-mix(in srgb,#2d2a1f 18%,transparent);--fh:"Baloo 2";--fb:"Baloo 2"}
+
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--fg);font:17px/1.55 "Baloo 2",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,.marca{font-family:"Baloo 2",serif;font-weight:400;line-height:1.02}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.marca{font-size:1.35rem;letter-spacing:.02em}
-header a.tel{text-decoration:none;font-weight:600;border-bottom:2px solid var(--ac)}
-.hero{padding:44px 0 56px}
-.zona{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;opacity:.75}
-.hero h1{font-size:clamp(2.7rem,11vw,6.2rem);margin:14px 0 18px;max-width:12ch}
-.hero p{max-width:34ch;font-size:1.1rem;opacity:.9}
-.franja{height:14px;background:repeating-linear-gradient(90deg, var(--ac) 0 10px, transparent 10px 20px), repeating-linear-gradient(0deg, var(--ac) 0 10px, transparent 10px 20px)}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ac);color:var(--bg);font-weight:700;text-decoration:none;padding:15px 22px;border-radius:999px;margin-top:26px;border:0;font:inherit;font-weight:700;cursor:pointer}
-.btn svg{width:20px;height:20px}
-section{padding:52px 0;border-top:1px solid color-mix(in srgb,var(--fg) 14%,transparent)}
-h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:12px}
-.sub{opacity:.8;max-width:42ch;margin-bottom:22px}
-form{display:grid;gap:14px;max-width:520px}
-label span{display:block;font-size:.85rem;opacity:.75;margin-bottom:5px}
-select,input{width:100%;font:inherit;padding:13px 14px;border-radius:10px;border:1.5px solid color-mix(in srgb,var(--fg) 30%,transparent);background:color-mix(in srgb,var(--bg) 88%,var(--fg));color:var(--fg)}
-.serv ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.serv li{border:1.5px solid var(--ac);padding:9px 16px;border-radius:999px}
-.donde{display:grid;gap:26px}
-@media(min-width:800px){.donde{grid-template-columns:1fr 1.3fr}}
-.dato{margin-bottom:14px}.dato b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ac)}
-iframe{width:100%;height:320px;border:0;border-radius:14px;filter:saturate(.85)}
-footer{padding:30px 0 110px;font-size:.9rem;opacity:.8}
-.muestra{position:fixed;left:0;right:0;bottom:0;background:var(--fg);color:var(--bg);font-size:.82rem;text-align:center;padding:8px 70px 8px 12px}
-.flota{position:fixed;right:16px;bottom:44px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.tit{font-family:var(--fh),serif;font-weight:400;line-height:1.04;letter-spacing:-.005em}
+.ilu{display:block;width:100%;height:auto}
+.ilu .a{fill:var(--ac)}.ilu .f{fill:var(--fg)}.ilu .b{fill:var(--bg)}.ilu .s{fill:var(--soft)}
+.ilu .l{stroke:var(--fg)}.ilu .la{stroke:var(--ac)}.ilu .lb{stroke:var(--bg)}.ilu .la2{stroke:var(--fg);opacity:.25}.ilu .la2fill{fill:var(--fg);opacity:.7}
+header .w{gap:12px}header a{white-space:nowrap;flex:none}.marca{min-width:0;overflow-wrap:anywhere}
+@media(max-width:420px){.marca{font-size:1.05rem!important}}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:0;padding:15px 22px;background:var(--ac);color:var(--on)}
+.btn svg,.btn2 svg{width:20px;height:20px;flex:none}
+.btn2{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;padding:13px 18px;border:2px solid currentColor}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.sellos{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem}
+.sellos span{display:inline-flex;align-items:center;gap:7px}
+.sellos svg{width:16px;height:16px;color:var(--ac);flex:none}
+.pasos{display:grid;gap:14px;counter-reset:p;padding:0;list-style:none}
+@media(min-width:760px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.pasos li{counter-increment:p;position:relative;padding-left:46px}
+.pasos li::before{content:counter(p);position:absolute;left:0;top:-2px;width:32px;height:32px;display:grid;place-items:center;font-weight:800;background:var(--fg);color:var(--bg);border-radius:50%}
+form{display:grid;gap:14px}
+label span{display:block;font-size:.84rem;font-weight:600;opacity:.8;margin-bottom:5px}
+select,input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);border-radius:var(--r)}
+.donde{display:grid;gap:24px;align-items:start}
+@media(min-width:820px){.donde{grid-template-columns:1fr 1.25fr}}
+.ref{font-family:var(--fh),serif;font-size:clamp(1.7rem,5.5vw,2.6rem);line-height:1.1}
+.dato{margin-top:16px}.dato b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ac)}
+iframe{width:100%;height:320px;border:0;border-radius:var(--r);filter:saturate(.8)}
+section{padding:56px 0}
+h2.tit{font-size:clamp(2rem,7vw,3.3rem);margin-bottom:18px}
+.sub{opacity:.82;max-width:46ch;margin-bottom:22px}
+footer{padding:28px 0 110px;font-size:.9rem;border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.flota{position:fixed;right:16px;bottom:48px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.28);z-index:4}
 .flota svg{width:30px;height:30px;fill:#fff}
+.muestra{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--fg);color:var(--bg);font-size:.8rem;text-align:center;padding:8px 80px 8px 12px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:var(--r)}
+.gnota{opacity:.8;margin:-6px 0 18px}
+.rs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.rs figure{margin:0;padding:18px;border:1.5px solid var(--line);border-radius:var(--r)}
+.rs blockquote{margin:0 0 10px;font-size:1.05rem}.rs figcaption{font-size:.85rem;opacity:.8}.rs figcaption span{color:var(--ac);font-weight:700}
+
+:root{--r:10px}
+body{background-image:radial-gradient(color-mix(in srgb,var(--fg) 7%,transparent) 1px,transparent 1.2px);background-size:22px 22px}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-block:16px;gap:12px}
+.marca{font-family:var(--fh);font-size:1.55rem;line-height:1.1}
+header a{font-weight:700;text-decoration:none;background:var(--soft);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.hero{display:grid;gap:26px;padding:32px 0 52px;align-items:center}
+@media(min-width:820px){.hero{grid-template-columns:1.1fr .9fr}.hero.v1 .plato{order:-1}}
+.kick{display:inline-block;font-size:.85rem;font-weight:700;background:var(--ac);color:var(--on);padding:4px 12px;border-radius:999px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(2.4rem,9vw,4.8rem);margin:16px 0}
+.hero h1 u{text-decoration:none;background:linear-gradient(transparent 62%,color-mix(in srgb,var(--ac) 45%,transparent) 62%)}
+.hero p.lead{font-size:1.1rem;max-width:38ch}
+.plato{width:min(340px,100%);aspect-ratio:1;justify-self:center;border-radius:50%;background:var(--soft);border:3px dotted var(--ac);display:grid;place-items:center;padding:14%}
+.btn{border-radius:12px;box-shadow:4px 4px 0 var(--fg)}
+.btn2{border-radius:12px}
+.carta{background:var(--bg);border:2px solid var(--fg);border-radius:var(--r);padding:26px 22px;max-width:640px;box-shadow:8px 8px 0 var(--soft)}
+.carta ul{list-style:none;padding:0}
+.carta li{display:flex;align-items:baseline;gap:10px;padding:9px 0;font-size:1.12rem;font-weight:600}
+.carta li::after{content:"";flex:1;order:1;border-bottom:2px dotted var(--line)}
+.carta li em{order:2;font-style:normal;font-weight:400;font-size:.9rem;opacity:.7}
+.comanda{background:var(--bg);border:1.5px solid var(--line);border-top:10px solid var(--ac);border-radius:0 0 var(--r) var(--r);padding:24px 22px;max-width:560px;
+ background-image:repeating-linear-gradient(var(--bg) 0 31px,color-mix(in srgb,var(--fg) 9%,transparent) 31px 32px)}
+.comanda .num{font-family:var(--fh);font-size:1.3rem;margin-bottom:4px}
+.duo{display:grid;gap:34px}@media(min-width:860px){.duo{grid-template-columns:1fr 1fr;align-items:start}}
+
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><span class="marca">Happy Food</span><a class="tel" href="tel:+50684002280">8400-2280</a></header>
-<div class="hero">
-<p class="zona">Alajuelita</p>
-<h1>Comida casera al alcance de todos</h1>
-<p>Comida casera. Express gratis en Alajuelita y alrededores.</p>
-<a class="btn" href="https://wa.me/50684002280?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Escríbanos por WhatsApp</a>
-</div>
-</div>
-<div class="franja"></div>
-<div class="wrap">
-<section class="serv"><h2>Lo que hacemos</h2><ul><li>Express gratis en Alajuelita y alrededores</li></ul></section>
-<section>
-<h2>Pedidos para diciembre</h2>
-<p class="sub">Aparte sus tamales y comida con tiempo. Cuéntenos y lo coordinamos por WhatsApp.</p>
-<form id="f"><label><span>¿Qué quiere pedir?</span><input data-i="0" placeholder="ej. 2 docenas de tamales"></label><label><span>¿Para qué fecha?</span><input data-i="1" placeholder="ej. 24 de diciembre"></label><label><span>¿Retira o con entrega?</span><select data-i="2"><option>Con entrega</option><option>Paso a recoger</option></select></label><button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar por WhatsApp</button></form>
-</section>
-<section class="donde">
-<div>
-<h2>Dónde estamos</h2>
-<p class="dato"><b>Dirección</b>Alajuelita, San José</p>
+<header><div class="w"><span class="marca">Happy Food</span><a href="tel:+50684002280">8400-2280</a></div></header>
+<main>
+<div class="w"><div class="hero v0"><div><p class="kick">Alajuelita</p><h1 class="tit"><u>Comida casera al alcance de todos</u></h1><p class="lead">Express gratis en Alajuelita y alrededores.</p><div class="acc"><a class="btn" href="https://wa.me/50684002280?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Escríbanos por WhatsApp</a><a class="btn2" href="tel:+50684002280"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>8400-2280</a></div><div class="sellos" style="margin-top:22px"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Alajuelita</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Pedidos por WhatsApp</span></div></div><div class="plato"><svg class="ilu" viewBox="0 0 200 200" aria-hidden="true">
+<ellipse cx="100" cy="178" rx="74" ry="8" class="s"/>
+<path d="M44 92 h112 v54 q0 26 -26 26 h-60 q-26 0 -26 -26z" class="a"/>
+<rect x="36" y="82" width="128" height="14" rx="7" class="f"/><rect x="22" y="104" width="24" height="10" rx="5" class="f"/><rect x="154" y="104" width="24" height="10" rx="5" class="f"/>
+<rect x="88" y="70" width="24" height="12" rx="5" class="f"/>
+<path d="M70 60 q-10 -14 0 -26 q10 -12 0 -24 M100 56 q-10 -14 0 -26 q10 -12 0 -24 M130 60 q-10 -14 0 -26 q10 -12 0 -24" fill="none" class="la" stroke-width="5" stroke-linecap="round"/>
+<path d="M58 120 h84" class="lb" stroke-width="4" stroke-linecap="round" opacity=".4"/></svg></div></div></div>
+<section><div class="w duo"><div class="carta"><h2 class="tit">Para pedir</h2><ul><li>Comida casera<em>por encargo</em></li><li>Express gratis en Alajuelita<em>por encargo</em></li></ul></div><div class="comanda"><p class="num">Pedido</p><h2 class="tit" style="font-size:clamp(1.8rem,5vw,2.5rem)">Pedidos para diciembre</h2><p class="sub">Aparte sus tamales y comida con tiempo. Cuéntenos y lo coordinamos por WhatsApp.</p><form id="f"><label><span>¿Qué quiere pedir?</span><input data-i="0" placeholder="ej. 2 docenas de tamales"></label><label><span>¿Para qué fecha?</span><input data-i="1" placeholder="ej. 24 de diciembre"></label><label><span>¿Retira o con entrega?</span><select data-i="2"><option>Con entrega</option><option>Paso a recoger</option></select></label><button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar pedido por WhatsApp</button></form></div></div></section><section style="padding-top:0"><div class="w"><h2 class="tit">Cómo pedir</h2><ol class="pasos"><li>Escriba qué quiere y cuánto.</li><li>Ponga para qué fecha.</li><li>Le confirman el pedido por WhatsApp.</li></ol></div></section>
 
-<p class="dato"><b>WhatsApp</b><a href="https://wa.me/50684002280?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web">8400-2280</a></p>
-<p class="dato"><b>Facebook</b><a href="https://www.facebook.com/Happyfood07/" rel="noopener">Ver nuestra página</a></p>
-</div>
-<iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Alajuelita%2C%20San%20Jos%C3%A9%2C%20Costa%20Rica&output=embed"></iframe>
-</section>
-<footer>© Happy Food · Alajuelita</footer>
-</div>
-<a class="flota" href="https://wa.me/50684002280?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<section style="border-top:1px solid var(--line)"><div class="w donde"><div><h2 class="tit">Cómo llegar</h2><p class="ref">Alajuelita, San José</p><p class="dato"><b>WhatsApp</b><a href="https://wa.me/50684002280?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web">8400-2280</a></p><p class="dato"><b>Facebook</b><a href="https://www.facebook.com/Happyfood07/" rel="noopener">Ver su página</a></p></div><iframe loading="lazy" title="Mapa de Happy Food" src="https://www.google.com/maps?q=Alajuelita%2C%20San%20Jos%C3%A9%2C%20Costa%20Rica&output=embed"></iframe></div></section>
+</main>
+<footer><div class="w"><span>© Happy Food</span><span>Alajuelita</span></div></footer>
+<a class="flota" href="https://wa.me/50684002280?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
 <div class="muestra">Página de muestra hecha para Happy Food · Si le gusta, es suya</div>
 <script>
 document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
-var v=[].map.call(this.querySelectorAll('[data-i]'),function(x){return x.value.trim()||x.placeholder});
+var v=[].map.call(this.querySelectorAll('[data-i]'),function(x){return x.value.trim()||x.placeholder.replace(/^ej\. /,'')});
 var t="Hola, vengo de su p\u00e1gina web. Quiero pedir {0} para el {1}. {2}.".replace(/\{(\d)\}/g,function(_,i){return v[i].toLowerCase()});
 location.href='https://wa.me/50684002280?text='+encodeURIComponent(t);});
 </script>

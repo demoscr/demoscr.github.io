@@ -3,79 +3,113 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Next Level Barber Shop · San Antonio de Desamparados</title>
-<meta name="description" content="Barbería y centro de belleza en San Antonio de Desamparados.">
+<meta name="description" content="Clientes que llevan años cortándose aquí, en San Antonio de Desamparados.">
+<meta name="theme-color" content="#f2f2ee">
+<meta property="og:title" content="Next Level Barber Shop"><meta property="og:description" content="Clientes que llevan años cortándose aquí, en San Antonio de Desamparados.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%232f6b3a%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%3ENL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black:wght@400;700&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f2f2ee;--fg:#141414;--ac:#2f6b3a}
+:root{--bg:#f2f2ee;--fg:#141414;--ac:#2f6b3a;--on:#ffffff;--soft:color-mix(in srgb,#2f6b3a 14%,#f2f2ee);--line:color-mix(in srgb,#141414 18%,transparent);--fh:"Archivo Black";--fb:"Archivo"}
+
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--fg);font:17px/1.55 "Archivo",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-h1,h2,.marca{font-family:"Archivo Black",serif;font-weight:400;line-height:1.02}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
-.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
-header{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
-.marca{font-size:1.35rem;letter-spacing:.02em}
-header a.tel{text-decoration:none;font-weight:600;border-bottom:2px solid var(--ac)}
-.hero{padding:44px 0 56px}
-.zona{text-transform:uppercase;letter-spacing:.18em;font-size:.78rem;opacity:.75}
-.hero h1{font-size:clamp(2.7rem,11vw,6.2rem);margin:14px 0 18px;max-width:12ch}
-.hero p{max-width:34ch;font-size:1.1rem;opacity:.9}
-.franja{height:14px;background:repeating-linear-gradient(135deg, var(--ac) 0 14px, var(--fg) 14px 28px, var(--bg) 28px 42px)}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ac);color:var(--bg);font-weight:700;text-decoration:none;padding:15px 22px;border-radius:999px;margin-top:26px;border:0;font:inherit;font-weight:700;cursor:pointer}
-.btn svg{width:20px;height:20px}
-section{padding:52px 0;border-top:1px solid color-mix(in srgb,var(--fg) 14%,transparent)}
-h2{font-size:clamp(2rem,7vw,3.2rem);margin-bottom:12px}
-.sub{opacity:.8;max-width:42ch;margin-bottom:22px}
-form{display:grid;gap:14px;max-width:520px}
-label span{display:block;font-size:.85rem;opacity:.75;margin-bottom:5px}
-select,input{width:100%;font:inherit;padding:13px 14px;border-radius:10px;border:1.5px solid color-mix(in srgb,var(--fg) 30%,transparent);background:color-mix(in srgb,var(--bg) 88%,var(--fg));color:var(--fg)}
-.serv ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:10px}
-.serv li{border:1.5px solid var(--ac);padding:9px 16px;border-radius:999px}
-.donde{display:grid;gap:26px}
-@media(min-width:800px){.donde{grid-template-columns:1fr 1.3fr}}
-.dato{margin-bottom:14px}.dato b{display:block;font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ac)}
-iframe{width:100%;height:320px;border:0;border-radius:14px;filter:saturate(.85)}
-footer{padding:30px 0 110px;font-size:.9rem;opacity:.8}
-.muestra{position:fixed;left:0;right:0;bottom:0;background:var(--fg);color:var(--bg);font-size:.82rem;text-align:center;padding:8px 70px 8px 12px}
-.flota{position:fixed;right:16px;bottom:44px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.3)}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.tit{font-family:var(--fh),serif;font-weight:400;line-height:1.04;letter-spacing:-.005em}
+.ilu{display:block;width:100%;height:auto}
+.ilu .a{fill:var(--ac)}.ilu .f{fill:var(--fg)}.ilu .b{fill:var(--bg)}.ilu .s{fill:var(--soft)}
+.ilu .l{stroke:var(--fg)}.ilu .la{stroke:var(--ac)}.ilu .lb{stroke:var(--bg)}.ilu .la2{stroke:var(--fg);opacity:.25}.ilu .la2fill{fill:var(--fg);opacity:.7}
+header .w{gap:12px}header a{white-space:nowrap;flex:none}.marca{min-width:0;overflow-wrap:anywhere}
+@media(max-width:420px){.marca{font-size:1.05rem!important}}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:0;padding:15px 22px;background:var(--ac);color:var(--on)}
+.btn svg,.btn2 svg{width:20px;height:20px;flex:none}
+.btn2{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;padding:13px 18px;border:2px solid currentColor}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.sellos{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem}
+.sellos span{display:inline-flex;align-items:center;gap:7px}
+.sellos svg{width:16px;height:16px;color:var(--ac);flex:none}
+.pasos{display:grid;gap:14px;counter-reset:p;padding:0;list-style:none}
+@media(min-width:760px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.pasos li{counter-increment:p;position:relative;padding-left:46px}
+.pasos li::before{content:counter(p);position:absolute;left:0;top:-2px;width:32px;height:32px;display:grid;place-items:center;font-weight:800;background:var(--fg);color:var(--bg);border-radius:50%}
+form{display:grid;gap:14px}
+label span{display:block;font-size:.84rem;font-weight:600;opacity:.8;margin-bottom:5px}
+select,input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);border-radius:var(--r)}
+.donde{display:grid;gap:24px;align-items:start}
+@media(min-width:820px){.donde{grid-template-columns:1fr 1.25fr}}
+.ref{font-family:var(--fh),serif;font-size:clamp(1.7rem,5.5vw,2.6rem);line-height:1.1}
+.dato{margin-top:16px}.dato b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ac)}
+iframe{width:100%;height:320px;border:0;border-radius:var(--r);filter:saturate(.8)}
+section{padding:56px 0}
+h2.tit{font-size:clamp(2rem,7vw,3.3rem);margin-bottom:18px}
+.sub{opacity:.82;max-width:46ch;margin-bottom:22px}
+footer{padding:28px 0 110px;font-size:.9rem;border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.flota{position:fixed;right:16px;bottom:48px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.28);z-index:4}
 .flota svg{width:30px;height:30px;fill:#fff}
+.muestra{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--fg);color:var(--bg);font-size:.8rem;text-align:center;padding:8px 80px 8px 12px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:var(--r)}
+.gnota{opacity:.8;margin:-6px 0 18px}
+.rs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.rs figure{margin:0;padding:18px;border:1.5px solid var(--line);border-radius:var(--r)}
+.rs blockquote{margin:0 0 10px;font-size:1.05rem}.rs figcaption{font-size:.85rem;opacity:.8}.rs figcaption span{color:var(--ac);font-weight:700}
+
+:root{--r:4px}
+header{border-bottom:3px solid var(--fg)}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-block:14px}
+.marca{font-family:var(--fh);font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;border:2.5px solid var(--fg);padding:4px 10px;line-height:1.2}
+header a{font-weight:700;text-decoration:none;font-variant-numeric:tabular-nums}
+.hero{display:grid;gap:28px;padding:40px 0 48px;align-items:center}
+@media(min-width:820px){.hero{grid-template-columns:1.25fr .75fr}.hero.v1{grid-template-columns:.75fr 1.25fr}.hero.v1 .panel{order:-1}}
+.kick{font-size:.8rem;letter-spacing:.22em;text-transform:uppercase;display:flex;align-items:center;gap:10px}
+.kick::before{content:"";width:28px;height:3px;background:var(--ac)}
+.hero h1{font-size:clamp(2.6rem,10vw,5.6rem);margin:14px 0 16px;text-transform:uppercase}
+.hero p.lead{font-size:1.12rem;max-width:36ch;opacity:.9}
+.panel{border:3px solid var(--fg);padding:22px;max-width:320px;width:100%;justify-self:center;position:relative;background:var(--soft)}
+.panel::after{content:"";position:absolute;inset:8px;border:1.5px solid var(--fg);opacity:.35;pointer-events:none}
+.btn{border-radius:var(--r);text-transform:uppercase;letter-spacing:.06em;font-size:.95rem}
+.btn2{border-radius:var(--r)}
+.cinta{background:var(--fg);color:var(--bg);padding:12px 0}
+.cinta .sellos svg{color:var(--ac)}
+.lista{list-style:none;padding:0;border-top:2px solid var(--fg)}
+.lista li{display:flex;justify-content:space-between;gap:10px;padding:14px 0;border-bottom:1px dashed var(--line);font-size:1.15rem;font-weight:600}
+.lista li::after{content:"✂";color:var(--ac)}
+.tiquete{background:var(--soft);border:2px dashed var(--fg);padding:26px 22px;position:relative;max-width:560px}
+.tiquete::before,.tiquete::after{content:"";position:absolute;top:50%;width:22px;height:22px;border-radius:50%;background:var(--bg);transform:translateY(-50%)}
+.tiquete::before{left:-12px}.tiquete::after{right:-12px}
+.tiquete .num{font-family:var(--fh);font-size:.9rem;letter-spacing:.2em;text-transform:uppercase;opacity:.7;margin-bottom:6px}
+.duo{display:grid;gap:34px}@media(min-width:860px){.duo{grid-template-columns:1fr 1fr;align-items:start}}
+
 </style>
 </head>
 <body>
-<div class="wrap">
-<header><span class="marca">Next Level Barber Shop</span><a class="tel" href="tel:+50684948923">8494-8923</a></header>
-<div class="hero">
-<p class="zona">San Antonio de Desamparados</p>
-<h1>Diagonal al Megasuper de San Antonio</h1>
-<p>Barbería y centro de belleza en San Antonio de Desamparados.</p>
-<a class="btn" href="https://wa.me/50684948923?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Escríbanos por WhatsApp</a>
-</div>
-</div>
-<div class="franja"></div>
-<div class="wrap">
+<header><div class="w"><span class="marca">Next Level Barber Shop</span><a href="tel:+50684948923">8494-8923</a></div></header>
+<main>
+<div class="w"><div class="hero v1"><div><p class="kick">San Antonio de Desamparados</p><h1 class="tit">Barbería y salón frente al Mega Súper</h1><p class="lead">Clientes que llevan años cortándose aquí, en San Antonio de Desamparados.</p><div class="acc"><a class="btn" href="https://wa.me/50684948923?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Escríbanos por WhatsApp</a><a class="btn2" href="tel:+50684948923"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>8494-8923</a></div></div><div class="panel"><svg class="ilu" viewBox="0 0 200 200" aria-hidden="true">
+<defs><pattern id="rayas" width="28" height="28" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+<rect width="28" height="28" class="b"/><rect width="9" height="28" class="a"/><rect x="14" width="5" height="28" class="f"/></pattern>
+<clipPath id="vidrio"><rect x="76" y="40" width="48" height="120" rx="6"/></clipPath></defs>
+<rect x="68" y="22" width="64" height="18" rx="9" class="f"/><circle cx="100" cy="16" r="9" class="a"/>
+<rect x="76" y="40" width="48" height="120" class="b"/><g clip-path="url(#vidrio)"><rect x="40" y="20" width="140" height="160" fill="url(#rayas)"/></g>
+<rect x="76" y="40" width="48" height="120" rx="6" fill="none" class="l" stroke-width="4"/>
+<rect x="84" y="46" width="7" height="108" rx="3.5" class="b" opacity=".45"/>
+<rect x="68" y="160" width="64" height="18" rx="9" class="f"/><rect x="92" y="178" width="16" height="12" class="f"/>
+<g transform="translate(150 120) rotate(30)"><circle cx="-9" cy="30" r="8" fill="none" class="l" stroke-width="4"/><circle cx="9" cy="30" r="8" fill="none" class="l" stroke-width="4"/>
+<path d="M-5 23 L4 -26 M5 23 L-4 -26" class="l" stroke-width="4" stroke-linecap="round"/></g></svg></div></div></div><div class="cinta"><div class="w sellos"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>San Antonio de Desamparados</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.5 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.5 6.6-.8z"/></svg>4,6 ★ en Google · 7 reseñas</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Diagonal al mega súper</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Citas por WhatsApp</span></div></div>
+<section><div class="w duo"><div><h2 class="tit">En la silla</h2><ul class="lista"><li>Barbería</li><li>Salón de belleza</li></ul></div><div class="tiquete"><p class="num">Su espacio en Next Level Barber Shop</p><h2 class="tit" style="font-size:clamp(1.7rem,5vw,2.4rem)">Reserve su espacio</h2><p class="sub">Elija cuándo le sirve y le escribimos por WhatsApp para confirmar.</p><form id="f"><label><span>¿Qué día?</span><select data-i="0"><option>Hoy</option><option>Mañana</option><option>Esta semana</option></select></label><label><span>¿A qué hora más o menos?</span><select data-i="1"><option>En la mañana</option><option>Al mediodía</option><option>En la tarde</option><option>En la noche</option></select></label><label><span>¿Para quién?</span><select data-i="2"><option>Para mí</option><option>Para mi hijo</option><option>Para varios</option></select></label><button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar por WhatsApp</button></form></div></div></section><section style="padding-top:0"><div class="w"><h2 class="tit">Así se agenda</h2><ol class="pasos"><li>Elija el día y más o menos la hora.</li><li>Toque enviar: el mensaje le llega a Next Level Barber Shop por WhatsApp.</li><li>Le confirman su espacio. Así de fácil.</li></ol></div></section>
 
-<section>
-<h2>Reserve su espacio</h2>
-<p class="sub">Elija cuándo le sirve y le escribimos por WhatsApp para confirmar.</p>
-<form id="f"><label><span>¿Qué día?</span><select data-i="0"><option>Hoy</option><option>Mañana</option><option>Esta semana</option></select></label><label><span>¿A qué hora más o menos?</span><select data-i="1"><option>En la mañana</option><option>Al mediodía</option><option>En la tarde</option><option>En la noche</option></select></label><label><span>¿Para quién?</span><select data-i="2"><option>Para mí</option><option>Para mi hijo</option><option>Para varios</option></select></label><button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar por WhatsApp</button></form>
-</section>
-<section class="donde">
-<div>
-<h2>Dónde estamos</h2>
-<p class="dato"><b>Dirección</b>San Antonio, diagonal al Megasuper, Desamparados</p>
-
-<p class="dato"><b>WhatsApp</b><a href="https://wa.me/50684948923?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web">8494-8923</a></p>
-<p class="dato"><b>Facebook</b><a href="https://www.facebook.com/jef288/" rel="noopener">Ver nuestra página</a></p>
-</div>
-<iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=San%20Antonio%2C%20diagonal%20al%20Megasuper%2C%20Desamparados%2C%20Costa%20Rica&output=embed"></iframe>
-</section>
-<footer>© Next Level Barber Shop · San Antonio de Desamparados</footer>
-</div>
-<a class="flota" href="https://wa.me/50684948923?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+<section><div class="w"><h2 class="tit">Lo que dicen sus clientes</h2><p class="gnota">4,6 de 5 en Google, con 7 reseñas. Estas son algunas, copiadas tal cual.</p><div class="rs"><figure><blockquote>“Tengo cerca de 2 años que me cortan el cabello en ese lugar y tiene un buen ambiente lo recomiendo a ojo cerrado”</blockquote><figcaption>Sergio · <span>Reseña de Google</span></figcaption></figure><figure><blockquote>“Los mejores”</blockquote><figcaption>Luis · <span>Reseña de Google</span></figcaption></figure></div></div></section>
+<section style="border-top:1px solid var(--line)"><div class="w donde"><div><h2 class="tit">Cómo llegar</h2><p class="ref">Diagonal al mega súper, San Antonio de Desamparados</p><p class="dato"><b>WhatsApp</b><a href="https://wa.me/50684948923?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web">8494-8923</a></p><p class="dato"><b>Facebook</b><a href="https://www.facebook.com/jef288/" rel="noopener">Ver su página</a></p></div><iframe loading="lazy" title="Mapa de Next Level Barber Shop" src="https://www.google.com/maps?q=Diagonal%20al%20mega%20s%C3%BAper%2C%20San%20Antonio%20de%20Desamparados%2C%20Costa%20Rica&output=embed"></iframe></div></section>
+</main>
+<footer><div class="w"><span>© Next Level Barber Shop</span><span>San Antonio de Desamparados</span></div></footer>
+<a class="flota" href="https://wa.me/50684948923?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
 <div class="muestra">Página de muestra hecha para Next Level Barber Shop · Si le gusta, es suya</div>
 <script>
 document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
-var v=[].map.call(this.querySelectorAll('[data-i]'),function(x){return x.value.trim()||x.placeholder});
+var v=[].map.call(this.querySelectorAll('[data-i]'),function(x){return x.value.trim()||x.placeholder.replace(/^ej\. /,'')});
 var t="Hola, vengo de su p\u00e1gina web. Quiero una cita: {0}, {1}, {2}.".replace(/\{(\d)\}/g,function(_,i){return v[i].toLowerCase()});
 location.href='https://wa.me/50684948923?text='+encodeURIComponent(t);});
 </script>
