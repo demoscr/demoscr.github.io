@@ -141,7 +141,7 @@ const SIL={SUV:'<path d="M14 66c0-8 6-12 14-14l18-4 14-20c4-5 10-8 17-8h56c7 0 1
  "Pick-up":'<path d="M8 66c0-6 4-10 10-10h60V34c0-4 3-8 8-8h40c5 0 9 2 12 6l16 24h40c6 0 10 4 10 10v12c0 3-2 5-5 5h-14a16 16 0 0 0-32 0H72a16 16 0 0 0-32 0H13c-3 0-5-2-5-5z"/><circle cx="56" cy="84" r="11"/><circle cx="160" cy="84" r="11"/>',
  "Hatchback":'<path d="M20 70c0-8 6-12 14-13l22-4 22-20c4-4 10-6 16-6h38c8 0 14 4 18 10l16 24 18 3c7 1 12 6 12 12v6c0 3-2 5-5 5h-12a16 16 0 0 0-32 0H76a16 16 0 0 0-32 0H25c-3 0-5-2-5-5z"/><circle cx="60" cy="84" r="11"/><circle cx="160" cy="84" r="11"/>',
  "Van":'<path d="M12 66V40c0-10 8-18 18-18h100c8 0 14 3 18 9l20 24 18 4c7 2 11 6 11 12v8c0 3-2 5-5 5h-14a16 16 0 0 0-32 0H68a16 16 0 0 0-32 0H17c-3 0-5-2-5-5z"/><circle cx="52" cy="84" r="11"/><circle cx="164" cy="84" r="11"/>'};
-const COL=["#1f2937","#b91c1c","#1d4ed8","#64748b","#e5e7eb","#0f766e","#7c2d12","#111827"];
+const COL=["#1f2937","#b91c1c","#1d4ed8","#64748b","#94a3b8","#0f766e","#7c2d12","#111827"];
 let tipo="Todos";
 function tarjetas(){const q=$("q").value.trim().toLowerCase(),tope=+$("tope").value,o=$("orden").value;
  let L=D.carros.map((c,i)=>({...c,i})).filter(c=>(tipo==="Todos"||c.t===tipo)&&(!q||(c.n+" "+c.a).toLowerCase().includes(q))&&(!tope||colones(c)<=tope));
