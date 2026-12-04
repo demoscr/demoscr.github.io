@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARC Alarmas Automotriz · Paso Ancho, San José</title>
+<meta name="description" content="Polarizado, alarmas, GPS, pantallas Android, audio y encendido por botón.">
+<meta name="theme-color" content="#111315">
+<meta property="og:title" content="ARC Alarmas Automotriz"><meta property="og:description" content="Polarizado, alarmas, GPS, pantallas Android, audio y encendido por botón.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23a855f7%22/%3E%3Ctext%20x%3D%2232%22%20y%3D%2242%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2226%22%20text-anchor%3D%22middle%22%20fill%3D%22%23ffffff%22%3EAA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#111315;--fg:#eef0f2;--ac:#a855f7;--on:#ffffff;--soft:color-mix(in srgb,#a855f7 14%,#111315);--line:color-mix(in srgb,#eef0f2 18%,transparent);--fh:"Orbitron";--fb:"Inter"}
+
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--fb),system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+.tit{font-family:var(--fh),serif;font-weight:400;line-height:1.04;letter-spacing:-.005em}
+.ilu{display:block;width:100%;height:auto}
+.ilu .a{fill:var(--ac)}.ilu .f{fill:var(--fg)}.ilu .b{fill:var(--bg)}.ilu .s{fill:var(--soft)}
+.ilu .l{stroke:var(--fg)}.ilu .la{stroke:var(--ac)}.ilu .lb{stroke:var(--bg)}.ilu .la2{stroke:var(--fg);opacity:.25}.ilu .la2fill{fill:var(--fg);opacity:.7}
+header .w{gap:12px}header a{white-space:nowrap;flex:none}.marca{min-width:0;overflow-wrap:anywhere}
+@media(max-width:420px){.marca{font-size:1.05rem!important}}
+.btn{display:inline-flex;align-items:center;gap:10px;font:inherit;font-weight:700;text-decoration:none;cursor:pointer;border:0;padding:15px 22px;background:var(--ac);color:var(--on)}
+.btn svg,.btn2 svg{width:20px;height:20px;flex:none}
+.btn2{display:inline-flex;align-items:center;gap:8px;font-weight:700;text-decoration:none;padding:13px 18px;border:2px solid currentColor}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.sellos{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.92rem}
+.sellos span{display:inline-flex;align-items:center;gap:7px}
+.sellos svg{width:16px;height:16px;color:var(--ac);flex:none}
+.pasos{display:grid;gap:14px;counter-reset:p;padding:0;list-style:none}
+@media(min-width:760px){.pasos{grid-template-columns:repeat(3,1fr)}}
+.pasos li{counter-increment:p;position:relative;padding-left:46px}
+.pasos li::before{content:counter(p);position:absolute;left:0;top:-2px;width:32px;height:32px;display:grid;place-items:center;font-weight:800;background:var(--fg);color:var(--bg);border-radius:50%}
+form{display:grid;gap:14px}
+label span{display:block;font-size:.84rem;font-weight:600;opacity:.8;margin-bottom:5px}
+select,input{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid var(--line);background:var(--bg);color:var(--fg);border-radius:var(--r)}
+.donde{display:grid;gap:24px;align-items:start}
+@media(min-width:820px){.donde{grid-template-columns:1fr 1.25fr}}
+.ref{font-family:var(--fh),serif;font-size:clamp(1.7rem,5.5vw,2.6rem);line-height:1.1}
+.dato{margin-top:16px}.dato b{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.14em;color:var(--ac)}
+iframe{width:100%;height:320px;border:0;border-radius:var(--r);filter:saturate(.8)}
+section{padding:56px 0}
+h2.tit{font-size:clamp(2rem,7vw,3.3rem);margin-bottom:18px}
+.sub{opacity:.82;max-width:46ch;margin-bottom:22px}
+footer{padding:28px 0 110px;font-size:.9rem;border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.flota{position:fixed;right:16px;bottom:48px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.28);z-index:4}
+.flota svg{width:30px;height:30px;fill:#fff}
+.muestra{position:fixed;left:0;right:0;bottom:0;z-index:5;background:var(--fg);color:var(--bg);font-size:.8rem;text-align:center;padding:8px 80px 8px 12px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.gal img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border-radius:var(--r)}
+.gnota{opacity:.8;margin:-6px 0 18px}
+.rs{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.rs figure{margin:0;padding:18px;border:1.5px solid var(--line);border-radius:var(--r)}
+.rs blockquote{margin:0 0 10px;font-size:1.05rem}.rs figcaption{font-size:.85rem;opacity:.8}.rs figcaption span{color:var(--ac);font-weight:700}
+
+:root{--r:2px}
+body{background-image:linear-gradient(color-mix(in srgb,var(--fg) 5%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--fg) 5%,transparent) 1px,transparent 1px);background-size:28px 28px}
+header{background:var(--fg);color:var(--bg)}
+header .w{display:flex;justify-content:space-between;align-items:center;padding-block:12px;gap:10px}
+.marca{font-family:var(--fh);font-size:1.2rem;text-transform:uppercase;letter-spacing:.03em;line-height:1.15}
+header a{font-weight:700;text-decoration:none;color:var(--ac);white-space:nowrap;font-variant-numeric:tabular-nums}
+.hero{display:grid;gap:28px;padding:40px 0 50px;align-items:center}
+@media(min-width:820px){.hero{grid-template-columns:1.2fr .8fr}.hero.v1 .marco{order:-1}}
+.kick{font:600 .8rem/1.2 ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:.12em}
+.kick b{background:var(--ac);color:var(--on);padding:3px 7px;margin-right:8px}
+.hero h1{font-size:clamp(2.3rem,8.5vw,4.6rem);margin:16px 0;text-transform:uppercase}
+.hero p.lead{font-size:1.1rem;max-width:40ch}
+.marco{position:relative;padding:26px;max-width:320px;width:100%;justify-self:center;background:var(--bg)}
+.marco::before,.marco::after{content:"";position:absolute;width:34px;height:34px;border:4px solid var(--ac)}
+.marco::before{top:0;left:0;border-right:0;border-bottom:0}.marco::after{bottom:0;right:0;border-left:0;border-top:0}
+.btn{text-transform:uppercase;letter-spacing:.05em;font-size:.95rem}
+.btn.llamar{background:var(--fg);color:var(--bg)}
+.btn2{border-width:2px}
+.check{list-style:none;padding:0;display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.check li{background:var(--bg);border:2px solid var(--fg);padding:14px 14px 14px 48px;position:relative;font-weight:700}
+.check li::before{content:"✓";position:absolute;left:12px;top:50%;transform:translateY(-50%);width:24px;height:24px;display:grid;place-items:center;background:var(--ac);color:var(--on);font-size:.9rem}
+.orden{background:var(--bg);border:2px solid var(--fg);max-width:600px}
+.orden .cab{display:flex;justify-content:space-between;background:var(--fg);color:var(--bg);font:600 .8rem/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;text-transform:uppercase;padding:10px 14px}
+.orden form{padding:22px 18px}
+.orden label span{font-family:ui-monospace,Menlo,monospace;text-transform:uppercase;font-size:.72rem;letter-spacing:.1em}
+.pasos li::before{border-radius:0;background:var(--ac);color:var(--on)}
+.duo{display:grid;gap:34px}@media(min-width:860px){.duo{grid-template-columns:1fr 1fr;align-items:start}}
+
+.luces{height:30px;overflow:hidden;margin-bottom:-6px;position:relative;z-index:2}
+.luces svg{display:block;width:100%;height:40px}
+.luces .foco{filter:drop-shadow(0 0 4px currentColor);animation:titila 2.4s ease-in-out infinite}
+.luces .f1{animation-delay:.8s}.luces .f2{animation-delay:1.6s}
+@keyframes titila{50%{opacity:.45}}
+.fiestas{padding:22px 0}
+.fiestas .caja{display:flex;gap:16px;align-items:center;border:2px dashed var(--ac);border-radius:18px;padding:16px 18px;background:color-mix(in srgb,var(--ac) 9%,var(--bg));position:relative;overflow:hidden}
+.fiestas .caja::after{content:"";position:absolute;right:-30px;top:-30px;width:110px;height:110px;border-radius:50%;background:radial-gradient(circle,#f2b63233,transparent 70%)}
+.fiestas .pino{width:56px;height:70px;flex:none}
+.fiestas .tx{flex:1;min-width:0}
+.fiestas .tg{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+.fiestas h2{font-family:var(--fh),serif;font-size:clamp(1.4rem,4.6vw,2rem);line-height:1.1;margin:4px 0 6px}
+.fiestas p{opacity:.85;margin:0}
+.fiestas .btn{margin-top:12px}
+@media(max-width:520px){.fiestas .caja{align-items:flex-start}.fiestas .pino{width:44px;height:56px}}
+@media(prefers-reduced-motion:reduce){.luces .foco{animation:none}}
+
+</style>
+</head>
+<body>
+<header><div class="w"><span class="marca">ARC Alarmas Automotriz</span><a href="tel:+50672091103">7209-1103</a></div></header>
+<div class="luces" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="xMidYMin slice"><path d="M0 6 Q30 22 60 8 T120 8 T180 8 T240 8 T300 8 T360 8 T420 8 T480 8 T540 8 T600 8 T660 8 T720 8 T780 8 T840 8 T900 8 T960 8 T1020 8 T1080 8 T1140 8 T1200 8" stroke="#3b3b3b" stroke-width="2" fill="none"/><g transform="translate(30 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f0" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#d42a2a"/></g><g transform="translate(90 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f1" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#1f8a4c"/></g><g transform="translate(150 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f2" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#f2b632"/></g><g transform="translate(210 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f0" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:var(--ac)"/></g><g transform="translate(270 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f1" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#2a6fd4"/></g><g transform="translate(330 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f2" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#d42a2a"/></g><g transform="translate(390 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f0" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#1f8a4c"/></g><g transform="translate(450 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f1" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#f2b632"/></g><g transform="translate(510 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f2" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:var(--ac)"/></g><g transform="translate(570 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f0" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#2a6fd4"/></g><g transform="translate(630 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f1" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#d42a2a"/></g><g transform="translate(690 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f2" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#1f8a4c"/></g><g transform="translate(750 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f0" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#f2b632"/></g><g transform="translate(810 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f1" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:var(--ac)"/></g><g transform="translate(870 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f2" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#2a6fd4"/></g><g transform="translate(930 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f0" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#d42a2a"/></g><g transform="translate(990 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f1" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#1f8a4c"/></g><g transform="translate(1050 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f2" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#f2b632"/></g><g transform="translate(1110 8)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f0" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:var(--ac)"/></g><g transform="translate(1170 14)"><rect x="-2.5" y="-3" width="5" height="5" rx="1" fill="#555"/><path class="foco f1" d="M0 2c-5 0-7 6-7 10a7 7 0 0 0 14 0c0-4-2-10-7-10z" style="fill:#2a6fd4"/></g></svg></div>
+<main>
+<div class="w"><div class="hero v0"><div><p class="kick"><b>SERVICIO</b>Paso Ancho, San José</p><h1 class="tit">Polarizado, alarmas y GPS</h1><p class="lead">Polarizado, alarmas, GPS, pantallas Android, audio y encendido por botón.</p><div class="acc"><a class="btn llamar" href="tel:+50672091103"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>Llamar al 7209-1103</a><a class="btn" href="https://wa.me/50672091103?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>WhatsApp</a></div><div class="sellos" style="margin-top:22px"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Paso Ancho, San José</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>De la rotonda de La Guacamaya 400 m norte</span><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Consultas por WhatsApp</span></div></div><div class="marco"><svg class="ilu" viewBox="0 0 200 200" aria-hidden="true">
+<circle cx="82" cy="104" r="50" fill="none" class="l" stroke-width="22" stroke-dasharray="14 11"/><circle cx="82" cy="104" r="44" class="a"/><circle cx="82" cy="104" r="16" class="b"/>
+<g transform="rotate(-40 140 120)"><rect x="128" y="60" width="22" height="110" rx="8" class="f"/>
+<path d="M118 52 a28 28 0 1 0 42 0 v18 h-14 v-14 h-14 v14 h-14z" class="f"/></g>
+<path d="M30 180 h140" class="l" stroke-width="6" stroke-dasharray="16 10"/></svg></div></div></div>
+<section class="fiestas"><div class="w"><div class="caja"><svg class="pino" viewBox="0 0 64 80" aria-hidden="true"><path d="M32 4l6 10H26z" fill="#f2b632"/><path d="M32 12L12 40h10L6 60h20l-2 0h16l0 0h18L42 40h10z" fill="var(--ac)"/><rect x="27" y="60" width="10" height="12" rx="2" fill="#7a4a24"/><circle cx="24" cy="44" r="3" fill="#f2b632"/><circle cx="40" cy="52" r="3" fill="#d42a2a"/><circle cx="34" cy="32" r="3" fill="#fff"/></svg><div class="tx"><span class="tg">Navidad y fin de año</span><h2>Deje todo listo antes de las fiestas</h2><p>Escríbanos lo que necesita y le cotizamos antes de que cierre el año.</p><a class="btn" href="https://wa.me/50672091103?text=Hola%2C%20quiero%20una%20cotizaci%C3%B3n%20antes%20de%20fin%20de%20a%C3%B1o"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Apartar por WhatsApp</a></div></div></div></section>
+<section><div class="w"><h2 class="tit">Trabajos</h2><ul class="check"><li>Polarizado</li><li>Alarmas</li><li>GPS</li><li>Pantallas Android</li><li>Audio</li><li>Encendido por botón</li></ul></div></section><section><div class="w duo"><div><h2 class="tit">Cómo funciona</h2><ol class="pasos" style="grid-template-columns:1fr"><li>Cuéntenos qué ocupa.</li><li>Si puede, mande una foto por WhatsApp.</li><li>Le responden directo, sin vueltas.</li></ol></div><div class="orden"><div class="cab"><span>Orden de servicio</span><span>ARC Alarmas Automotriz</span></div><form id="f"><h2 class="tit" style="font-size:clamp(1.6rem,5vw,2.2rem)">Pida su cotización</h2><p class="sub" style="margin:0">Díganos qué ocupa y dónde está. Le cotizamos por WhatsApp.</p><label><span>¿Qué ocupa?</span><select data-i="0"><option>Polarizado</option><option>Alarmas</option><option>GPS</option><option>Pantallas Android</option><option>Audio</option><option>Encendido por botón</option></select></label><label><span>¿En qué zona está?</span><select data-i="1"><option>San José</option><option>Desamparados</option><option>Alajuelita</option><option>Hatillo</option><option>Otra zona</option></select></label><button class="btn" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar por WhatsApp</button></form></div></div></section>
+
+
+<section style="border-top:1px solid var(--line)"><div class="w donde"><div><h2 class="tit">Cómo llegar</h2><p class="ref">De la rotonda de La Guacamaya 400 m norte, Paso Ancho</p><p class="dato"><b>WhatsApp</b><a href="https://wa.me/50672091103?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web">7209-1103</a></p><p class="dato"><b>Facebook</b><a href="https://www.facebook.com/1659819797613746" rel="noopener">Ver su página</a></p></div><iframe loading="lazy" title="Mapa de ARC Alarmas Automotriz" src="https://www.google.com/maps?q=De%20la%20rotonda%20de%20La%20Guacamaya%20400%20m%20norte%2C%20Paso%20Ancho%2C%20Costa%20Rica&output=embed"></iframe></div></section>
+</main>
+<footer><div class="w"><span>© ARC Alarmas Automotriz</span><span>Paso Ancho, San José</span></div></footer>
+<a class="flota" href="https://wa.me/50672091103?text=Hola%2C%20vengo%20de%20su%20p%C3%A1gina%20web" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+<div class="muestra">Página de muestra hecha para ARC Alarmas Automotriz · Si le gusta, es suya</div>
+<script>
+document.getElementById('f').addEventListener('submit',function(ev){ev.preventDefault();
+var v=[].map.call(this.querySelectorAll('[data-i]'),function(x){return x.value.trim()||x.placeholder.replace(/^ej\. /,'')});
+var t="Hola, vengo de su p\u00e1gina web. Ocupo: {0}. Estoy en {1}.".replace(/\{(\d)\}/g,function(_,i){return v[i].toLowerCase()});
+location.href='https://wa.me/50672091103?text='+encodeURIComponent(t);});
+</script>
+</body>
+</html>
