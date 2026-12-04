@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hana Coffee · Café de especialidad en San Pedro</title>
+<meta name="description" content="Simply, well done. Café de especialidad en San Pedro, Costa Rica. Martes a domingo, 11 a. m. a 7 p. m.">
+<meta name="theme-color" content="#1c1a17">
+<meta property="og:title" content="Hana Coffee · Simply, well done">
+<meta property="og:description" content="Café de especialidad en San Pedro. Martes a domingo, 11 a. m. a 7 p. m.">
+<meta property="og:image" content="fotos/barra.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%231c1a17'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23ece7df'%3EH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&family=Allura&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ece7df;--paper:#f6f3ee;--ink:#1c1a17;--mute:#6f675e;--line:#d6cec2;--rose:#a46b5c;--gold:#b8946a}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font:300 17px/1.65 Outfit,system-ui,sans-serif;overflow-x:hidden;padding-bottom:46px}
+a{color:inherit}
+b,strong{font-weight:500}
+.w{max-width:1080px;margin:0 auto;padding:0 22px}
+.script{font-family:Allura,cursive;font-weight:400;letter-spacing:0;text-transform:none}
+.caps{font-size:12px;letter-spacing:.32em;text-transform:uppercase;font-weight:400}
+/* marca */
+.marca{display:inline-flex;flex-direction:column;align-items:center;line-height:1;text-decoration:none}
+.marca b{font:700 30px/1 Outfit;letter-spacing:-.02em;position:relative}
+.marca b i{position:absolute;left:43%;top:-9px;width:9px;height:12px;background:currentColor;border-radius:50%;transform:rotate(30deg)}
+.marca b i::after{content:"";position:absolute;left:4px;top:1px;width:1.5px;height:10px;background:var(--bg);border-radius:2px;transform:rotate(-8deg)}
+.marca small{font:400 9px/1 Outfit;letter-spacing:.34em;margin-top:3px}
+header{position:absolute;top:0;left:0;right:0;z-index:5;color:#f4efe7}
+header .w{display:flex;align-items:center;justify-content:space-between;padding-block:18px}
+header nav{display:flex;gap:18px;font-size:14px}
+header nav a{text-decoration:none;opacity:.9}
+header .marca b i::after{background:#2a2622}
+/* portada */
+.hero{position:relative;min-height:min(100svh,900px);display:flex;align-items:flex-end;color:#f4efe7;background:#141210}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#000a 0%,#0000 30%,#0000 45%,#000d 100%)}
+.hero .w{position:relative;z-index:2;padding-bottom:52px;width:100%}
+.hero h1{font-weight:300;font-size:clamp(3rem,11vw,6.2rem);line-height:.95;letter-spacing:-.03em}
+.hero h1 .script{display:block;font-size:.8em;line-height:1;margin-bottom:-.05em;color:#e9d3bf}
+.hero p{max-width:34ch;font-size:1.1rem;margin-top:14px;color:#e7dfd3}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;gap:9px;font:500 15px/1 Outfit;letter-spacing:.04em;text-decoration:none;padding:15px 22px;border-radius:999px;border:1px solid currentColor;cursor:pointer;background:transparent;color:inherit}
+.btn.full{background:#f4efe7;color:var(--ink);border-color:#f4efe7}
+.btn.dark{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn svg{width:18px;height:18px;flex:none}
+.estado{display:inline-flex;align-items:center;gap:8px;font-size:14px;background:#0006;backdrop-filter:blur(6px);border:1px solid #ffffff2a;border-radius:999px;padding:7px 13px;margin-bottom:18px}
+.estado i{width:8px;height:8px;border-radius:50%;background:#9a9a9a}
+.estado.on i{background:#6fd08c;box-shadow:0 0 0 4px #6fd08c33}
+/* intención */
+section{padding:84px 0}
+.intro{text-align:center}
+.intro .q{font-weight:300;font-size:clamp(1.5rem,4.6vw,2.3rem);line-height:1.3;max-width:24ch;margin:16px auto 0;letter-spacing:-.01em}
+.intro .trio{margin-top:26px;color:var(--mute)}
+.flor{width:26px;height:26px;margin:0 auto;display:block;color:var(--rose)}
+/* signatures con fotos */
+.sig{background:var(--paper)}
+.sig .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.sig figure{margin:0;position:relative;border-radius:22px;overflow:hidden;aspect-ratio:3/4;background:#ddd}
+.sig figure img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.sig figure:hover img{transform:scale(1.04)}
+.sig figcaption{position:absolute;left:14px;bottom:14px;right:14px;color:#fff;font-size:14px;text-shadow:0 1px 8px #0008}
+.h2{font-weight:300;font-size:clamp(2.2rem,7vw,3.6rem);line-height:1;letter-spacing:-.025em}
+.h2 .script{font-size:1.15em;color:var(--rose);margin-right:.08em}
+.sub{color:var(--mute);max-width:56ch;margin-top:12px}
+/* menú */
+.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-top:28px;padding-bottom:4px}
+.chips button{font:400 14px/1 Outfit;letter-spacing:.04em;border:1px solid var(--line);background:transparent;color:var(--ink);padding:11px 16px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.carta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:30px}
+.grupo{break-inside:avoid;margin-bottom:34px}
+.grupo h3{font:400 13px/1 Outfit;letter-spacing:.3em;text-transform:uppercase;color:var(--rose);padding-bottom:12px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:10px}
+.grupo h3 span{color:var(--mute);letter-spacing:.1em;font-size:11px}
+.grupo .nota{font-size:14px;color:var(--mute);font-style:italic;margin:10px 0 2px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:13px 0;border-bottom:1px dashed var(--line);align-items:baseline}
+.it b{font-weight:400;font-size:17px}
+.it em{font-style:normal;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.it small{grid-column:1/-1;color:var(--mute);font-size:14px;line-height:1.4}
+.it.hi{background:linear-gradient(90deg,#a46b5c1a,transparent);margin:0 -10px;padding-inline:10px;border-radius:10px}
+.vacio{color:var(--mute);padding:14px 0}
+.leches{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.leches span{font-size:12.5px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--mute)}
+.aviso{font-size:13.5px;color:var(--mute);margin-top:4px}
+/* qué tomo hoy */
+.oraculo{background:var(--ink);color:#efe8dd;border-radius:28px;padding:30px 24px;margin-top:10px;position:relative;overflow:hidden}
+.oraculo::before{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,#a46b5c55,transparent 70%)}
+.oraculo h3{font-weight:300;font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.05;letter-spacing:-.02em;position:relative}
+.oraculo h3 .script{color:#e9c4ad;font-size:1.2em}
+.oraculo p{color:#bdb3a6;margin-top:8px;position:relative}
+.ops{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;position:relative}
+.ops button{font:400 15px/1 Outfit;border:1px solid #ffffff38;background:transparent;color:#efe8dd;padding:12px 16px;border-radius:999px;cursor:pointer}
+.ops button[aria-pressed=true]{background:#efe8dd;color:var(--ink)}
+.res{margin-top:20px;position:relative;min-height:84px}
+.res .card{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:18px;padding:16px 18px;display:flex;justify-content:space-between;gap:14px;align-items:center;animation:sube .45s ease}
+.res .card b{display:block;font-weight:500;font-size:20px}
+.res .card small{color:#bdb3a6}
+.res .card em{font-style:normal;font-size:20px;white-space:nowrap}
+.res .otra{font:400 14px Outfit;background:none;border:0;color:#e9c4ad;text-decoration:underline;cursor:pointer;margin-top:10px;padding:0}
+@keyframes sube{from{opacity:0;transform:translateY(8px)}}
+/* visita */
+.visita .w{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.hor{background:var(--paper);border-radius:26px;padding:30px 26px;text-align:center;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--line)}
+.hor .script{font-size:3rem;line-height:1;color:var(--rose)}
+.hor .big{font-weight:400;font-size:2.4rem;letter-spacing:.06em;line-height:1.1;text-transform:uppercase}
+.hor .box{border:1px solid var(--ink);border-radius:16px;padding:14px;margin:18px auto 0;max-width:300px}
+.hor .box div{font-size:13px;letter-spacing:.28em;text-transform:uppercase}
+.hor .box strong{display:block;font-weight:400;font-size:1.6rem;letter-spacing:.08em;margin-top:4px}
+.hor .lun{color:var(--mute);font-size:14px;margin-top:12px}
+.mapa{border-radius:26px;overflow:hidden;min-height:320px;background:#d9d2c7;border:1px solid var(--line)}
+.mapa iframe{width:100%;height:100%;min-height:320px;border:0;display:block;filter:grayscale(.85) contrast(.95)}
+.redes{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px;justify-content:center}
+.redes .btn{color:var(--ink)}
+.dulce{display:grid;grid-template-columns:1.1fr .9fr;gap:0;background:var(--ink);color:#efe8dd;border-radius:28px;overflow:hidden}
+.dulce img{width:100%;height:100%;object-fit:cover;display:block;min-height:320px}
+.dulce .tx{padding:36px 30px;display:flex;flex-direction:column;justify-content:center}
+.dulce .tx .script{font-size:2.6rem;color:#e9c4ad;line-height:1}
+.dulce .tx p{color:#bdb3a6;margin-top:10px}
+/* temporada */
+.temp{display:flex;align-items:center;gap:14px;justify-content:center;text-align:left;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:22px 0;margin-top:0}
+.temp svg{width:40px;height:40px;flex:none;color:var(--rose)}
+.temp b{display:block;font-weight:500}
+.temp span{color:var(--mute);font-size:15px}
+footer{background:var(--ink);color:#bdb3a6;text-align:center;padding:54px 0 40px}
+footer .marca{color:#efe8dd}
+footer .marca b i::after{background:var(--ink)}
+footer p{margin-top:18px;font-size:13px;letter-spacing:.3em;text-transform:uppercase}
+footer .script{display:block;font-size:2rem;color:#e9c4ad;margin-top:12px;letter-spacing:0;text-transform:none}
+.muestra{position:fixed;left:0;right:0;bottom:0;z-index:20;background:#e9c4ad;color:#2a1a12;font:500 12.5px/1.3 Outfit;text-align:center;padding:10px 12px calc(10px + env(safe-area-inset-bottom))}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:820px){
+ header nav{display:none}
+ .sig .grid{grid-template-columns:1fr 1fr}.sig .grid figure:first-child{grid-column:1/-1;aspect-ratio:4/3}
+ .carta{grid-template-columns:1fr}
+ .visita .w,.dulce{grid-template-columns:1fr}
+ section{padding:64px 0}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.sig figure img{transition:none}html{scroll-behavior:auto}.res .card{animation:none}}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="marca" href="#" aria-label="Hana Coffee"><b>H<i></i>ana</b><small>COFFEE</small></a>
+<nav><a href="#menu">Menú</a><a href="#hoy">¿Qué tomo hoy?</a><a href="#visita">Visítenos</a></nav></div></header>
+
+<div class="hero">
+<img src="fotos/barra.jpg" alt="Bebida en capas morada y dorada sobre la barra de Hana Coffee" fetchpriority="high">
+<div class="w">
+<span class="estado" id="estado"><i></i><span id="estadoT">Martes a domingo · 11 a. m. a 7 p. m.</span></span>
+<h1><span class="script">Simply,</span>well done.</h1>
+<p>Café de especialidad en San Pedro. Todo empieza con intención.</p>
+<div class="acc"><a class="btn full" href="#menu">Ver el menú</a><a class="btn" href="#visita">Cómo llegar</a></div>
+</div></div>
+
+<section class="intro rv"><div class="w">
+<svg class="flor" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><g transform="translate(12 12)"><ellipse rx="3" ry="6" transform="translate(0 -5)"/><ellipse rx="3" ry="6" transform="rotate(72) translate(0 -5)"/><ellipse rx="3" ry="6" transform="rotate(144) translate(0 -5)"/><ellipse rx="3" ry="6" transform="rotate(216) translate(0 -5)"/><ellipse rx="3" ry="6" transform="rotate(288) translate(0 -5)"/><circle r="2.4" fill="#f6f3ee"/></g></svg>
+<p class="caps" style="margin-top:14px;color:var(--mute)">Hecho con intención</p>
+<p class="q">"Nuestra selección de café cambia constantemente, para destacar diferentes orígenes, procesos y perfiles de temporada."</p>
+<p class="caps trio">Café · Personas · Momentos</p>
+</div></section>
+
+<section class="sig"><div class="w">
+<h2 class="h2 rv"><span class="script">Hana</span> Signatures</h2>
+<p class="sub rv">Bebidas de autor que solo encuentra aquí: de café, de matcha y sodas de la casa.</p>
+<div class="grid">
+<figure class="rv"><img src="fotos/lavanda.jpg" alt="Bebida morada y dorada con una flor comestible" loading="lazy"><figcaption>De nuestra barra</figcaption></figure>
+<figure class="rv"><img src="fotos/matcha.jpg" alt="Bebida de matcha con manzana y una flor amarilla, con el rótulo de Hana Coffee al fondo" loading="lazy"><figcaption>Matcha de la casa</figcaption></figure>
+<figure class="rv"><img src="fotos/dulce.jpg" alt="Repostería con chocolate y pistacho junto a un latte" loading="lazy"><figcaption>Para acompañar</figcaption></figure>
+</div>
+</div></section>
+
+<section id="menu"><div class="w">
+<h2 class="h2 rv">El <span class="script">menú</span></h2>
+<p class="sub rv">Si busca algo diferente, pregúntele a su barista por los cafés disponibles hoy en la barra de métodos.</p>
+<div class="chips" id="chips" role="tablist"></div>
+<div class="carta" id="carta"></div>
+<p class="aviso">Precios del menú publicado en nuestro Instagram. La selección de café cambia según la temporada.</p>
+</div></section>
+
+<section id="hoy" style="padding-top:0"><div class="w">
+<div class="oraculo rv">
+<h3><span class="script">¿Qué</span> tomo hoy?</h3>
+<p>Díganos qué se le antoja y le sugerimos algo del menú.</p>
+<div class="ops" id="ops"></div>
+<div class="res" id="res"></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="w">
+<div class="dulce rv"><img src="fotos/dulce.jpg" alt="" loading="lazy" aria-hidden="true">
+<div class="tx"><span class="script">Buenos momentos</span><p>Un buen café no empieza en una taza: empieza con las personas con quienes lo comparte. Le esperamos en San Pedro.</p>
+<div class="acc"><a class="btn" style="color:#efe8dd" href="#visita">Planear la visita</a></div></div></div>
+</div></section>
+
+<div class="w"><div class="temp rv">
+<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M24 6l3 5h-6z" fill="currentColor"/><path d="M24 11L12 28h7L9 40h30L29 28h7z"/><path d="M24 40v4"/><circle cx="20" cy="31" r="1.3" fill="currentColor"/><circle cx="28" cy="35" r="1.3" fill="currentColor"/><circle cx="25" cy="22" r="1.3" fill="currentColor"/></svg>
+<div><b>Temporada de fin de año</b><span>Un café con calma entre tanta prisa de diciembre. Martes a domingo, de 11 a. m. a 7 p. m.</span></div></div></div>
+
+<section class="visita" id="visita"><div class="w">
+<div class="hor rv"><span class="script">Nuestro</span><span class="big">Horario</span>
+<div class="box"><div>Martes a domingo</div><strong>11 AM – 7 PM</strong></div>
+<p class="lun">Los lunes descansamos.</p>
+<div class="redes">
+<a class="btn" href="https://ig.me/m/hanacoffee.cr" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Escríbanos</a>
+<a class="btn" href="https://www.tiktok.com/@hanacoffeecr" target="_blank" rel="noopener">TikTok</a>
+<a class="btn" href="https://www.threads.net/@hanacoffee.cr" target="_blank" rel="noopener">Threads</a>
+</div></div>
+<div class="mapa rv"><iframe loading="lazy" title="Mapa de Hana Coffee en San Pedro" src="https://www.google.com/maps?q=Hana%20Coffee%2C%20San%20Pedro%2C%20Costa%20Rica&output=embed"></iframe></div>
+</div>
+<div class="w" style="text-align:center;margin-top:22px"><a class="btn dark" href="https://www.google.com/maps/search/?api=1&query=Hana%20Coffee%20San%20Pedro%20Costa%20Rica" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>Abrir en Google Maps</a></div>
+</section>
+
+<footer><a class="marca" href="#"><b>H<i></i>ana</b><small>COFFEE</small></a>
+<p>San Pedro · Costa Rica</p><span class="script">Good coffee, brighter days</span></footer>
+<div class="muestra">Página de muestra hecha para Hana Coffee · Si le gusta, es suya</div>
+
+<script>
+// Menú tal cual el publicado por Hana Coffee en su historia destacada "Menú".
+// t: etiquetas para "¿Qué tomo hoy?" (c=con café, s=sin café, d=dulce, f=refrescante, l=con leche)
+const MENU=[
+ {g:"Espresso",items:[["Espresso","",1750,"c"],["Americano","",1800,"c"]]},
+ {g:"Con leche",nota:"Cada bebida con leche se prepara con su proporción y su temperatura ideal.",leches:true,items:[["Flat White","",2400,"cl"],["Capuccino","",2500,"cl"],["Latte","",2600,"cl"],["Mocaccino","",2650,"cld"]]},
+ {g:"Filtrados",h:"1 taza · 2 tazas",items:[["V60","",[2200,3500],"c"],["Chorreado","",[2200,3500],"c"]]},
+ {g:"Hana Signatures",items:[["Iced Latte","",2800,"clf"],["Tiramisú Coffee","",3900,"cd"],["Coffee Flan","",3900,"cd"],["Nutella Mocca Iced Latte","",3500,"cldf"],["Latte Pistaccio","",3900,"cld"],["Cold Brew","",2900,"cf"],["Cream Cloud Brew","",3900,"cd"]]},
+ {g:"Signatures sin café",items:[["Hoshi","Coconut Lemon",2850,"sf"],["Uma Tea","Lemon Tea",2500,"sf"],["Akane","Hibiscus Lemonade",2750,"sf"],["Kai","Soda de maracuyá y jengibre",3000,"sf"],["Kaze","Soda, tónica, tapa dulce y limón",3000,"sf"],["Tónica Tropical","Con nota de mango, piña, coco y especias suaves",3200,"sf"]]},
+ {g:"Matcha",items:[["Nami Matcha","Coconut matcha",3900,"s"],["Matcha Kaori","Mango matcha y sésamo negro foam",3900,"s"],["Akari Matcha","Frutos rojos matcha",3900,"s"],["Midori Spritz","Matcha, soda y limón",3500,"sf"]]},
+ {g:"Infusiones",items:[["Infusiones","Consultar disponibilidad",1750,"s"]]},
+ {g:"Extras",items:[["Leche de almendra","",400,""],["Leche de avena","",400,""],["Leche de coco","",400,""],["Syrup extra","",400,""],["Shot extra de espresso","",400,""]]}];
+const crc=n=>"₡"+String(n).replace(/\B(?=(\d{3})+(?!\d))/g,".");
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $=id=>document.getElementById(id);
+const FILTROS=[["todo","Todo"],["c","Con café"],["s","Sin café"],["f","Refrescante"],["d","Algo dulce"]];
+let fil="todo",hi=null;
+function precio(p){return Array.isArray(p)?crc(p[0])+" · "+crc(p[1]):crc(p)}
+function carta(){
+ $("chips").innerHTML=FILTROS.map(f=>`<button type="button" data-f="${f[0]}" aria-pressed="${fil===f[0]}">${f[1]}</button>`).join("");
+ const gs=MENU.map(g=>{const its=g.items.filter(i=>fil==="todo"||i[3].includes(fil));if(!its.length)return"";
+  return `<div class="grupo"><h3>${esc(g.g)}${g.h?`<span>${g.h}</span>`:""}</h3>${g.nota?`<p class="nota">${esc(g.nota)}</p>`:""}${g.leches?`<div class="leches"><span>Entera</span><span>Deslactosada</span><span>Almendra</span><span>Coco</span><span>Avena</span></div>`:""}
+  ${its.map(i=>`<div class="it${hi===i[0]?" hi":""}" id="m-${esc(i[0]).replace(/\W/g,"")}"><b>${esc(i[0])}</b><em>${precio(i[2])}</em>${i[1]?`<small>${esc(i[1])}</small>`:""}</div>`).join("")}</div>`}).join("");
+ $("carta").innerHTML=gs||'<p class="vacio">No hay bebidas con ese filtro.</p>'}
+$("chips").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;fil=b.dataset.f;carta()});
+// ¿Qué tomo hoy?
+const ANTOJO=[["c","Café"],["s","Sin café"],["f","Algo frío y refrescante"],["d","Algo dulce"],["l","Con leche"]];
+let elegido=new Set(),ultimo=null;
+function opciones(){$("ops").innerHTML=ANTOJO.map(a=>`<button type="button" data-a="${a[0]}" aria-pressed="${elegido.has(a[0])}">${a[1]}</button>`).join("")}
+function sugerir(){const todos=MENU.flatMap(g=>g.items.filter(i=>i[3]).map(i=>({i,g:g.g})));
+ let ok=todos.filter(x=>[...elegido].every(t=>x.i[3].includes(t)));
+ if(elegido.has("c")&&elegido.has("s"))ok=[];
+ if(!elegido.size){$("res").innerHTML="";return}
+ if(!ok.length){$("res").innerHTML='<p style="color:#bdb3a6">Esa combinación no está en el menú. Pruebe quitando una opción.</p>';return}
+ let pick=ok[Math.floor(Math.random()*ok.length)];if(ok.length>1)while(pick.i[0]===ultimo)pick=ok[Math.floor(Math.random()*ok.length)];ultimo=pick.i[0];
+ $("res").innerHTML=`<div class="card"><div><small>${esc(pick.g)}</small><b>${esc(pick.i[0])}</b>${pick.i[1]?`<small>${esc(pick.i[1])}</small>`:""}</div><em>${precio(pick.i[2])}</em></div>
+ <button type="button" class="otra" id="otra">${ok.length>1?"Otra sugerencia":""}</button> <button type="button" class="otra" id="ver">Verla en el menú</button>`}
+$("ops").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;
+ if(elegido.has(a))elegido.delete(a);else{elegido.add(a);if(a==="c")elegido.delete("s");if(a==="s"){elegido.delete("c");elegido.delete("l")}if(a==="l")elegido.delete("s")}
+ opciones();sugerir()});
+$("res").addEventListener("click",e=>{if(e.target.id==="otra")sugerir();if(e.target.id==="ver"){fil="todo";hi=ultimo;carta();const el=$("m-"+ultimo.replace(/\W/g,""));if(el)el.scrollIntoView({behavior:"smooth",block:"center"})}});
+// abierto ahora (hora de Costa Rica)
+(function(){try{const p=new Intl.DateTimeFormat("en-US",{timeZone:"America/Costa_Rica",weekday:"short",hour:"numeric",hour12:false}).formatToParts(new Date());
+ const d=p.find(x=>x.type==="weekday").value,h=+p.find(x=>x.type==="hour").value%24;const abierto=d!=="Mon"&&h>=11&&h<19;
+ $("estado").classList.toggle("on",abierto);$("estadoT").textContent=abierto?"Abierto ahora · hasta las 7 p. m.":d==="Mon"?"Hoy lunes descansamos · abrimos mañana a las 11 a. m.":h<11?"Abrimos hoy a las 11 a. m.":"Ya cerramos por hoy · martes a domingo, 11 a. m. a 7 p. m."}catch(e){}})();
+// aparecer al bajar
+const io="IntersectionObserver" in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target)}}),{threshold:.12}):null;
+document.querySelectorAll(".rv").forEach(el=>io?io.observe(el):el.classList.add("in"));
+carta();opciones();
+</script>
+</body>
+</html>
