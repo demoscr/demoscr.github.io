@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Netsu Store CR · Tecnología, hogar y más · Pedidos por WhatsApp</title>
+<meta name="description" content="Tienda en línea de tecnología, hogar y ropa. Envíos a todo Costa Rica, pago por SINPE y pedidos por WhatsApp.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0b0f1e">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f1e;--bg2:#121832;--card:#141b36;--ln:rgba(255,255,255,.1);--tx:#f8fafc;--mu:#9aa4bf;--fu:#ff5a1f;--fu2:#ffb020;--na:#1e3a8a;--ve:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:40px}
+.w{max-width:1100px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;line-height:1.02}
+.bgfx{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(520px 380px at 100% 0%,rgba(255,90,31,.28),transparent 60%),radial-gradient(500px 420px at 0% 35%,rgba(30,58,138,.45),transparent 60%),var(--bg)}
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(11,15,30,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;gap:10px;height:60px}
+.logo{display:flex;align-items:center;gap:8px;font-family:"Bricolage Grotesque";font-weight:800;font-size:21px;letter-spacing:-.02em}
+.logo svg{width:28px;height:34px;filter:drop-shadow(0 0 10px rgba(255,90,31,.6))}
+.logo small{font-family:"Plus Jakarta Sans";font-weight:800;font-size:11px;background:var(--fu);color:#fff;padding:2px 6px;border-radius:6px;letter-spacing:.04em}
+.cartb{margin-left:auto;position:relative;background:rgba(255,255,255,.08);border:1px solid var(--ln);color:#fff;border-radius:14px;padding:9px 12px;font:800 14px "Plus Jakarta Sans";cursor:pointer;display:flex;gap:8px;align-items:center}
+.cartb b{background:var(--fu);border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+.cartb.bump{animation:bump .4s}
+@keyframes bump{40%{transform:scale(1.15)}}
+/* hero */
+.hero{padding:28px 0 8px}
+.tag{display:inline-flex;gap:8px;align-items:center;background:rgba(255,90,31,.14);border:1px solid rgba(255,90,31,.45);color:#ffb38f;font-weight:800;font-size:12.5px;padding:6px 12px;border-radius:99px;letter-spacing:.02em}
+.hero h1{font-size:clamp(38px,10.5vw,68px);margin-top:14px}
+.hero h1 span{background:linear-gradient(90deg,var(--fu),var(--fu2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#c9d1e6;font-size:17px;margin-top:12px;max-width:560px}
+.trust{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:20px}
+.trust div{background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:12px 10px;font-size:12.5px;font-weight:700;color:#c9d1e6}
+.trust i{display:block;font-style:normal;font-size:22px;margin-bottom:4px}
+.trust b{display:block;color:#fff;font-size:13.5px}
+/* destacado */
+.feat{margin-top:22px;border-radius:26px;overflow:hidden;position:relative;background:linear-gradient(135deg,#1a1208,#0b0f1e 60%);border:1px solid rgba(255,176,32,.35);display:grid;grid-template-columns:1.1fr .9fr;min-height:230px}
+.feat .tx{padding:22px 18px;position:relative;z-index:2}
+.feat .k{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--fu2);text-transform:uppercase}
+.feat h2{font-size:30px;margin-top:6px}
+.feat h2 span{color:var(--fu2)}
+.feat .pr{display:inline-block;margin-top:12px;background:var(--fu2);color:#1a1208;font-family:"Bricolage Grotesque";font-weight:800;font-size:28px;padding:4px 14px;border-radius:12px}
+.feat .pr small{font-size:14px}
+.feat .sm{color:#c9d1e6;font-size:13px;margin-top:10px;font-weight:600}
+.feat .vis{position:relative;display:grid;place-items:center}
+.feat .vis:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,176,32,.35),transparent 65%)}
+.feat .vis .em{font-size:110px;position:relative;animation:flo 3s ease-in-out infinite}
+.feat .vis img{position:relative;max-width:100%;max-height:260px;object-fit:contain}
+@keyframes flo{50%{transform:translateY(-8px) rotate(-3deg)}}
+.feat .add{margin-top:14px}
+/* filtros */
+.bar{position:sticky;top:60px;z-index:15;background:rgba(11,15,30,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:12px 0 10px;margin-top:22px}
+.srch{display:flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--ln);border-radius:16px;padding:0 14px}
+.srch input{flex:1;background:none;border:0;color:#fff;font:600 16px "Plus Jakarta Sans";padding:13px 0;outline:none;min-width:0}
+.srch input::placeholder{color:#5d6788}
+.cats{display:flex;gap:8px;overflow-x:auto;margin:10px -16px 0;padding:0 16px;scrollbar-width:none}
+.cats::-webkit-scrollbar{display:none}
+.cat{flex:none;background:var(--card);border:1.5px solid var(--ln);color:#c9d1e6;font:800 14px "Plus Jakarta Sans";padding:9px 14px;border-radius:99px;cursor:pointer}
+.cat.on{background:#fff;color:var(--bg);border-color:#fff}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:8px}
+.p{background:var(--card);border:1px solid var(--ln);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,border-color .2s}
+.p:hover{transform:translateY(-3px);border-color:rgba(255,90,31,.5)}
+.ph{position:relative;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
+.ph .em{font-size:64px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.4));transition:transform .3s}
+.p:hover .ph .em{transform:scale(1.1) rotate(-4deg)}
+.ph img{width:100%;height:100%;object-fit:cover}
+.ph .bd{position:absolute;top:8px;left:8px;background:var(--fu);color:#fff;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:99px;letter-spacing:.02em}
+.pb{padding:11px 11px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
+.pb h3{font-family:"Plus Jakarta Sans";font-weight:800;font-size:14.5px;letter-spacing:-.01em;line-height:1.2}
+.pb p{color:var(--mu);font-size:12px;font-weight:600;line-height:1.35}
+.pr2{margin-top:auto;padding-top:6px;font-weight:800;font-size:17px;color:var(--fu2)}
+.pr2 small{font-size:11px;color:var(--mu);font-weight:700}
+.pr2.c{font-size:13.5px;color:#c9d1e6}
+.add{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;border:0;border-radius:12px;padding:10px;font:800 13.5px "Plus Jakarta Sans";cursor:pointer;background:linear-gradient(135deg,var(--fu),#ff7a1a);color:#fff;margin-top:8px}
+.add.q{background:rgba(255,255,255,.08);color:#fff;border:1px solid var(--ln)}
+.qty{display:flex;align-items:center;justify-content:space-between;margin-top:8px;background:rgba(255,90,31,.14);border:1px solid rgba(255,90,31,.5);border-radius:12px;overflow:hidden}
+.qty button{background:none;border:0;color:#fff;font:800 18px "Plus Jakarta Sans";width:40px;height:38px;cursor:pointer}
+.qty b{font-size:15px}
+.vacio{grid-column:1/-1;text-align:center;color:var(--mu);padding:30px 0;font-weight:700}
+/* personalizados */
+.pers{margin-top:34px;border-radius:26px;padding:22px 18px;background:linear-gradient(135deg,#0e7490,#1e3a8a);position:relative;overflow:hidden}
+.pers:after{content:"🤙";position:absolute;right:-10px;bottom:-24px;font-size:150px;opacity:.18;transform:rotate(-12deg)}
+.pers .k{font-size:11px;font-weight:800;letter-spacing:.14em;color:#a5f3fc;text-transform:uppercase}
+.pers h2{font-size:30px;margin-top:6px}
+.pers p{color:#e0f2fe;margin-top:8px;font-size:15px;max-width:460px;position:relative;z-index:1}
+.pers .cols{display:flex;gap:8px;margin-top:14px;position:relative;z-index:1}
+.pers .cols span{width:30px;height:30px;border-radius:50%;border:2px solid rgba(255,255,255,.7)}
+.pers a{position:relative;z-index:1;display:inline-flex;margin-top:16px;background:#fff;color:#0b2a4a;font-weight:800;padding:12px 16px;border-radius:14px;text-decoration:none}
+/* cómo comprar */
+.pasos{margin-top:34px}
+.pasos h2{font-size:28px}
+.pl{display:grid;gap:10px;margin-top:14px}
+.pl div{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:14px}
+.pl i{font-style:normal;width:40px;height:40px;border-radius:12px;background:rgba(255,90,31,.15);display:grid;place-items:center;font-size:20px;flex:none}
+.pl b{display:block;font-size:15px}.pl span{color:var(--mu);font-size:13.5px;font-weight:600}
+footer{margin-top:40px;padding:26px 0 90px;text-align:center;color:var(--mu);font-size:13px;border-top:1px solid var(--ln)}
+footer b{color:#fff}
+footer a{color:#c9d1e6}
+/* carrito */
+.cbar{position:fixed;left:12px;right:12px;bottom:46px;z-index:25;background:linear-gradient(135deg,#16a34a,#15803d);color:#fff;border-radius:18px;padding:13px 16px;display:flex;align-items:center;gap:10px;font-weight:800;box-shadow:0 14px 40px rgba(22,163,74,.45);cursor:pointer;transform:translateY(160%);transition:transform .35s cubic-bezier(.3,1.4,.5,1);border:0;font-family:inherit;font-size:15px;max-width:560px;margin:0 auto}
+.cbar.on{transform:none}
+.cbar span{margin-left:auto}
+.ov{position:fixed;inset:0;z-index:40;background:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .25s}
+.ov.on{opacity:1;pointer-events:auto}
+.dr{position:fixed;left:0;right:0;bottom:0;z-index:41;background:#0f1530;border-radius:26px 26px 0 0;max-height:92vh;overflow:auto;transform:translateY(100%);transition:transform .35s cubic-bezier(.2,.9,.3,1);padding:18px 16px calc(20px + env(safe-area-inset-bottom));max-width:620px;margin:0 auto;border:1px solid var(--ln)}
+.dr.on{transform:none}
+.dr .hd{display:flex;align-items:center;justify-content:space-between}
+.dr h2{font-size:26px}
+.x{background:rgba(255,255,255,.08);border:0;color:#fff;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+.li{display:flex;gap:10px;align-items:center;padding:12px 0;border-bottom:1px solid var(--ln)}
+.li .em{width:46px;height:46px;border-radius:12px;display:grid;place-items:center;font-size:24px;flex:none;overflow:hidden}
+.li .em img{width:100%;height:100%;object-fit:cover}
+.li .t{flex:1;min-width:0}.li .t b{display:block;font-size:14px}.li .t small{color:var(--mu);font-weight:700;font-size:12px}
+.li .qty{margin:0;width:112px}
+.li .qty button{width:34px;height:32px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px;font-weight:800}
+.tot b{font-size:24px;color:var(--fu2);font-family:"Bricolage Grotesque"}
+.nota{color:var(--mu);font-size:12.5px;margin-top:4px}
+.f{display:grid;gap:10px;margin-top:16px}
+.f label{display:grid;gap:6px;font-weight:800;font-size:13.5px}
+.f input,.f select,.f textarea{font:600 16px "Plus Jakarta Sans";padding:13px;border-radius:12px;border:1.5px solid var(--ln);background:#0b0f1e;color:#fff;width:100%}
+.f textarea{min-height:64px;resize:vertical}
+.f input:focus,.f select:focus,.f textarea:focus{outline:none;border-color:var(--fu)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.seg button{background:#0b0f1e;border:1.5px solid var(--ln);color:#c9d1e6;border-radius:12px;padding:12px;font:800 14px "Plus Jakarta Sans";cursor:pointer}
+.seg button.on{border-color:var(--fu);color:#fff;background:rgba(255,90,31,.12)}
+.send{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;border:0;border-radius:16px;padding:16px;font:800 17px "Plus Jakarta Sans";cursor:pointer;background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;margin-top:6px}
+.send svg,.cbar svg{width:22px;height:22px;fill:#fff;flex:none}
+.flota{position:fixed;right:14px;bottom:110px;z-index:24;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.flota svg{width:30px;height:30px;fill:#fff}
+.muestra{position:fixed;left:0;right:0;bottom:0;z-index:30;background:#1e3a8a;color:#fff;font-size:12.5px;font-weight:700;text-align:center;padding:9px 12px}
+.toast{position:fixed;left:50%;top:72px;z-index:50;transform:translate(-50%,-30px);opacity:0;background:#fff;color:#0b0f1e;font-weight:800;font-size:14px;padding:10px 16px;border-radius:99px;transition:all .3s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(min-width:720px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.feat h2{font-size:40px}}
+@media(min-width:1000px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div class="bgfx"></div>
+<header><div class="w">
+ <div class="logo"><svg viewBox="0 0 28 34" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff3d00"/><stop offset=".6" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ffc233"/></linearGradient></defs><path d="M14 1c2 6 9 9 9 18a9 9 0 0 1-18 0c0-4 2-7 4-9 0 3 1 5 3 6-1-6 0-11 2-15z" fill="url(#fg)"/><path d="M14 17c1 3 5 4 5 8a5 5 0 0 1-10 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 0-4 1-6z" fill="#ffd86b"/></svg>Netsu Store<small>CR</small></div>
+ <button class="cartb" id="cartb" type="button">🛒 Pedido <b id="cn">0</b></button>
+</div></header>
+
+<div class="w">
+ <section class="hero">
+  <span class="tag">🔥 Tienda en línea · Bless!</span>
+  <h1>Tecnología, hogar y más, <span>directo a su casa.</span></h1>
+  <p>Escoja lo que le gusta, arme su pedido y le llega escrito a nuestro WhatsApp. Envíos a todo Costa Rica.</p>
+  <div class="trust">
+   <div><i>🚚</i><b>Envíos</b>a todo Costa Rica</div>
+   <div><i>💳</i><b>SINPE</b>Móvil</div>
+   <div><i>💬</i><b>Pedidos</b>por WhatsApp</div>
+  </div>
+
+  <div class="feat" id="feat"></div>
+ </section>
+
+ <div class="bar" id="catalogo">
+  <label class="srch">🔍<input id="q" type="search" placeholder="Buscar: cámara, termo, luces…" aria-label="Buscar productos"></label>
+  <div class="cats" id="cats"></div>
+ </div>
+ <div class="grid" id="grid"></div>
+
+ <section class="pers">
+  <p class="k">Personalizados · grabado láser</p>
+  <h2>Un regalo con su nombre, su logo o su frase</h2>
+  <p>Portalatas de acero inoxidable con grabado láser. Ideales para regalos y souvenirs. Personalizados desde ₡9.000.</p>
+  <div class="cols"><span style="background:#f8fafc"></span><span style="background:#111827"></span><span style="background:#dc2626"></span><span style="background:#1e3a8a"></span><span style="background:#2dd4bf"></span></div>
+  <a href="#" id="persA">✏️ Quiero uno personalizado</a>
+ </section>
+
+ <section class="pasos">
+  <h2>Así de fácil compra</h2>
+  <div class="pl">
+   <div><i>🛒</i><span><b>1. Escoja sus productos</b>Toque "Agregar" en lo que le guste.</span></div>
+   <div><i>📝</i><span><b>2. Ponga sus datos</b>Nombre y a dónde se lo enviamos.</span></div>
+   <div><i>💬</i><span><b>3. Envíe por WhatsApp</b>Le confirmamos el envío y paga por SINPE.</span></div>
+  </div>
+ </section>
+</div>
+
+<footer><div class="w"><b>Netsu Store CR</b> 🔥 Tecnología, hogar y ropa<br>Envíos a todo Costa Rica · SINPE · <a id="waF" href="#">WhatsApp 7280-0252</a><br>Bless!</div></footer>
+
+<button class="cbar" id="cbar" type="button"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><em id="cbT" style="font-style:normal">Ver mi pedido</em><span id="cbP"></span></button>
+<a class="flota" id="flota" href="#" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<div class="ov" id="ov"></div>
+<div class="dr" id="dr" role="dialog" aria-label="Su pedido">
+ <div class="hd"><h2>Su pedido</h2><button class="x" id="x" type="button" aria-label="Cerrar">✕</button></div>
+ <div id="lis"></div>
+ <div class="tot"><span>Total de productos</span><b id="tt"></b></div>
+ <p class="nota" id="tn">El costo del envío se confirma por WhatsApp. Los productos marcados "Consultar" se cotizan en el chat.</p>
+ <div class="f">
+  <label>Su nombre<input id="nom" autocomplete="name" maxlength="60"></label>
+  <label id="dirL">¿A dónde se lo enviamos? <small style="color:var(--mu);font-weight:600">Provincia y dirección</small><input id="dir" maxlength="160" placeholder="Ej.: Heredia, San Pablo, del parque 200 m norte"></label>
+  <label>Nota (opcional)<textarea id="nt" maxlength="300" placeholder="Color, texto para grabar, horario…"></textarea></label>
+  <button class="send" id="send" type="button"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar pedido por WhatsApp</button>
+ </div>
+</div>
+<div class="toast" id="toast"></div>
+<div class="muestra">Página de muestra hecha para Netsu Store CR · Si le gusta, es suya</div>
+
+<script>
+const WA='50672800252';
+/* Para poner la foto real de un producto: guardar la imagen en netsu/img/ y escribir foto:'img/nombre.jpg' */
+const P=[
+ {id:'cam',n:'Cámara WiFi V380 Pro',d:'Doble lente. Seguridad inteligente para su hogar. Entrega en 1–2 días hábiles.',p:25000,u:' c/u',c:'Tecnología',e:'📹',g:'linear-gradient(145deg,#2a1a08,#0b0f1e)',foto:''},
+ {id:'lat',n:'Portalatas Pura Vida',d:'Acero inoxidable con grabado láser. Varios colores.',p:7000,pre:'Desde ',c:'Personalizados',e:'🥤',g:'linear-gradient(145deg,#0e7490,#38bdf8)',foto:''},
+ {id:'latp',n:'Portalatas personalizado',d:'Con su nombre, logo o frase. Ideal para regalar.',p:9000,pre:'Desde ',c:'Personalizados',e:'🤙',g:'linear-gradient(145deg,#f97316,#fb923c)',bd:'Regalo',foto:''},
+ {id:'sol',n:'Luces solares para jardín',d:'Energía solar, sin cables. Pack de 6 unidades.',p:14190,lab:'₡2.365 c/u · pack x6',c:'Hogar',e:'🏮',g:'linear-gradient(145deg,#1a2e1a,#0b0f1e)',foto:''},
+ {id:'inf',n:'Inflador digital portátil',d:'Infla llantas en minutos, con pantalla digital.',p:14900,c:'Carro',e:'🛞',g:'linear-gradient(145deg,#111827,#374151)',foto:''},
+ {id:'shoe',n:'Shoes Dry · secador de zapatos',d:'Seca sus zapatos rápido y sin olores.',p:9900,c:'Hogar',e:'👟',g:'linear-gradient(145deg,#e2e8f0,#94a3b8)',foto:''},
+ {id:'led',n:'Tira LED RGB con control',d:'Luces de colores para el TV o el cuarto, con control remoto.',p:0,c:'Hogar',e:'🌈',g:'linear-gradient(145deg,#7c3aed,#db2777 55%,#f97316)',foto:''},
+ {id:'comp',n:'Compresor portátil con arrancador',d:'Arranca la batería del carro e infla llantas.',p:0,c:'Carro',e:'🔋',g:'linear-gradient(145deg,#0f172a,#1e40af)',foto:''},
+ {id:'push',n:'Tabla de entrenamiento plegable',d:'Entrene en casa: lagartijas y más.',p:0,c:'Deporte',e:'💪',g:'linear-gradient(145deg,#064e3b,#10b981)',foto:''},
+ {id:'termo',n:'Termo con parlante',d:'Su bebida fría y su música en un solo termo.',p:0,c:'Tecnología',e:'🔊',g:'linear-gradient(145deg,#c026d3,#22d3ee)',foto:''},
+ {id:'fria',n:'Portalatas "Mantené tu cerveza fría"',d:'Diseño tico, mantiene la lata fría.',p:0,c:'Personalizados',e:'🍺',g:'linear-gradient(145deg,#0c4a6e,#0ea5e9)',foto:''},
+ {id:'vaso',n:'Vasos térmicos personalizados',d:'Con el diseño que usted quiera.',p:0,c:'Personalizados',e:'🧋',g:'linear-gradient(145deg,#a16207,#fde047)',foto:''}
+];
+const CATS=['Todo',...new Set(P.map(x=>x.c))];
+const $=id=>document.getElementById(id);
+const fmt=n=>'₡'+n.toLocaleString('es-CR').replace(/[\s,  ]/g,'.');
+const cart={};let cat='Todo',ent='Envío';
+const vis=x=>x.foto?`<img src="${x.foto}" alt="${x.n}" loading="lazy">`:`<span class="em">${x.e}</span>`;
+const priceHTML=x=>x.p?`<div class="pr2">${x.lab?x.lab:`${x.pre||''}${fmt(x.p)}${x.u?`<small>${x.u}</small>`:''}`}</div>`:`<div class="pr2 c">💬 Consultar precio</div>`;
+// destacado
+const F=P[0];
+$('feat').innerHTML=`<div class="tx"><p class="k">⭐ Destacado</p><h2>${F.n.replace('V380 Pro','<span>V380 Pro</span>')}</h2><div class="pr">${fmt(F.p)}<small> c/u</small></div><p class="sm">Seguridad inteligente para su hogar · Entrega en 1–2 días hábiles</p><div class="add-w" data-id="${F.id}"></div></div><div class="vis">${F.foto?`<img src="${F.foto}" alt="${F.n}">`:`<span class="em">${F.e}</span>`}</div>`;
+$('cats').innerHTML=CATS.map(c=>`<button type="button" class="cat${c==='Todo'?' on':''}" data-c="${c}">${c}</button>`).join('');
+document.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{cat=b.dataset.c;document.querySelectorAll('.cat').forEach(x=>x.classList.toggle('on',x===b));render()});
+$('q').addEventListener('input',render);
+function ctrl(id){const q=cart[id]||0,x=P.find(p=>p.id===id);return q?`<div class="qty"><button type="button" data-m="${id}" aria-label="Quitar uno">−</button><b>${q}</b><button type="button" data-a="${id}" aria-label="Agregar uno">+</button></div>`:`<button type="button" class="add${x.p?'':' q'}" data-a="${id}">${x.p?'＋ Agregar':'＋ Agregar y consultar'}</button>`}
+function render(){
+ const t=$('q').value.trim().toLowerCase();
+ const L=P.filter(x=>(cat==='Todo'||x.c===cat)&&(!t||(x.n+' '+x.d+' '+x.c).toLowerCase().includes(t)));
+ $('grid').innerHTML=L.length?L.map(x=>`<article class="p"><div class="ph" style="background:${x.g}">${vis(x)}${x.bd?`<span class="bd">${x.bd}</span>`:''}</div><div class="pb"><h3>${x.n}</h3><p>${x.d}</p>${priceHTML(x)}<div class="add-w" data-id="${x.id}"></div></div></article>`).join(''):`<p class="vacio">No encontramos eso. Escríbanos y se lo buscamos 💬</p>`;
+ paint();
+}
+function paint(){
+ document.querySelectorAll('.add-w').forEach(w=>w.innerHTML=ctrl(w.dataset.id));
+ const ids=Object.keys(cart),n=ids.reduce((s,i)=>s+cart[i],0),tot=ids.reduce((s,i)=>s+cart[i]*(P.find(x=>x.id===i).p||0),0),hasC=ids.some(i=>!P.find(x=>x.id===i).p);
+ $('cn').textContent=n;$('cbar').classList.toggle('on',n>0);$('cbT').textContent=`Ver mi pedido (${n})`;$('cbP').textContent=tot?fmt(tot)+(hasC?' + consultar':''):'';
+ $('lis').innerHTML=ids.length?ids.map(i=>{const x=P.find(p=>p.id===i);return `<div class="li"><span class="em" style="background:${x.g}">${x.foto?`<img src="${x.foto}" alt="">`:x.e}</span><span class="t"><b>${x.n}</b><small>${x.p?fmt(x.p*cart[i]):'Consultar precio'}</small></span>${ctrl(i)}</div>`}).join(''):'<p class="vacio">Todavía no agregó productos.</p>';
+ $('tt').textContent=fmt(tot)+(hasC?' + consultar':'');
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-a]'),m=e.target.closest('[data-m]');
+ if(a){const i=a.dataset.a;cart[i]=(cart[i]||0)+1;paint();$('cartb').classList.remove('bump');void $('cartb').offsetWidth;$('cartb').classList.add('bump');toast('Agregado: '+P.find(x=>x.id===i).n)}
+ if(m){const i=m.dataset.m;cart[i]--;if(cart[i]<=0)delete cart[i];paint()}
+});
+let tt;function toast(s){const t=$('toast');t.textContent='✓ '+s;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),1400)}
+const open=v=>{$('dr').classList.toggle('on',v);$('ov').classList.toggle('on',v)};
+$('cartb').onclick=$('cbar').onclick=()=>open(true);$('x').onclick=$('ov').onclick=()=>open(false);
+document.querySelectorAll('.seg button').forEach(b=>b.onclick=()=>{ent=b.dataset.e;document.querySelectorAll('.seg button').forEach(x=>x.classList.toggle('on',x===b));$('dirL').style.display=ent==='Envío'?'grid':'none'});
+$('send').onclick=()=>{
+ const ids=Object.keys(cart);if(!ids.length){open(false);document.getElementById('catalogo').scrollIntoView({behavior:'smooth'});return}
+ const nom=$('nom').value.trim();if(!nom){$('nom').focus();return}
+ const dir=$('dir').value.trim();if(ent==='Envío'&&!dir){$('dir').focus();return}
+ let tot=0,m=`Hola Netsu Store 👋 Quiero hacer este pedido:\n\n`;
+ ids.forEach(i=>{const x=P.find(p=>p.id===i);if(x.p){tot+=x.p*cart[i];m+=`• ${cart[i]} x ${x.n}${x.lab?' (pack x6)':''} — ${fmt(x.p*cart[i])}\n`}else m+=`• ${cart[i]} x ${x.n} — (consultar precio)\n`});
+ if(tot)m+=`\nTotal de productos: ${fmt(tot)}\n`;
+ m+=`\nNombre: ${nom}\nEntrega: ${ent}${ent==='Envío'?` — ${dir}`:''}\n`;
+ const nt=$('nt').value.trim();if(nt)m+=`Nota: ${nt}\n`;
+ m+=`\nPago por SINPE. ¿Me confirman el envío? 🙌`;
+ location.href=`https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+};
+const pre=t=>`https://wa.me/${WA}?text=${encodeURIComponent(t)}`;
+$('flota').href=$('waF').href=pre('Hola Netsu Store 👋 vengo de su página y tengo una consulta.');
+$('persA').href=pre('Hola Netsu Store 👋 Quiero un portalatas personalizado. El texto o logo sería: ');
+render();
+</script>
+</body>
+</html>
