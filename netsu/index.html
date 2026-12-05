@@ -21,14 +21,16 @@ h1,h2,h3{font-family:"Bricolage Grotesque","Plus Jakarta Sans",sans-serif;letter
 header{position:sticky;top:0;z-index:20;background:rgba(11,15,30,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
 header .w{display:flex;align-items:center;gap:10px;height:60px}
 .logo{display:flex;align-items:center;gap:8px;font-family:"Bricolage Grotesque";font-weight:800;font-size:21px;letter-spacing:-.02em}
-.logo svg{width:28px;height:34px;filter:drop-shadow(0 0 10px rgba(255,90,31,.6))}
+.logo img{width:38px;height:38px;border-radius:50%;box-shadow:0 0 0 2px rgba(255,90,31,.7),0 0 18px rgba(255,90,31,.5)}
 .logo small{font-family:"Plus Jakarta Sans";font-weight:800;font-size:11px;background:var(--fu);color:#fff;padding:2px 6px;border-radius:6px;letter-spacing:.04em}
 .cartb{margin-left:auto;position:relative;background:rgba(255,255,255,.08);border:1px solid var(--ln);color:#fff;border-radius:14px;padding:9px 12px;font:800 14px "Plus Jakarta Sans";cursor:pointer;display:flex;gap:8px;align-items:center}
 .cartb b{background:var(--fu);border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px;padding:0 6px}
 .cartb.bump{animation:bump .4s}
 @keyframes bump{40%{transform:scale(1.15)}}
 /* hero */
-.hero{padding:28px 0 8px}
+.hero{padding:28px 0 8px;position:relative}
+.hbg{position:absolute;left:-16px;right:-16px;top:0;height:470px;background:linear-gradient(180deg,rgba(11,15,30,.55) 0%,rgba(11,15,30,.78) 55%,var(--bg) 100%),url(img/led.jpg) center 30%/cover;z-index:-1;border-radius:0 0 30px 30px}
+@media(min-width:1100px){.hbg{left:0;right:0;border-radius:30px}}
 .tag{display:inline-flex;gap:8px;align-items:center;background:rgba(255,90,31,.14);border:1px solid rgba(255,90,31,.45);color:#ffb38f;font-weight:800;font-size:12.5px;padding:6px 12px;border-radius:99px;letter-spacing:.02em}
 .hero h1{font-size:clamp(38px,10.5vw,68px);margin-top:14px}
 .hero h1 span{background:linear-gradient(90deg,var(--fu),var(--fu2));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -43,13 +45,14 @@ header .w{display:flex;align-items:center;gap:10px;height:60px}
 .feat .k{font-size:11px;font-weight:800;letter-spacing:.14em;color:var(--fu2);text-transform:uppercase}
 .feat h2{font-size:30px;margin-top:6px}
 .feat h2 span{color:var(--fu2)}
-.feat .pr{display:inline-block;margin-top:12px;background:var(--fu2);color:#1a1208;font-family:"Bricolage Grotesque";font-weight:800;font-size:28px;padding:4px 14px;border-radius:12px}
+.feat .pr{display:inline-block;white-space:nowrap;margin-top:12px;background:var(--fu2);color:#1a1208;font-family:"Bricolage Grotesque";font-weight:800;font-size:24px;padding:4px 14px;border-radius:12px}
 .feat .pr small{font-size:14px}
 .feat .sm{color:#c9d1e6;font-size:13px;margin-top:10px;font-weight:600}
 .feat .vis{position:relative;display:grid;place-items:center}
 .feat .vis:before{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(255,176,32,.35),transparent 65%)}
 .feat .vis .em{font-size:110px;position:relative;animation:flo 3s ease-in-out infinite}
-.feat .vis img{position:relative;max-width:100%;max-height:260px;object-fit:contain}
+.feat .vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:90% 62%}
+.feat .vis{min-height:230px}
 @keyframes flo{50%{transform:translateY(-8px) rotate(-3deg)}}
 .feat .add{margin-top:14px}
 /* filtros */
@@ -67,8 +70,11 @@ header .w{display:flex;align-items:center;gap:10px;height:60px}
 .p:hover{transform:translateY(-3px);border-color:rgba(255,90,31,.5)}
 .ph{position:relative;aspect-ratio:1/1;display:grid;place-items:center;overflow:hidden}
 .ph .em{font-size:64px;filter:drop-shadow(0 10px 20px rgba(0,0,0,.4));transition:transform .3s}
-.p:hover .ph .em{transform:scale(1.1) rotate(-4deg)}
+.p:hover .ph .em,.p:hover .ph img{transform:scale(1.06)}
+.ph img{transition:transform .4s}
 .ph img{width:100%;height:100%;object-fit:cover}
+.ph img[src*="led.jpg"]{object-position:88% 80%}
+.ph img[src*="camara"]{object-position:75% 50%}
 .ph .bd{position:absolute;top:8px;left:8px;background:var(--fu);color:#fff;font-size:10.5px;font-weight:800;padding:3px 8px;border-radius:99px;letter-spacing:.02em}
 .pb{padding:11px 11px 12px;display:flex;flex-direction:column;gap:4px;flex:1}
 .pb h3{font-family:"Plus Jakarta Sans";font-weight:800;font-size:14.5px;letter-spacing:-.01em;line-height:1.2}
@@ -83,8 +89,8 @@ header .w{display:flex;align-items:center;gap:10px;height:60px}
 .qty b{font-size:15px}
 .vacio{grid-column:1/-1;text-align:center;color:var(--mu);padding:30px 0;font-weight:700}
 /* personalizados */
-.pers{margin-top:34px;border-radius:26px;padding:22px 18px;background:linear-gradient(135deg,#0e7490,#1e3a8a);position:relative;overflow:hidden}
-.pers:after{content:"🤙";position:absolute;right:-10px;bottom:-24px;font-size:150px;opacity:.18;transform:rotate(-12deg)}
+.pers{margin-top:34px;border-radius:26px;padding:22px 18px 22px;background:linear-gradient(90deg,rgba(8,47,73,.96) 0%,rgba(8,47,73,.85) 55%,rgba(8,47,73,.2) 100%),url(img/portalatas.jpg) right 40%/cover;position:relative;overflow:hidden;min-height:300px}
+
 .pers .k{font-size:11px;font-weight:800;letter-spacing:.14em;color:#a5f3fc;text-transform:uppercase}
 .pers h2{font-size:30px;margin-top:6px}
 .pers p{color:#e0f2fe;margin-top:8px;font-size:15px;max-width:460px;position:relative;z-index:1}
@@ -143,12 +149,13 @@ footer a{color:#c9d1e6}
 <body>
 <div class="bgfx"></div>
 <header><div class="w">
- <div class="logo"><svg viewBox="0 0 28 34" aria-hidden="true"><defs><linearGradient id="fg" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ff3d00"/><stop offset=".6" stop-color="#ff7a1a"/><stop offset="1" stop-color="#ffc233"/></linearGradient></defs><path d="M14 1c2 6 9 9 9 18a9 9 0 0 1-18 0c0-4 2-7 4-9 0 3 1 5 3 6-1-6 0-11 2-15z" fill="url(#fg)"/><path d="M14 17c1 3 5 4 5 8a5 5 0 0 1-10 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 0-4 1-6z" fill="#ffd86b"/></svg>Netsu Store<small>CR</small></div>
+ <div class="logo"><img src="img/logo.png" alt="Netsu Store" width="38" height="38">Netsu Store<small>CR</small></div>
  <button class="cartb" id="cartb" type="button">🛒 Pedido <b id="cn">0</b></button>
 </div></header>
 
 <div class="w">
  <section class="hero">
+  <div class="hbg"></div>
   <span class="tag">🔥 Tienda en línea · Bless!</span>
   <h1>Tecnología, hogar y más, <span>directo a su casa.</span></h1>
   <p>Escoja lo que le gusta, arme su pedido y le llega escrito a nuestro WhatsApp. Envíos a todo Costa Rica.</p>
@@ -210,18 +217,18 @@ footer a{color:#c9d1e6}
 const WA='50672800252';
 /* Para poner la foto real de un producto: guardar la imagen en netsu/img/ y escribir foto:'img/nombre.jpg' */
 const P=[
- {id:'cam',n:'Cámara WiFi V380 Pro',d:'Doble lente. Seguridad inteligente para su hogar. Entrega en 1–2 días hábiles.',p:25000,u:' c/u',c:'Tecnología',e:'📹',g:'linear-gradient(145deg,#2a1a08,#0b0f1e)',foto:''},
- {id:'lat',n:'Portalatas Pura Vida',d:'Acero inoxidable con grabado láser. Varios colores.',p:7000,pre:'Desde ',c:'Personalizados',e:'🥤',g:'linear-gradient(145deg,#0e7490,#38bdf8)',foto:''},
- {id:'latp',n:'Portalatas personalizado',d:'Con su nombre, logo o frase. Ideal para regalar.',p:9000,pre:'Desde ',c:'Personalizados',e:'🤙',g:'linear-gradient(145deg,#f97316,#fb923c)',bd:'Regalo',foto:''},
- {id:'sol',n:'Luces solares para jardín',d:'Energía solar, sin cables. Pack de 6 unidades.',p:14190,lab:'₡2.365 c/u · pack x6',c:'Hogar',e:'🏮',g:'linear-gradient(145deg,#1a2e1a,#0b0f1e)',foto:''},
- {id:'inf',n:'Inflador digital portátil',d:'Infla llantas en minutos, con pantalla digital.',p:14900,c:'Carro',e:'🛞',g:'linear-gradient(145deg,#111827,#374151)',foto:''},
- {id:'shoe',n:'Shoes Dry · secador de zapatos',d:'Seca sus zapatos rápido y sin olores.',p:9900,c:'Hogar',e:'👟',g:'linear-gradient(145deg,#e2e8f0,#94a3b8)',foto:''},
- {id:'led',n:'Tira LED RGB con control',d:'Luces de colores para el TV o el cuarto, con control remoto.',p:0,c:'Hogar',e:'🌈',g:'linear-gradient(145deg,#7c3aed,#db2777 55%,#f97316)',foto:''},
- {id:'comp',n:'Compresor portátil con arrancador',d:'Arranca la batería del carro e infla llantas.',p:0,c:'Carro',e:'🔋',g:'linear-gradient(145deg,#0f172a,#1e40af)',foto:''},
- {id:'push',n:'Tabla de entrenamiento plegable',d:'Entrene en casa: lagartijas y más.',p:0,c:'Deporte',e:'💪',g:'linear-gradient(145deg,#064e3b,#10b981)',foto:''},
- {id:'termo',n:'Termo con parlante',d:'Su bebida fría y su música en un solo termo.',p:0,c:'Tecnología',e:'🔊',g:'linear-gradient(145deg,#c026d3,#22d3ee)',foto:''},
- {id:'fria',n:'Portalatas "Mantené tu cerveza fría"',d:'Diseño tico, mantiene la lata fría.',p:0,c:'Personalizados',e:'🍺',g:'linear-gradient(145deg,#0c4a6e,#0ea5e9)',foto:''},
- {id:'vaso',n:'Vasos térmicos personalizados',d:'Con el diseño que usted quiera.',p:0,c:'Personalizados',e:'🧋',g:'linear-gradient(145deg,#a16207,#fde047)',foto:''}
+ {id:'cam',n:'Cámara WiFi V380 Pro',d:'Doble lente. Seguridad inteligente para su hogar. Entrega en 1–2 días hábiles.',p:25000,u:' c/u',c:'Tecnología',e:'📹',g:'linear-gradient(145deg,#2a1a08,#0b0f1e)',foto:'img/camara.jpg'},
+ {id:'lat',n:'Portalatas Pura Vida',d:'Acero inoxidable con grabado láser. Varios colores.',p:7000,pre:'Desde ',c:'Personalizados',e:'🥤',g:'linear-gradient(145deg,#0e7490,#38bdf8)',foto:'img/portalatas.jpg'},
+ {id:'latp',n:'Portalatas personalizado',d:'Con su nombre, logo o frase. Ideal para regalar.',p:9000,pre:'Desde ',c:'Personalizados',e:'🤙',g:'linear-gradient(145deg,#f97316,#fb923c)',bd:'Regalo',foto:'img/t_portalatas_t.jpg'},
+ {id:'sol',n:'Luces solares para jardín',d:'Energía solar, sin cables. Pack de 6 unidades.',p:14190,lab:'₡2.365 c/u · pack x6',c:'Hogar',e:'🏮',g:'linear-gradient(145deg,#1a2e1a,#0b0f1e)',foto:'img/solar.jpg'},
+ {id:'inf',n:'Inflador digital portátil',d:'Infla llantas en minutos, con pantalla digital.',p:14900,c:'Carro',e:'🛞',g:'linear-gradient(145deg,#111827,#374151)',foto:'img/t_inflador.jpg'},
+ {id:'shoe',n:'Shoes Dry · secador de zapatos',d:'Seca sus zapatos rápido y sin olores.',p:9900,c:'Hogar',e:'👟',g:'linear-gradient(145deg,#e2e8f0,#94a3b8)',foto:'img/t_shoes.jpg'},
+ {id:'led',n:'Tira LED RGB con control',d:'Luces de colores para el TV o el cuarto, con control remoto.',p:0,c:'Hogar',e:'🌈',g:'linear-gradient(145deg,#7c3aed,#db2777 55%,#f97316)',foto:'img/led.jpg'},
+ {id:'comp',n:'Compresor portátil con arrancador',d:'Arranca la batería del carro e infla llantas.',p:0,c:'Carro',e:'🔋',g:'linear-gradient(145deg,#0f172a,#1e40af)',foto:'img/t_compresor.jpg'},
+ {id:'push',n:'Tabla de entrenamiento plegable',d:'Entrene en casa: lagartijas y más.',p:0,c:'Deporte',e:'💪',g:'linear-gradient(145deg,#064e3b,#10b981)',foto:'img/t_tabla.jpg'},
+ {id:'termo',n:'Termo con parlante',d:'Su bebida fría y su música en un solo termo.',p:0,c:'Tecnología',e:'🔊',g:'linear-gradient(145deg,#c026d3,#22d3ee)',foto:'img/t_termo.jpg'},
+ {id:'fria',n:'Portalatas "Mantené tu cerveza fría"',d:'Diseño tico, mantiene la lata fría.',p:0,c:'Personalizados',e:'🍺',g:'linear-gradient(145deg,#0c4a6e,#0ea5e9)',foto:'img/t_cerveza.jpg'},
+ {id:'vaso',n:'Vasos térmicos personalizados',d:'Con el diseño que usted quiera.',p:0,c:'Personalizados',e:'🧋',g:'linear-gradient(145deg,#a16207,#fde047)',foto:'img/t_vasos.jpg'}
 ];
 const CATS=['Todo',...new Set(P.map(x=>x.c))];
 const $=id=>document.getElementById(id);
