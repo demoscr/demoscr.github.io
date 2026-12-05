@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Richi's Express · Pida aquí · Tejar, El Guarco</title>
+<meta name="description" content="Hamburguesas, pollo, alitas, pizzas, arroces y casados. Escoja, arme su pedido y le llega directo al WhatsApp de Richi's Express.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e0b07">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0e0b07;--bg2:#17120b;--card:#1b150d;--ln:rgba(255,255,255,.09);--tx:#fffaf0;--mu:#b9ac95;--am:#ffc21a;--am2:#ff8a00;--ro:#e8322b;--ve:#22c55e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.45;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:96px}
+.w{max-width:980px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:"Bricolage Grotesque","Plus Jakarta Sans",sans-serif;letter-spacing:-.03em;line-height:1.02}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+/* header */
+header{position:sticky;top:0;z-index:30;background:rgba(14,11,7,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;gap:10px;height:60px}
+.logo{display:flex;align-items:center;gap:9px;white-space:nowrap;font-family:"Bricolage Grotesque";font-weight:800;font-size:20px;letter-spacing:-.02em}
+.logo i{font-style:normal;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;font-size:20px;background:linear-gradient(135deg,var(--am),var(--am2));box-shadow:0 6px 18px rgba(255,160,0,.35)}
+.logo span{color:var(--am)}
+.est{margin-left:auto;display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;padding:6px 10px;border-radius:99px;background:rgba(34,197,94,.12);color:#86efac;border:1px solid rgba(34,197,94,.35);white-space:nowrap}
+.est:before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;box-shadow:0 0 0 3px rgba(34,197,94,.25);animation:pu 1.6s infinite}
+.est.off{background:rgba(232,50,43,.12);color:#fca5a5;border-color:rgba(232,50,43,.4)}
+.est.off:before{animation:none;box-shadow:none}
+@keyframes pu{50%{opacity:.35}}
+/* hero */
+.hero{position:relative;padding:30px 0 6px;overflow:hidden}
+.hbg{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,11,7,.35),rgba(14,11,7,.82) 55%,var(--bg)),url(img/hero.jpg) center 35%/cover;z-index:-1;transform:scale(1.08)}
+.tag{display:inline-flex;gap:7px;align-items:center;background:rgba(255,194,26,.14);border:1px solid rgba(255,194,26,.45);color:#ffe08a;font-weight:800;font-size:12.5px;padding:6px 12px;border-radius:99px}
+.hero h1{font-size:clamp(40px,11vw,70px);margin-top:14px;text-shadow:0 4px 30px rgba(0,0,0,.5)}
+.hero h1 span{background:linear-gradient(90deg,var(--am),var(--am2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:#e7dcc6;font-size:17px;margin-top:12px;max-width:540px}
+.pasos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:20px}
+.pasos div{background:rgba(27,21,13,.82);border:1px solid var(--ln);border-radius:16px;padding:11px 10px;font-size:12.5px;font-weight:700;color:var(--mu)}
+.pasos b{display:block;color:#fff;font-size:14px;margin-top:3px}
+.pasos em{font-style:normal;display:inline-grid;place-items:center;width:24px;height:24px;border-radius:8px;background:var(--am);color:#1a1208;font-weight:800;font-size:13px}
+/* destacados */
+.sec{margin-top:26px}
+.sec h2{font-size:26px;display:flex;align-items:center;gap:8px}
+.sec .sub{color:var(--mu);font-size:14px;margin-top:4px}
+.dest{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 16px 6px;margin:0 -16px;scrollbar-width:none}
+.dest::-webkit-scrollbar{display:none}
+.dc{flex:0 0 74%;max-width:300px;scroll-snap-align:start;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid rgba(255,194,26,.25);position:relative}
+.dc img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.dc .in{position:absolute;left:0;right:0;bottom:0;padding:40px 14px 14px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.88) 45%)}
+.dc h3{font-size:21px}
+.dc .pr{font-family:"Bricolage Grotesque";font-weight:800;font-size:22px;color:var(--am)}
+.dc .row{display:flex;align-items:center;justify-content:space-between;margin-top:6px;gap:8px}
+.dc .lbl{position:absolute;top:12px;left:12px;background:var(--ro);color:#fff;font-size:11px;font-weight:800;padding:4px 9px;border-radius:99px;letter-spacing:.04em}
+/* filtros */
+.bar{position:sticky;top:60px;z-index:20;background:rgba(14,11,7,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:10px 0 8px;margin-top:24px;border-bottom:1px solid var(--ln)}
+.srch{display:flex;align-items:center;gap:10px;background:var(--card);border:1.5px solid var(--ln);border-radius:15px;padding:0 14px}
+.srch input{flex:1;min-width:0;background:none;border:0;outline:0;color:#fff;font:600 16px "Plus Jakarta Sans";padding:12px 0}
+.srch:focus-within{border-color:var(--am)}
+.chips{display:flex;gap:8px;overflow-x:auto;margin-top:10px;scrollbar-width:none;padding-bottom:2px}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:8px 13px;border-radius:99px;background:var(--card);border:1px solid var(--ln);font-weight:800;font-size:13.5px;color:#e7dcc6;white-space:nowrap}
+.chip.on{background:var(--am);color:#1a1208;border-color:var(--am)}
+/* menú */
+.cat{margin-top:22px;scroll-margin-top:150px}
+.cat h3{font-size:21px;margin-bottom:8px}
+.it{display:flex;gap:13px;align-items:center;padding:12px 0;border-bottom:1px solid var(--ln)}
+.it img{width:96px;height:96px;border-radius:18px;object-fit:cover;flex:0 0 96px;background:#2a2116}
+.it .tx{flex:1;min-width:0}
+.it h4{font-size:16.5px;font-weight:800;line-height:1.2}
+.it p{color:var(--mu);font-size:13.5px;margin-top:3px;line-height:1.35}
+.it .pr{font-family:"Bricolage Grotesque";font-weight:800;font-size:19px;color:var(--am);margin-top:5px;white-space:nowrap}
+.opts{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.opts button{font-size:12px;font-weight:800;padding:5px 10px;border-radius:99px;border:1px solid var(--ln);background:#231b10;color:#e7dcc6}
+.opts button.on{border-color:var(--am);color:var(--am);background:rgba(255,194,26,.1)}
+.add{flex:0 0 auto;width:44px;height:44px;border-radius:14px;background:var(--am);color:#1a1208;font-size:26px;font-weight:800;display:grid;place-items:center;box-shadow:0 6px 16px rgba(255,160,0,.3);transition:transform .15s}
+.add:active{transform:scale(.9)}
+.qty{flex:0 0 auto;display:flex;align-items:center;gap:2px;background:#231b10;border:1px solid rgba(255,194,26,.5);border-radius:14px}
+.qty button{width:34px;height:40px;font-size:20px;font-weight:800;color:var(--am)}
+.qty b{min-width:18px;text-align:center}
+.vacio{color:var(--mu);text-align:center;padding:30px 0;display:none}
+/* qr + info */
+.info{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:30px}
+.info div{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:14px}
+.info i{font-style:normal;font-size:22px}
+.info b{display:block;margin-top:4px}
+.info span{color:var(--mu);font-size:13.5px}
+.qrb{margin-top:14px;display:flex;gap:16px;align-items:center;background:linear-gradient(135deg,#231a0b,#17120b);border:1px solid rgba(255,194,26,.35);border-radius:22px;padding:16px}
+.qrb img{width:112px;height:112px;border-radius:12px;background:#fff;padding:6px;flex:0 0 112px}
+.qrb h3{font-size:20px}
+.qrb p{color:var(--mu);font-size:13.5px;margin-top:4px}
+.qrb a{display:inline-block;margin-top:9px;font-weight:800;font-size:13.5px;color:var(--am)}
+.muestra{margin-top:26px;text-align:center;font-size:12.5px;color:var(--mu);border:1px dashed rgba(255,194,26,.35);border-radius:14px;padding:10px}
+.muestra b{color:var(--am)}
+footer{color:#7d7262;font-size:12px;text-align:center;margin-top:18px}
+/* barra carrito */
+.cbar{position:fixed;left:12px;right:12px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:40;max-width:560px;margin:0 auto;display:flex;align-items:center;gap:12px;background:var(--am);color:#1a1208;border-radius:18px;padding:12px 14px;box-shadow:0 14px 40px rgba(0,0,0,.55);transform:translateY(140%);transition:transform .3s cubic-bezier(.2,.9,.3,1.2)}
+.cbar.show{transform:none}
+.cbar .n{background:#1a1208;color:var(--am);border-radius:10px;min-width:30px;height:30px;display:grid;place-items:center;font-weight:800}
+.cbar .t{font-weight:800;font-size:16px}
+.cbar .go{margin-left:auto;font-weight:800;font-size:15px;display:flex;align-items:center;gap:6px}
+.cbar.bump{animation:bump .35s}
+@keyframes bump{40%{transform:scale(1.04)}}
+/* hoja pedido */
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;opacity:0;pointer-events:none;transition:opacity .25s}
+.ov.show{opacity:1;pointer-events:auto}
+.sh{position:fixed;left:0;right:0;bottom:0;z-index:60;max-width:620px;margin:0 auto;background:var(--bg2);border-radius:26px 26px 0 0;border:1px solid var(--ln);max-height:92vh;overflow-y:auto;transform:translateY(105%);transition:transform .32s cubic-bezier(.2,.9,.3,1);padding:8px 16px calc(20px + env(safe-area-inset-bottom))}
+.sh.show{transform:none}
+.sh .hd{display:flex;align-items:center;justify-content:space-between;position:sticky;top:-8px;background:var(--bg2);padding:12px 0 8px;z-index:2}
+.sh .hd h3{font-size:24px}
+.sh .x{width:38px;height:38px;border-radius:12px;background:#231b10;font-size:18px}
+.li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--ln)}
+.li img{width:52px;height:52px;border-radius:12px;object-fit:cover}
+.li .tx{flex:1;min-width:0;font-weight:700;font-size:14.5px}
+.li .tx small{display:block;color:var(--mu);font-weight:600}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:12px;font-weight:800}
+.tot b{font-family:"Bricolage Grotesque";font-size:28px;color:var(--am)}
+.nota{color:var(--mu);font-size:12.5px;margin-top:2px}
+.fl{margin-top:14px}
+.fl label{display:block;font-weight:800;font-size:13.5px;margin-bottom:6px}
+.fl input,.fl textarea{width:100%;background:var(--card);border:1.5px solid var(--ln);border-radius:14px;color:#fff;font:600 16px "Plus Jakarta Sans";padding:12px 14px;outline:0}
+.fl input:focus,.fl textarea:focus{border-color:var(--am)}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.seg button{background:var(--card);border:1.5px solid var(--ln);border-radius:14px;padding:12px 8px;font-weight:800;font-size:14.5px}
+.seg button.on{border-color:var(--am);background:rgba(255,194,26,.12);color:var(--am)}
+.send{margin-top:18px;width:100%;background:#25d366;color:#05230f;border-radius:16px;padding:16px;font-weight:800;font-size:17px;display:flex;align-items:center;justify-content:center;gap:9px;box-shadow:0 10px 26px rgba(37,211,102,.3)}
+.send:disabled{opacity:.45}
+.err{color:#fca5a5;font-size:13px;font-weight:700;margin-top:8px;min-height:18px}
+.toast{position:fixed;left:50%;top:72px;transform:translate(-50%,-30px);opacity:0;z-index:70;background:#fffaf0;color:#1a1208;font-weight:800;font-size:14px;padding:10px 16px;border-radius:99px;box-shadow:0 10px 30px rgba(0,0,0,.4);transition:all .25s;white-space:nowrap}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(min-width:760px){.dc{flex-basis:290px}.it img{width:110px;height:110px;flex-basis:110px}.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}.cat{grid-column:span 1}}
+</style>
+</head>
+<body>
+<header><div class="w">
+  <div class="logo"><i>🍔</i><div>Richi's <span>Express</span></div></div>
+  <div class="est" id="est">Abierto</div>
+</div></header>
+
+<section class="hero"><div class="hbg"></div><div class="w">
+  <div class="tag">📍 Tejar, El Guarco · Cartago</div>
+  <h1>Antojo resuelto <span>en 1 minuto.</span></h1>
+  <p>Escoja del menú, arme su pedido y le llega escrito al WhatsApp de Richi's. Sin esperar a que le pasen precios.</p>
+  <div class="pasos">
+    <div><em>1</em><b>Escoja</b>del menú</div>
+    <div><em>2</em><b>Arme</b>su pedido</div>
+    <div><em>3</em><b>Envíe</b>por WhatsApp</div>
+  </div>
+</div></section>
+
+<div class="w">
+  <div class="sec">
+    <h2>🔥 Para compartir</h2>
+    <div class="sub">Los favoritos para la familia o el grupo.</div>
+    <div class="dest" id="dest"></div>
+  </div>
+</div>
+
+<div class="bar"><div class="w">
+  <div class="srch">🔎<input id="q" type="search" placeholder="Buscar: alitas, casado, pizza…" autocomplete="off"></div>
+  <div class="chips" id="chips"></div>
+</div></div>
+
+<main class="w">
+  <div class="menu" id="menu"></div>
+  <div class="vacio" id="vacio">No encontramos ese plato. Pruebe con otra palabra.</div>
+
+  <div class="info">
+    <div><i>🕚</i><b>Horario</b><span>Todos los días · 11:00 a.m. a 10:45 p.m.</span></div>
+    <div><i>🛵</i><b>Express o para recoger</b><span>El costo del express se lo confirmamos por WhatsApp.</span></div>
+  </div>
+  <div class="qrb">
+    <img src="img/qr.png" alt="Código QR del menú de Richi's Express" width="112" height="112">
+    <div><h3>Pida desde la mesa</h3><p>Escanee este código con la cámara del celular y el menú se abre solo. Ideal para el mostrador, las mesas y los empaques.</p><a href="qr.html">Ver el QR para imprimir →</a></div>
+  </div>
+
+  <div class="muestra">Página de muestra hecha para <b>Richi's Express</b> · Si le gusta, es suya</div>
+  <footer>Hecho por Ascend Web CR</footer>
+</main>
+
+<div class="cbar" id="cbar" role="button" tabindex="0"><div class="n" id="cn">0</div><div class="t" id="ct">₡0</div><div class="go">Ver pedido →</div></div>
+<div class="ov" id="ov"></div>
+<div class="sh" id="sh" aria-hidden="true">
+  <div class="hd"><h3>Su pedido</h3><button class="x" id="cx" aria-label="Cerrar">✕</button></div>
+  <div id="lis"></div>
+  <div class="tot"><span>Total</span><b id="tt">₡0</b></div>
+  <div class="nota" id="tnota">Sin contar el express.</div>
+  <div class="fl"><label>¿Cómo lo quiere?</label><div class="seg" id="ent"><button class="on" data-v="Express">🛵 Express</button><button data-v="Recoger">🏃 Paso a recoger</button></div></div>
+  <div class="fl"><label for="fn">Su nombre</label><input id="fn" autocomplete="name" placeholder="Ej.: María"></div>
+  <div class="fl" id="fdw"><label for="fd">Dirección para el express</label><textarea id="fd" rows="2" placeholder="Ej.: Tejar, 100 m sur de la iglesia, casa verde"></textarea></div>
+  <div class="fl"><label>¿Cómo paga?</label><div class="seg" id="pag"><button class="on" data-v="SINPE Móvil">📲 SINPE Móvil</button><button data-v="Efectivo">💵 Efectivo</button></div></div>
+  <div class="fl"><label for="fo">Algo más (opcional)</label><input id="fo" placeholder="Ej.: sin cebolla, salsa aparte"></div>
+  <div class="err" id="err"></div>
+  <button class="send" id="send"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>Enviar pedido por WhatsApp</button>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+const WA='50687559931';
+const CATS=[['para-compartir','🔥 Para compartir'],['pollo','🍗 Pollo y alitas'],['platos','🍛 Platos fuertes'],['arroces','🦐 Arroces y mariscos'],['snacks','🍟 Snacks y extras'],['bebidas','🥤 Bebidas']];
+const P=[
+ {id:'familybox',c:'para-compartir',n:'Family Box Burguer',d:'4 hamburguesas.',p:10500,img:'familybox',dest:'Para la familia'},
+ {id:'alitas23',c:'para-compartir',n:'Combo familiar de alitas',d:'23 alitas.',p:11000,img:'alitas23',dest:'23 alitas'},
+ {id:'pizza',c:'para-compartir',n:'Pizza grande',d:'',p:10000,img:'pizza',dest:'Grande'},
+ {id:'diente',c:'pollo',n:'Diente de Dragón',d:'10 piezas de alitas o trocitos + ensalada + acompañamiento.',p:6000,img:'diente',dest:'10 piezas',o:['Alitas','Trocitos']},
+ {id:'pechuga',c:'pollo',n:'Pechuga',d:'',p:3550,img:'pechuga'},
+ {id:'cuarto',c:'pollo',n:'Cuarto y muslo',d:'',p:3400,img:'cuarto'},
+ {id:'ensalada',c:'pollo',n:'Ensalada Crispy Chicken',d:'Ensalada con pollo crujiente.',p:4000,img:'ensalada'},
+ {id:'casado',c:'platos',n:'Casado con chuleta',d:'',p:4500,img:'casado'},
+ {id:'chicharron',c:'platos',n:'Chicharrón',d:'',p:4800,img:'chicharron'},
+ {id:'costilla',c:'platos',n:'Costilla BBQ',d:'',p:4800,img:'costilla'},
+ {id:'rifrijo',c:'platos',n:'Rifrijo',d:'',p:4800,img:'rifrijo'},
+ {id:'arrozcasa',c:'arroces',n:'Arroz de la casa',d:'',p:4300,img:'arrozcasa'},
+ {id:'mariscos',c:'arroces',n:'Arroz con mariscos',d:'',p:5500,img:'mariscos'},
+ {id:'camarones',c:'arroces',n:'Arroz con camarones',d:'',p:4800,img:'camarones'},
+ {id:'nachos',c:'snacks',n:'Nachos Fiesta',d:'Con salsa de tomate, mayonesa y salsa queso.',p:4800,img:'nachos'},
+ {id:'papitas',c:'snacks',n:'Papitas Cronch',d:'Con el delicioso empanizado.',p:2800,img:'papitas',o:['Grandes','Pequeñas'],op:{'Pequeñas':2000}},
+ {id:'salsitas',c:'snacks',n:'Salsitas',d:'Escoja su favorita.',p:250,img:'salsitas'},
+ {id:'coca15',c:'bebidas',n:'Coca-Cola 1.5 L',d:'',p:1700,img:'coca15'},
+ {id:'coca600',c:'bebidas',n:'Coca-Cola 600 ml',d:'',p:1400,img:'coca600',o:['Con azúcar','Sin azúcar']},
+ {id:'coca355',c:'bebidas',n:'Coca-Cola 355 ml',d:'',p:800,img:'coca355',o:['Con azúcar','Sin azúcar']}
+];
+const $=id=>document.getElementById(id);
+const col=n=>'₡'+n.toLocaleString('es-CR').replace(/\s/g,'.').replace(/,/g,'.');
+const sel={};P.forEach(x=>{if(x.o)sel[x.id]=x.o[0]});
+const cart={}; // key -> {id,op,q}
+const precio=(x,op)=>x.op&&x.op[op]||x.p;
+const key=(id)=>id+'|'+(sel[id]||'');
+function qOf(id){return cart[key(id)]?cart[key(id)].q:0}
+function ctrl(x){const q=qOf(x.id);return q?`<div class="qty"><button data-m="${x.id}" aria-label="Quitar">−</button><b>${q}</b><button data-a="${x.id}" aria-label="Agregar">+</button></div>`:`<button class="add" data-a="${x.id}" aria-label="Agregar ${x.n}">+</button>`}
+function item(x){return `<div class="it" data-s="${(x.n+' '+x.d).toLowerCase()}"><img src="img/${x.img}.jpg" alt="${x.n}" loading="lazy"><div class="tx"><h4>${x.n}</h4>${x.d?`<p>${x.d}</p>`:''}${x.o?`<div class="opts">${x.o.map(o=>`<button data-o="${x.id}" data-v="${o}" class="${sel[x.id]===o?'on':''}">${o}${x.op&&x.op[o]?' · '+col(x.op[o]):''}</button>`).join('')}</div>`:''}<div class="pr">${col(precio(x,sel[x.id]))}</div></div><span class="ct" data-c="${x.id}">${ctrl(x)}</span></div>`}
+function pintar(){
+  $('menu').innerHTML=CATS.map(([k,t])=>`<section class="cat" id="c-${k}"><h3>${t}</h3>${P.filter(x=>x.c===k).map(item).join('')}</section>`).join('');
+  $('dest').innerHTML=P.filter(x=>x.dest).map(x=>`<div class="dc"><span class="lbl">${x.dest.toUpperCase()}</span><img src="img/${x.img}.jpg" alt="${x.n}"><div class="in"><h3>${x.n}</h3><div class="row"><div class="pr">${col(x.p)}</div><span class="ct" data-c="${x.id}">${ctrl(x)}</span></div></div></div>`).join('');
+  $('chips').innerHTML=CATS.map(([k,t],i)=>`<button class="chip${i?'':' on'}" data-k="${k}">${t}</button>`).join('');
+}
+function refrescar(id){document.querySelectorAll(`[data-c="${id}"]`).forEach(e=>e.innerHTML=ctrl(P.find(x=>x.id===id)));total()}
+function total(){let n=0,t=0;for(const k in cart){const c=cart[k];n+=c.q;t+=c.q*precio(P.find(x=>x.id===c.id),c.op)}
+  $('cn').textContent=n;$('ct').textContent=col(t);$('tt').textContent=col(t);$('cbar').classList.toggle('show',n>0);return{n,t}}
+function toast(s){const e=$('toast');e.textContent=s;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),1400)}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('[data-a]'),m=e.target.closest('[data-m]'),o=e.target.closest('[data-o]'),ch=e.target.closest('.chip');
+  if(a){const id=a.dataset.a,k=key(id);cart[k]=cart[k]||{id,op:sel[id]||'',q:0};cart[k].q++;refrescar(id);const b=$('cbar');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');toast('✓ '+P.find(x=>x.id===id).n+(sel[id]?' · '+sel[id]:''))}
+  if(m){const id=m.dataset.m,k=key(id);if(cart[k]&&--cart[k].q<=0)delete cart[k];refrescar(id)}
+  if(o){const id=o.dataset.o;sel[id]=o.dataset.v;const it=o.closest('.it');it.outerHTML=item(P.find(x=>x.id===id));refrescar(id)}
+  if(ch){document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===ch));$('c-'+ch.dataset.k).scrollIntoView({behavior:'smooth'})}
+});
+$('q').addEventListener('input',e=>{const s=e.target.value.trim().toLowerCase();let vis=0;
+  document.querySelectorAll('#menu .it').forEach(it=>{const ok=!s||it.dataset.s.includes(s);it.style.display=ok?'':'none';vis+=ok});
+  document.querySelectorAll('#menu .cat').forEach(c=>c.style.display=[...c.querySelectorAll('.it')].some(i=>i.style.display!=='none')?'':'none');
+  $('vacio').style.display=vis?'none':'block'});
+// hoja del pedido
+let ent='Express',pag='SINPE Móvil';
+function lista(){const ks=Object.keys(cart);$('lis').innerHTML=ks.length?ks.map(k=>{const c=cart[k],x=P.find(y=>y.id===c.id);return `<div class="li"><img src="img/${x.img}.jpg" alt=""><div class="tx">${x.n}<small>${c.op?c.op+' · ':''}${col(precio(x,c.op))} c/u</small></div><div class="qty"><button data-lm="${k}">−</button><b>${c.q}</b><button data-la="${k}">+</button></div></div>`}).join(''):'<p class="nota" style="padding:16px 0">Todavía no ha agregado nada.</p>'}
+$('lis').addEventListener('click',e=>{const a=e.target.dataset.la,m=e.target.dataset.lm,k=a||m;if(!k)return;const id=cart[k].id;if(a)cart[k].q++;else if(--cart[k].q<=0)delete cart[k];lista();document.querySelectorAll(`[data-c="${id}"]`).forEach(el=>el.innerHTML=ctrl(P.find(x=>x.id===id)));if(!total().n)cerrar()});
+function abrir(){lista();$('sh').classList.add('show');$('ov').classList.add('show');$('sh').setAttribute('aria-hidden','false')}
+function cerrar(){$('sh').classList.remove('show');$('ov').classList.remove('show');$('sh').setAttribute('aria-hidden','true')}
+$('cbar').onclick=abrir;$('cbar').onkeydown=e=>{if(e.key==='Enter')abrir()};$('ov').onclick=cerrar;$('cx').onclick=cerrar;
+function seg(id,cb){$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...$(id).children].forEach(x=>x.classList.toggle('on',x===b));cb(b.dataset.v)})}
+seg('ent',v=>{ent=v;$('fdw').style.display=v==='Express'?'':'none';$('tnota').textContent=v==='Express'?'Sin contar el express.':'Lo tenemos listo para cuando llegue.'});
+seg('pag',v=>pag=v);
+$('send').onclick=()=>{const {n,t}=total();const nom=$('fn').value.trim(),dir=$('fd').value.trim();
+  if(!n){$('err').textContent='Agregue al menos un plato.';return}
+  if(!nom){$('err').textContent='Escriba su nombre.';$('fn').focus();return}
+  if(ent==='Express'&&!dir){$('err').textContent='Escriba la dirección para el express.';$('fd').focus();return}
+  $('err').textContent='';
+  const L=['Hola Richi\'s Express 👋 Quiero hacer este pedido:',''];
+  for(const k in cart){const c=cart[k],x=P.find(y=>y.id===c.id);L.push(`• ${c.q} × ${x.n}${c.op?' ('+c.op+')':''} — ${col(c.q*precio(x,c.op))}`)}
+  L.push('',`*Total: ${col(t)}*${ent==='Express'?' + express':''}`,'',`Nombre: ${nom}`,`Entrega: ${ent==='Express'?'Express a: '+dir:'Paso a recoger'}`,`Pago: ${pag}`);
+  const o=$('fo').value.trim();if(o)L.push(`Nota: ${o}`);
+  if(new URLSearchParams(location.search).has('qr'))L.push('','(Pedido hecho desde el QR)');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(L.join('\n')),'_blank')};
+// abierto / cerrado (11:00 a 22:45, hora de Costa Rica)
+function estado(){const d=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Costa_Rica'}));const m=d.getHours()*60+d.getMinutes();const on=m>=660&&m<1365;const e=$('est');e.textContent=on?'Abierto · cierra 10:45':'Cerrado · abre 11 a.m.';e.classList.toggle('off',!on)}
+pintar();estado();setInterval(estado,60000);
+</script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Richi's Express · QR para mesas</title>
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Plus+Jakarta+Sans:wght@600;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:#2a2218;color:#1a1208;min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:24px 16px;gap:18px}
+.card{width:100%;max-width:360px;background:#fffaf0;border-radius:28px;overflow:hidden;box-shadow:0 20px 60px rgba(0,0,0,.45);text-align:center}
+.top{background:#0e0b07 url(img/hero.jpg) center/cover;position:relative;padding:26px 18px 54px;color:#fff}
+.top:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,11,7,.55),rgba(14,11,7,.85))}
+.top *{position:relative}
+.top .lg{font-family:"Bricolage Grotesque";font-weight:800;font-size:32px;letter-spacing:-.03em}
+.top .lg span{color:#ffc21a}
+.top p{font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#ffe08a;margin-top:4px}
+.qr{width:230px;height:230px;margin:-40px auto 0;background:#fff;border-radius:22px;padding:12px;box-shadow:0 10px 30px rgba(0,0,0,.18);position:relative;border:4px solid #ffc21a}
+.qr img{width:100%;height:100%;display:block}
+h1{font-family:"Bricolage Grotesque";font-size:30px;letter-spacing:-.03em;margin-top:16px}
+.pasos{display:flex;justify-content:center;gap:8px;margin:12px 16px 0;font-size:12.5px;font-weight:800;color:#5c4d38}
+.pasos span{background:#ffefc2;border-radius:99px;padding:6px 10px}
+.pie{margin:16px 0 18px;font-size:11px;color:#8a7c66}
+.btns{display:flex;gap:10px}
+.btns a,.btns button{font:800 14px "Plus Jakarta Sans";background:#ffc21a;color:#1a1208;border:0;border-radius:14px;padding:12px 16px;text-decoration:none;cursor:pointer}
+.btns a.s{background:transparent;color:#ffc21a;border:1.5px solid #ffc21a}
+@media print{body{background:#fff;padding:0}.btns{display:none}.card{box-shadow:none;border:1px solid #ddd}}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top"><div class="lg">Richi's <span>Express</span></div><p>Menú y pedidos</p></div>
+  <div class="qr"><img src="img/qr.png" alt="Código QR del menú"></div>
+  <h1>Escanee y pida 📲</h1>
+  <div class="pasos"><span>1 · Escanee</span><span>2 · Escoja</span><span>3 · Envíe</span></div>
+  <div class="pie">Hecho por Ascend Web CR</div>
+</div>
+<div class="btns"><button onclick="print()">🖨️ Imprimir</button><a class="s" href="img/qr.png" download="richis-qr.png">Descargar solo el QR</a><a class="s" href="./">Ver el menú</a></div>
+</body>
+</html>
