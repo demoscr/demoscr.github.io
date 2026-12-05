@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Imperium Cevichería · Mariscos por kilo y encargos · Desamparados</title>
+<meta name="description" content="Mariscos, pescados y ceviches por kilo. Escoja, ponga cuánto quiere y encargue por WhatsApp para la fecha que necesite.">
+<meta name="theme-color" content="#0b2a4a">
+<meta property="og:title" content="Imperium Cevichería"><meta property="og:description" content="Catálogo de mariscos por kilo con pedido por anticipado por WhatsApp.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b2a4a'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23e8b64c'%3EI%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f3f8fb;--fg:#0f2233;--az:#0b2a4a;--az2:#134a7c;--mar:#1aa3b8;--oro:#e8b64c;--line:rgba(15,34,51,.13);--r:16px}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--fg);font:17px/1.55 Nunito,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+header{position:sticky;top:0;z-index:6;background:rgba(11,42,74,.97);color:#fff}
+header .w{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:9px;padding-bottom:9px}
+.logo{font-family:Cinzel,serif;font-weight:800;font-size:1.25rem;letter-spacing:.06em;color:var(--oro);text-decoration:none;line-height:1}
+.logo small{display:block;font-family:Nunito;font-size:.62rem;letter-spacing:.22em;color:#cfe3f3;font-weight:800}
+.cartb{flex:none;font:inherit;font-weight:800;font-size:.9rem;border:0;background:var(--oro);color:#1b1405;padding:9px 14px;border-radius:99px;cursor:pointer}
+.nav{background:linear-gradient(90deg,#8a1c2b,#b8323f);color:#fff}
+.nav .w{display:flex;align-items:center;gap:12px;padding-top:11px;padding-bottom:11px;font-size:.95rem;line-height:1.35}
+.nav b{display:block;font-size:1.02rem}
+.hero{background:radial-gradient(circle at 85% 0%,var(--az2),transparent 55%),var(--az);color:#fff;overflow:hidden;position:relative}
+.hero .w{padding-top:34px;padding-bottom:40px;position:relative;z-index:1}
+.kick{font-size:.76rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--oro)}
+h1{font-family:Cinzel,serif;font-size:clamp(2.2rem,10vw,3.8rem);line-height:1.02;margin:8px 0 12px}
+.lead{opacity:.92;max-width:44ch;font-size:1.05rem}
+.acc{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-weight:800;text-decoration:none;cursor:pointer;border:0;padding:14px 22px;border-radius:99px;background:var(--oro);color:#1b1405}
+.btn.wa{background:#25d366;color:#fff}.btn svg{width:20px;height:20px;fill:currentColor}
+.sellos{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.sellos span{background:rgba(255,255,255,.12);border-radius:99px;padding:6px 12px;font-size:.85rem;font-weight:700}
+.olas{position:absolute;left:0;right:0;bottom:0;height:60px;opacity:.25}
+section{padding:40px 0}
+h2{font-family:Cinzel,serif;font-size:clamp(1.8rem,7vw,2.6rem);color:var(--az);line-height:1.1}
+.sub{opacity:.85;max-width:54ch;margin:6px 0 16px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 16px 12px;margin:0 -16px 6px;scrollbar-width:none;position:sticky;top:58px;z-index:3;background:var(--bg)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font:inherit;font-weight:800;font-size:.88rem;border:1.5px solid var(--line);background:#fff;padding:8px 14px;border-radius:99px;cursor:pointer;color:var(--fg)}
+.tabs button.on{background:var(--az);color:#fff;border-color:var(--az)}
+.cat h3{font-size:1.1rem;margin:20px 0 10px;display:flex;align-items:center;gap:8px}.cat h3::after{content:"";flex:1;height:1px;background:var(--line)}
+.it{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:10px;margin-bottom:10px}
+.it .ph{width:78px;height:78px;border-radius:12px;flex:none;overflow:hidden;background:#e3f2f6}
+.it .ph svg,.it .ph img{width:100%;height:100%;display:block;object-fit:cover}
+.it .tx{flex:1;min-width:0}.it b{display:block;line-height:1.2}.it small{display:block;font-size:.8rem;opacity:.75;line-height:1.3;margin-top:2px}
+.it .pr{font-size:.8rem;font-weight:800;color:var(--az2);margin-top:4px}
+.qty{display:flex;align-items:center;gap:6px;flex:none}
+.qty button{width:36px;height:36px;border-radius:50%;border:1.5px solid var(--line);background:#fff;font:inherit;font-size:1.2rem;font-weight:800;color:var(--az);cursor:pointer}
+.qty button.add{background:var(--az);color:#fff;border-color:var(--az)}
+.qty output{min-width:48px;text-align:center;font-weight:800;font-size:.9rem}
+.it.sel{border-color:var(--mar);box-shadow:0 0 0 2px var(--mar) inset}
+.ped{background:linear-gradient(180deg,#e6f3f8,var(--bg))}
+.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:18px;box-shadow:0 14px 40px rgba(15,34,51,.08)}
+.lay{display:grid;gap:16px}@media(min-width:860px){.lay{grid-template-columns:1fr 1fr;align-items:start}}
+.cart li{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.95rem}
+.cart ul{list-style:none;padding:0;margin:8px 0}.vac{opacity:.6;font-size:.95rem;padding:10px 0}
+.lbl{display:block;font-size:.82rem;font-weight:700;opacity:.8;margin:12px 0 5px}
+select,input{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:#fff;color:var(--fg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}.chip{font:inherit;font-size:.92rem;font-weight:700;border:1.5px solid var(--line);background:#fff;padding:8px 13px;border-radius:99px;cursor:pointer}
+.chip.on{border-color:var(--az);background:#eaf3fb;box-shadow:0 0 0 2px var(--az) inset}.chip input{display:none}
+.hide{display:none!important}
+.send{width:100%;margin-top:14px}
+.nota{font-size:.8rem;opacity:.75;margin-top:10px;text-align:center;line-height:1.4}
+footer{padding:26px 0 110px;font-size:.88rem;border-top:1px solid var(--line)}footer .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.flota{position:fixed;right:16px;bottom:48px;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(0,0,0,.28);z-index:7}.flota svg{width:30px;height:30px;fill:#fff}
+.muestra{position:fixed;left:0;right:0;bottom:0;z-index:8;background:var(--fg);color:#fff;font-size:.8rem;text-align:center;padding:8px 80px 8px 12px}
+.toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,30px);opacity:0;transition:.3s;background:var(--az);color:#fff;padding:10px 16px;border-radius:99px;font-weight:700;font-size:.9rem;z-index:9;white-space:nowrap}.toast.on{opacity:1;transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header><div class="w"><a class="logo" href="#">IMPERIUM<small>CEVICHERÍA · DESAMPARADOS</small></a><button class="cartb" id="cartb">🛒 Mi pedido (0)</button></div></header>
+<div class="nav"><div class="w"><span style="font-size:1.6rem">🎄</span><div><b>Encargue con tiempo para la cena de Navidad y Fin de Año</b>Escoja la fecha y se lo tenemos listo.</div></div></div>
+<main>
+<div class="hero"><div class="w">
+<p class="kick">Mariscos · Pescados · Ceviches</p>
+<h1>Del mar a su mesa</h1>
+<p class="lead">Escoja sus productos, ponga cuántos kilos quiere y la fecha. Su pedido nos llega completo por WhatsApp y se lo tenemos listo.</p>
+<div class="acc"><a class="btn" href="#catalogo">Ver el catálogo</a></div>
+<div class="sellos"><span>⚖️ Por kilo o medio kilo</span><span>📅 Pedidos por anticipado</span><span>💬 Confirmación por WhatsApp</span></div>
+</div><svg class="olas" viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="#fff"/></svg></div>
+
+<section id="catalogo"><div class="w">
+<h2>Catálogo</h2>
+<p class="sub">Toque <b>+</b> para agregar. Cada toque suma medio kilo.</p>
+<div class="tabs" id="tabs"></div><div class="cat" id="cat"></div>
+</div></section>
+
+<section class="ped" id="pedido"><div class="w">
+<h2>Su pedido</h2>
+<div class="lay" style="margin-top:14px">
+<div class="panel cart"><ul id="cl"></ul><p class="vac" id="vac">Todavía no ha agregado productos. Toque <b>+</b> en el catálogo.</p></div>
+<div class="panel">
+<span class="lbl">¿Para cuándo?</span><input type="date" id="fFecha">
+<span class="lbl">Entrega</span><div class="chips" id="cEnt"><label class="chip on"><input type="radio" name="ent" value="Lo recojo" checked>🏪 Lo recojo</label><label class="chip"><input type="radio" name="ent" value="A domicilio">🛵 A domicilio</label></div>
+<label id="lDir" class="hide"><span class="lbl">Dirección</span><input id="fDir" placeholder="Ej. San Rafael Arriba, del Más x Menos 300 m sur"></label>
+<label><span class="lbl">Limpio, en filete o entero (opcional)</span><input id="fNota" placeholder="Ej. el pargo limpio y entero"></label>
+<label><span class="lbl">Su nombre</span><input id="fNom" placeholder="Ej. Carlos"></label>
+<a class="btn wa send" id="send" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Encargar por WhatsApp</a>
+<p class="nota">Le confirmamos el precio, la disponibilidad y la hora por WhatsApp.</p>
+</div></div></div></section>
+
+<section style="border-top:1px solid var(--line)"><div class="w">
+<h2>Contacto</h2>
+<p class="sub">Desamparados · Pedidos al WhatsApp <a href="https://wa.me/50660202770?text=Hola%20Imperium%2C%20vengo%20de%20su%20cat%C3%A1logo">6020-2770</a></p>
+<a class="btn wa" href="https://wa.me/50660202770?text=Hola%20Imperium%2C%20vengo%20de%20su%20cat%C3%A1logo"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Escribir por WhatsApp</a>
+</div></section>
+</main>
+<footer><div class="w"><span>© Imperium Cevichería</span><span>Desamparados</span></div></footer>
+<a class="flota" href="https://wa.me/50660202770?text=Hola%20Imperium%2C%20vengo%20de%20su%20cat%C3%A1logo" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1l-.9 1.2c-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/></svg></a>
+<div class="muestra">Catálogo de muestra hecho para Imperium Cevichería · Si le gusta, es suyo</div>
+<div class="toast" id="toast"></div>
+<script>
+var WA='50660202770';
+/* Productos de muestra: reemplazar con la lista real de Imperium. precio: número por kilo, o 0 = "Consultar". */
+var C=[['mar','Mariscos'],['pes','Pescados'],['cev','Ceviches por kilo'],['cena','Para la cena']];
+var P=[
+ ['mar','Camarón jumbo','Con cáscara o pelado','camaron'],['mar','Camarón mediano','Para arroces y ceviches','camaron'],['mar','Langostinos','Para la parrilla','camaron'],
+ ['mar','Pulpo','Limpio, listo para cocinar','pulpo'],['mar','Calamar','En anillos o entero','calamar'],['mar','Mejillones','Frescos','concha'],['mar','Piangua','Para ceviche o arroz','concha'],
+ ['pes','Pargo rojo entero','Limpio, para freír u hornear','pez'],['pes','Corvina en filete','Sin espinas','filete'],['pes','Dorado en filete','Para la plancha','filete'],['pes','Tilapia entera','Limpia','pez'],['pes','Salmón en filete','Para hornear','filete'],
+ ['cev','Ceviche de pescado','Con limón, culantro y chile dulce','cev'],['cev','Ceviche mixto','Pescado, camarón y pulpo','cev'],['cev','Ceviche de camarón','','cev'],['cev','Vuelve a la vida','Mezcla de mariscos','cev'],
+ ['cena','Mix para mariscada','Camarón, pulpo, calamar y mejillón','concha'],['cena','Mix para arroz con mariscos','Listo para cocinar','concha'],['cena','Pescado entero para hornear','Limpio y listo para hornear','pez']
+].map(function(p,i){return {id:'p'+i,c:p[0],n:p[1],d:p[2],t:p[3],precio:0,foto:''}});
+function ilu(t){var s='<svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg"><rect width="80" height="80" fill="#e3f2f6"/>';
+ if(t=='camaron')s+='<path d="M58 22c-14-6-36 4-36 24 0 10 8 16 16 14" fill="none" stroke="#f08a5d" stroke-width="12" stroke-linecap="round"/><path d="M36 58l-8 8M40 60l-2 10" stroke="#e46b3f" stroke-width="4" stroke-linecap="round"/><circle cx="56" cy="22" r="3" fill="#222"/><path d="M60 20l12-8M60 24l14-2" stroke="#e46b3f" stroke-width="2"/>';
+ if(t=='pulpo')s+='<ellipse cx="40" cy="30" rx="18" ry="16" fill="#c2547a"/>'+[0,1,2,3,4].map(function(i){return '<path d="M'+(26+i*7)+' 42 q-4 14 '+(i%2?6:-6)+' 26" fill="none" stroke="#c2547a" stroke-width="6" stroke-linecap="round"/>'}).join('')+'<circle cx="34" cy="28" r="3" fill="#fff"/><circle cx="46" cy="28" r="3" fill="#fff"/>';
+ if(t=='calamar')s+='<path d="M40 8 L56 40 L24 40Z" fill="#e9d8c7"/><rect x="26" y="38" width="28" height="12" fill="#e9d8c7"/>'+[0,1,2,3].map(function(i){return '<path d="M'+(29+i*7)+' 50 q2 12 -2 22" fill="none" stroke="#d8bfa8" stroke-width="5" stroke-linecap="round"/>'}).join('');
+ if(t=='concha')s+='<path d="M14 52 Q40 10 66 52 Z" fill="#355c7d"/><path d="M40 52 V20 M28 52 L34 24 M52 52 L46 24" stroke="#6c8eb0" stroke-width="2"/><ellipse cx="40" cy="58" rx="22" ry="6" fill="#f0c27b"/>';
+ if(t=='pez')s+='<ellipse cx="38" cy="40" rx="26" ry="14" fill="#e0584f"/><path d="M62 40 L76 28 V52Z" fill="#c9463e"/><circle cx="22" cy="36" r="3" fill="#fff"/><circle cx="22" cy="36" r="1.5" fill="#222"/>';
+ if(t=='filete')s+='<path d="M12 50 Q20 22 52 24 Q72 26 68 44 Q60 60 28 58Z" fill="#f3b8a0"/><path d="M24 50 Q36 34 56 32 M30 56 Q44 42 62 42" stroke="#fff" stroke-width="3" fill="none" opacity=".7"/>';
+ if(t=='cev')s+='<path d="M12 40 h56 q-4 26 -28 26 q-24 0 -28 -26z" fill="#fff" stroke="#b8d7e0" stroke-width="2"/><circle cx="28" cy="38" r="6" fill="#f3e6c8"/><circle cx="40" cy="36" r="6" fill="#f08a5d"/><circle cx="52" cy="38" r="6" fill="#f3e6c8"/><circle cx="34" cy="32" r="3" fill="#3fa34d"/><circle cx="48" cy="31" r="3" fill="#e0584f"/><path d="M60 22 a8 8 0 1 1 -1 0" fill="#9acd32"/>';
+ return s+'</svg>'}
+var Q={};var $=function(i){return document.getElementById(i)};
+function kg(x){return x==0.5?'½ kg':(x%1?String(x).replace('.',','):x)+' kg'}
+function item(p){return '<div class="it" id="i-'+p.id+'"><div class="ph">'+(p.foto?'<img src="fotos/'+p.foto+'" alt="">':ilu(p.t))+'</div><div class="tx"><b>'+p.n+'</b>'+(p.d?'<small>'+p.d+'</small>':'')+'<div class="pr">'+(p.precio?'₡'+p.precio.toLocaleString('es-CR')+' el kilo':'Precio por kilo: consultar')+'</div></div><div class="qty"><button data-m="'+p.id+'" aria-label="Menos">−</button><output id="q-'+p.id+'">0</output><button class="add" data-a="'+p.id+'" aria-label="Más">+</button></div></div>'}
+$('tabs').innerHTML=C.map(function(c,i){return '<button data-c="'+c[0]+'"'+(i?'':' class="on"')+'>'+c[1]+'</button>'}).join('');
+$('cat').innerHTML=C.map(function(c){return '<div id="c-'+c[0]+'"><h3>'+c[1]+'</h3>'+P.filter(function(p){return p.c==c[0]}).map(item).join('')+'</div>'}).join('');
+$('tabs').onclick=function(e){var b=e.target.closest('button');if(!b)return;[].forEach.call(this.children,function(x){x.classList.toggle('on',x==b)});var t=$('c-'+b.dataset.c);scrollTo({top:t.getBoundingClientRect().top+scrollY-120,behavior:'smooth'})};
+function toast(x){var t=$('toast');t.textContent=x;t.classList.add('on');clearTimeout(toast.k);toast.k=setTimeout(function(){t.classList.remove('on')},1400)}
+document.addEventListener('click',function(e){var a=e.target.closest('[data-a],[data-m]');if(!a)return;var id=a.dataset.a||a.dataset.m,p=P.filter(function(x){return x.id==id})[0];
+ Q[id]=Math.max(0,(Q[id]||0)+(a.dataset.a?.5:-.5));if(!Q[id])delete Q[id];$('q-'+id).textContent=Q[id]?kg(Q[id]):'0';$('i-'+id).classList.toggle('sel',!!Q[id]);if(a.dataset.a)toast('✓ '+p.n+' · '+kg(Q[id]));upd()});
+var d=new Date();d.setDate(d.getDate()+3);var nav=new Date(d.getFullYear(),11,24);$('fFecha').value=(d<=nav?nav:d).toISOString().slice(0,10);$('fFecha').min=new Date().toISOString().slice(0,10);
+$('cEnt').onchange=function(){[].forEach.call(this.querySelectorAll('.chip'),function(c){c.classList.toggle('on',c.firstChild.checked)});upd()};
+$('cartb').onclick=function(){$('pedido').scrollIntoView({behavior:'smooth'})};
+function fmt(s){var p=s.split('-');return p[2]+'/'+p[1]}
+function upd(){var ids=Object.keys(Q),n=ids.length;$('cartb').textContent='🛒 Mi pedido ('+n+')';$('vac').classList.toggle('hide',n>0);
+ $('cl').innerHTML=ids.map(function(id){var p=P.filter(function(x){return x.id==id})[0];return '<li><span>'+p.n+'</span><b>'+kg(Q[id])+'</b></li>'}).join('');
+ var ent=document.querySelector('input[name=ent]:checked').value,dom=ent=='A domicilio';$('lDir').classList.toggle('hide',!dom);
+ var t='Hola Imperium, quiero encargar:\n'+(n?ids.map(function(id){var p=P.filter(function(x){return x.id==id})[0];return '• '+kg(Q[id])+' de '+p.n.toLowerCase()}).join('\n'):'• (le digo por aquí)')+'\nPara el '+fmt($('fFecha').value)+' · '+(dom?'a domicilio':'lo recojo');
+ if(dom&&$('fDir').value.trim())t+='\nDirección: '+$('fDir').value.trim();if($('fNota').value.trim())t+='\nNota: '+$('fNota').value.trim();if($('fNom').value.trim())t+='\nMi nombre: '+$('fNom').value.trim();
+ $('send').href='https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
+['fFecha','fDir','fNota','fNom'].forEach(function(i){$(i).addEventListener('input',upd)});upd();
+</script>
+</body>
+</html>
