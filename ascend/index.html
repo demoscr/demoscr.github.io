@@ -186,6 +186,34 @@ textarea:focus{outline:none;border-color:var(--ve)}
 .qq .e{font-size:24px}.qq small{display:block;color:var(--mu);font-size:11.5px;font-weight:700}.qq b{display:block;font-size:13.5px;line-height:1.25}
 .qq.on{border-color:var(--ve);background:rgba(34,197,94,.1)}
 .qq.off{opacity:.55}
+.gm{background:#f8fafc;color:#1f2937;border-radius:24px;padding:12px;box-shadow:0 20px 50px rgba(0,0,0,.45);margin-top:18px;font-family:system-ui,sans-serif}
+.gm .q{letter-spacing:0;text-transform:none;display:flex;align-items:center;gap:8px;background:#fff;border-radius:99px;padding:10px 14px;box-shadow:0 1px 4px rgba(0,0,0,.15);font-size:14px;font-weight:600;color:#374151}
+.gm .q i{font-style:normal;color:#1a73e8}
+.gm .map{height:96px;border-radius:14px;margin-top:10px;position:relative;overflow:hidden;background:linear-gradient(135deg,#e5efe0,#dfe9f3);background-image:linear-gradient(90deg,transparent 48%,#fff 48%,#fff 52%,transparent 52%),linear-gradient(0deg,transparent 46%,#fff 46%,#fff 50%,transparent 50%),linear-gradient(135deg,#e7f0dc,#dbe7f2)}
+.gm .pin{position:absolute;font-size:20px;transform:translate(-50%,-100%)}
+.gm .r{display:flex;gap:10px;align-items:center;padding:10px 4px;border-bottom:1px solid #e5e7eb}
+.gm .r .ph{width:44px;height:44px;border-radius:10px;background:#d1d5db;display:grid;place-items:center;font-size:20px;flex:0 0 44px}
+.gm .r b{display:block;font-size:14.5px;color:#111827}
+.gm .r small{color:#6b7280;font-size:12.5px;font-weight:600}
+.gm .r small em{font-style:normal;color:#e37400}
+.gm .no{border:2px dashed #ef4444;border-radius:12px;margin-top:8px;padding:10px;display:flex;gap:10px;align-items:center;color:#b91c1c;font-weight:800;font-size:14px;background:#fef2f2;animation:gno 2.4s ease-in-out infinite}
+.gm .no span{font-size:22px}
+.gm .ej{font-size:11px;color:#9ca3af;text-align:center;margin-top:8px;font-weight:600}
+@keyframes gno{50%{transform:scale(1.02);box-shadow:0 0 0 4px rgba(239,68,68,.15)}}
+.tres{display:grid;gap:8px;margin-top:16px}
+.tres>div{display:flex;gap:10px;align-items:flex-start;background:var(--card);border:1px solid var(--ln);border-radius:16px;padding:12px 14px}
+.tres i{font-style:normal;font-size:22px}
+.tres b{display:block;font-size:15px}
+.tres p{color:var(--mu);font-size:13.5px;margin-top:2px}
+.gpr{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-top:16px}
+.gpr b{font-family:"Bricolage Grotesque";font-size:38px;color:#fff;letter-spacing:-.03em}
+.gpr span{color:var(--mu);font-weight:700}
+.gopt{margin-top:6px;color:#cbd5e1;font-size:14px;font-weight:600}
+.quiero.q3{grid-template-columns:1fr 1fr 1fr}
+@media(max-width:520px){.quiero.q3{grid-template-columns:1fr 1fr}.quiero.q3 .qq:last-child{grid-column:span 2}}
+.gq{display:none;gap:8px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.gq button{background:rgba(255,255,255,.05);border:1.5px solid var(--ln);border-radius:12px;padding:9px 6px;color:var(--tx);font:700 12.5px inherit;cursor:pointer}
+.gq button.on{border-color:var(--ve);background:rgba(34,197,94,.12)}
 .vidl{display:block;text-align:center;margin-top:12px;color:#cbd5e1;font-weight:700;font-size:14px;text-decoration:none}
 .vidl b{color:var(--am);text-decoration:underline;text-underline-offset:3px}
 .pv{margin-top:14px;font-weight:700;font-size:14px;color:#cbd5e1}
@@ -239,6 +267,7 @@ textarea:focus{outline:none;border-color:var(--ve)}
  <a class="cta" href="#pedir"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Quiero la mía</a>
  <p class="gar">✓ Primero se lo hacemos. <b>Si no le gusta, no paga.</b></p>
  <a class="vidl" href="#videos">🎬 ¿Quiere videos para sus redes? <b>Vea los estilos</b></a>
+ <a class="vidl" href="#google" style="margin-top:8px">📍 ¿Lo buscan en Google Maps y no sale? <b>Vea cómo</b></a>
 </div>
 
 <section><div class="w two">
@@ -277,6 +306,38 @@ textarea:focus{outline:none;border-color:var(--ve)}
  </div>
 </div></section>
 
+<section id="google"><div class="w two">
+ <div class="rv">
+  <p class="k">Nuevo · Google Maps</p>
+  <h2>Lo buscan en Google.<br>¿Sale usted, o sale otro?</h2>
+  <p class="lead" style="font-size:16px;margin-top:12px">Cuando alguien busca "comida rápida cerca de mí", Google le enseña primero los negocios del mapa, antes que cualquier página. Si usted no está ahí, ese cliente le compra a otro.</p>
+  <div class="gm" aria-label="Ejemplo de una búsqueda en Google Maps">
+   <div class="q"><i>🔍</i>lo que usted vende cerca de mí</div>
+   <div class="map"><span class="pin" style="left:22%;top:62%">📍</span><span class="pin" style="left:58%;top:40%">📍</span><span class="pin" style="left:80%;top:78%">📍</span></div>
+   <div class="r"><span class="ph">🏪</span><div><b>Negocio A</b><small><em>★ 4,7</em> (210) · Abierto · 1,2 km</small></div></div>
+   <div class="r"><span class="ph">🏪</span><div><b>Negocio B</b><small><em>★ 4,5</em> (96) · Abierto · 2 km</small></div></div>
+   <div class="r"><span class="ph">🏪</span><div><b>Negocio C</b><small><em>★ 4,8</em> (57) · Cierra pronto · 2,6 km</small></div></div>
+   <div class="no"><span>🫥</span>Su negocio: no aparece</div>
+   <div class="ej">Ejemplo de cómo se ve una búsqueda</div>
+  </div>
+  <div class="prueba"><i>👆</i><span>Pruébelo ahora: busque en Google Maps lo que usted vende y su distrito. ¿Sale?</span></div>
+ </div>
+ <div class="rv">
+  <p class="sub2"><em>1</em>¿Cuál es su caso?</p>
+  <div class="tres">
+   <div><i>🫥</i><div><b>No aparezco</b><p>Le creamos su ficha con todo: horario, fotos, lo que vende y botón a su WhatsApp.</p></div></div>
+   <div><i>⚠️</i><div><b>Aparezco, pero no es mía</b><p>Si sale "¿Es el propietario?", cualquiera puede sugerir cambios. Le ayudamos a reclamarla.</p></div></div>
+   <div><i>📉</i><div><b>Aparezco, pero sale otro primero</b><p>Pocas fotos, pocas reseñas, horario viejo. Se la dejamos completa y al día.</p></div></div>
+  </div>
+  <p class="sub2"><em>2</em>Qué le dejamos listo</p>
+  <div class="vinc"><span>📍 Ficha creada o reclamada</span><span>🏷️ Categorías correctas</span><span>🕒 Horario</span><span>📸 Fotos</span><span>🧾 Lo que vende</span><span>💬 Botón a su WhatsApp</span><span>⭐ QR para pedir reseñas</span></div>
+  <div class="gpr"><b>₡12.000</b><span>pago único · también sin la página</span></div>
+  <p class="gopt">¿Quiere que se la mantengamos al día (reseñas, fotos, horario de feriados)? <b style="color:#fff">₡7.500 al mes</b>, opcional.</p>
+  <p class="nota">No prometemos salir de primero: el orden lo decide Google. Le dejamos la ficha completa y al día, que es lo que sí está en sus manos. La verificación la hace usted con nuestra guía, y nunca le pedimos contraseñas.</p>
+  <button type="button" class="cta" id="gB" style="margin-top:14px;border:0;width:100%;cursor:pointer">Quiero mi ficha de Google ↓</button>
+ </div>
+</div></section>
+
 <section id="precio"><div class="w two">
  <div class="rv">
   <p class="k">Precio claro, sin letra pequeña</p>
@@ -289,6 +350,7 @@ textarea:focus{outline:none;border-color:var(--ve)}
   <div class="incl"><span>Botón de WhatsApp</span><span>Horario y mapa</span><span>Sus reseñas de Google</span><span>2 rondas de cambios</span><span>2 cambios al mes</span><span>Soporte por WhatsApp</span><span>30 min de asesoría</span></div>
   <p class="anual">O pague el año: ₡100.000 por 12 meses.</p>
   <div class="mes" style="background:rgba(250,204,21,.1);border-color:rgba(250,204,21,.4);color:#fde68a">🎬 Videos, también solos: 1 por ₡10.000 · 2 por ₡18.000 · 3 por ₡25.000. Se pagan al entregarlos.</div>
+  <div class="mes" style="background:rgba(59,130,246,.1);border-color:rgba(59,130,246,.45);color:#bfdbfe">📍 Ficha de Google Maps, también sola: ₡12.000 pago único. Mantenerla al día: ₡7.500 al mes, opcional.</div>
  </div></div>
 </div></section>
 
@@ -300,13 +362,14 @@ textarea:focus{outline:none;border-color:var(--ve)}
  </div>
  <form id="f" class="rv" autocomplete="on">
   <p style="font-weight:800;font-size:14px">¿Qué quiere?</p>
-  <div class="quiero"><button type="button" class="qq on" id="qS"><span class="e" id="fE">🏪</span><span><small>Su solución</small><b id="fN"></b></span></button><button type="button" class="qq" id="qV"><span class="e">🎬</span><span><small>Videos</small><b id="qVt">Escoja un lote arriba</b></span></button></div>
+  <div class="quiero q3"><button type="button" class="qq on" id="qS"><span class="e" id="fE">🏪</span><span><small>Su solución</small><b id="fN"></b></span></button><button type="button" class="qq" id="qV"><span class="e">🎬</span><span><small>Videos</small><b id="qVt">Escoja un lote arriba</b></span></button><button type="button" class="qq off" id="qG"><span class="e">📍</span><span><small>Google Maps</small><b>Ficha · ₡12.000</b></span></button></div>
+  <label id="gL" style="display:none">¿Ya sale en Google Maps?<div class="gq" id="gq"><button type="button" data-v="No aparezco">No aparezco</button><button type="button" data-v="Aparezco, pero no está reclamada">Sale, no es mía</button><button type="button" data-v="No sé">No sé</button></div><span style="display:flex;gap:8px;align-items:center;font-weight:600;font-size:13.5px;margin-top:4px"><input type="checkbox" id="gD" style="width:auto"> También que me la mantengan al día (₡7.500 al mes)</span></label>
   <label>Nombre de su negocio<input type="text" id="neg" maxlength="80" placeholder="Ej.: Soda Doña Ana"></label>
   <label id="decL" style="display:none">¿Qué le gustaría que diga el video? <small>Una promoción, un producto, su horario… (opcional)</small><textarea id="dec" maxlength="400" placeholder="Ej.: Que estamos recibiendo encargos para Navidad hasta el 20 de diciembre"></textarea></label>
   <label>¿Dónde lo encuentran? <small>Instagram, Facebook o Google Maps (opcional)</small><input type="text" id="red" maxlength="120" placeholder="Ej.: @sunegocio"></label>
   <button type="button" class="mas" id="masB">+ <b>¿Le interesa algo más?</b> (opcional)</button>
   <div class="ex" id="ex"></div>
-  <button class="cta" type="submit"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Pedir mi muestra</button>
+  <button class="cta" type="submit" id="sub"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg><span id="subT">Pedir mi muestra</span></button>
   <p class="priv" id="tot"></p>
   <p class="priv">Sin compromiso · Nunca le pedimos contraseñas</p>
  </form>
@@ -317,6 +380,7 @@ textarea:focus{outline:none;border-color:var(--ve)}
  <div class="faq rv">
   <details><summary>¿Tengo que pagar antes?</summary><p>No. Primero le hacemos su muestra. Si le gusta, paga la instalación por SINPE Móvil. Si no le gusta, no paga nada.</p></details>
   <details><summary>¿Cómo funcionan los videos?</summary><p>Nos dice qué quiere comunicar y nos manda fotos de sus productos. Le mandamos el guion para que lo apruebe, y en 48 horas tiene su video con 1 ronda de cambios. Lo paga por SINPE cuando se lo entregamos.</p></details>
+  <details><summary>¿Me garantizan salir de primero en Google?</summary><p>No, y nadie se lo puede garantizar: el orden lo decide Google. Lo que hacemos es dejarle la ficha creada o reclamada, completa, con fotos, horario y su WhatsApp, y un QR para pedirles reseñas a sus clientes reales.</p></details>
   <details><summary>¿Necesito saber de computadoras?</summary><p>No. Usted solo comparte su enlace en WhatsApp, Instagram o Facebook, y los pedidos le llegan a su WhatsApp.</p></details>
   <details><summary>¿Y si quiero cambiarle algo?</summary><p>Antes de entregar tiene 2 rondas de cambios gratis. Después, la mensualidad incluye hasta 2 cambios pequeños al mes (precios, horario, fotos o promociones).</p></details>
  </div>
@@ -346,11 +410,11 @@ const T=[
  {e:'🛍️',c:'Otro negocio',s:'Su enlace con botón de WhatsApp',col:'#0891b2',sub:'Lo que vende, precios, horario y mapa',d:'Tienda',
   it:[['👕','Camiseta estampada','₡8.000'],['🧢','Gorra bordada','₡6.500'],['👜','Bolso de tela','₡9.000']],q:'2',tot:'₡16.000',ped:'Hola 👋 Quiero pedir:\n• 2 Camiseta estampada, talla M\n¿Hacen envíos?\nTotal: ₡16.000'}
 ];
-const EX=[['QR impreso para mesas o mostrador (hasta 20 productos)','₡15.000'],['Reservas o citas por formulario','₡10.000'],['Ficha de Google Maps creada u optimizada','₡12.000'],['Dominio propio (.com o .cr)','₡15.000 + el dominio']];
+const EX=[['QR impreso para mesas o mostrador (hasta 20 productos)','₡15.000'],['Reservas o citas por formulario','₡10.000'],['Dominio propio (.com o .cr)','₡15.000 + el dominio']];
 const ES=[['directo','Le habla directo','A su cliente, como el que usted vio'],['problema','Problema y solución','Una historia corta que engancha'],['productos','Muestre sus productos','Lo que vende, con precio en pantalla'],['promo','Promo con "Comente…"','Para que le escriban o comenten']];
 const LO=[[1,'₡10.000',''],[2,'₡18.000','₡9.000 c/u'],[3,'₡25.000','Mejor precio']];
 const OB=['Más pedidos por WhatsApp','Una promoción','Ventas de diciembre','Que me conozcan más'];
-let est=new Set(),lote=0,obj=new Set(),wS=true,wV=false;
+let est=new Set(),lote=0,obj=new Set(),wS=true,wV=false,wG=false,gS='';
 const $=id=>document.getElementById(id);
 const N=(new URLSearchParams(location.search).get('n')||'').trim().slice(0,60);
 if(N){$('para').textContent='Para: '+N;$('para').style.display='block';$('neg').value=N}
@@ -364,18 +428,24 @@ document.querySelectorAll('.es').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;
 document.querySelectorAll('.lo').forEach(b=>b.onclick=()=>setLote(+b.dataset.i+1));
 document.querySelectorAll('.ob').forEach(b=>b.onclick=()=>{const i=+b.dataset.i;obj.has(i)?obj.delete(i):obj.add(i);b.classList.toggle('on',obj.has(i))});
 function setLote(n){lote=n;wV=true;document.querySelectorAll('.lo').forEach((x,k)=>x.classList.toggle('on',k===n-1));upd()}
-$('qS').onclick=()=>{wS=!wS;if(!wS&&!wV)wS=true;upd()};
-$('qV').onclick=()=>{if(!lote){document.getElementById('videos').scrollIntoView({behavior:'smooth'});return}wV=!wV;if(!wS&&!wV)wV=true;upd()};
+$('qS').onclick=()=>{wS=!wS;if(!wS&&!wV&&!wG)wS=true;upd()};
+$('qG').onclick=()=>{wG=!wG;if(!wS&&!wV&&!wG)wG=true;upd()};
+$('gB').onclick=()=>{if(!wG){wG=true;if(!picked&&!lote)wS=false}upd();document.getElementById('pedir').scrollIntoView({behavior:'smooth'})};
+document.querySelectorAll('#gq button').forEach(b=>b.onclick=()=>{gS=b.dataset.v;document.querySelectorAll('#gq button').forEach(x=>x.classList.toggle('on',x===b))});
+$('qV').onclick=()=>{if(!lote){document.getElementById('videos').scrollIntoView({behavior:'smooth'});return}wV=!wV;if(!wS&&!wV&&!wG)wV=true;upd()};
 function upd(){
  const L=lote?LO[lote-1]:null;
  $('qVt').textContent=L?`${L[0]} ${L[0]>1?'videos':'video'} · ${L[1]}`:'Escoja un lote arriba';
  $('qS').classList.toggle('on',wS);$('qS').classList.toggle('off',!wS);$('qV').classList.toggle('on',wV&&!!L);$('qV').classList.toggle('off',!(wV&&L));
  $('decL').style.display=wV&&L?'grid':'none';
+ $('subT').textContent=wS?'Pedir mi muestra':'Enviar mi pedido';
+ $('qG').classList.toggle('on',wG);$('qG').classList.toggle('off',!wG);$('gL').style.display=wG?'grid':'none';$('gq').style.display=wG?'grid':'none';
  $('pvT').innerHTML=L?`Su lote: <b>${L[0]} ${L[0]>1?'videos':'video'} · ${L[1]}</b>${est.size?' · '+[...est].map(i=>ES[i][1]).join(', '):''}`:'';
- const parts=[];if(wS)parts.push('Su solución: ₡25.000 + ₡10.000/mes (si le gusta la muestra)');if(wV&&L)parts.push(`Videos: ${L[1]} al entregar`);
+ const parts=[];if(wS)parts.push('Su solución: ₡25.000 + ₡10.000/mes (si le gusta la muestra)');if(wV&&L)parts.push(`Videos: ${L[1]} al entregar`);if(wG)parts.push('Google Maps: ₡12.000'+($('gD').checked?' + ₡7.500/mes':''));
  $('tot').textContent=parts.join(' · ');
- $('barN').textContent=[wS?T[cur].s:'',wV&&L?`${L[0]} video${L[0]>1?'s':''}`:''].filter(Boolean).join(' + ');
+ $('barN').textContent=[wS?T[cur].s:'',wV&&L?`${L[0]} video${L[0]>1?'s':''}`:'',wG?'Google Maps':''].filter(Boolean).join(' + ');
 }
+$('gD').onchange=upd;
 $('masB').onclick=()=>$('ex').classList.toggle('on');
 document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>pick(+b.dataset.i,true));
 const later=(ms,f)=>timers.push(setTimeout(f,ms));
@@ -418,6 +488,7 @@ $('f').addEventListener('submit',e=>{
  let m=`Hola, vengo del sitio de Ascend Web CR.\n\nNegocio: ${neg}\n${wS||picked?`Tipo: ${t.c}\n`:''}`;
  if(wS){m+=`\nQUIERO MI MUESTRA\nSolución: ${t.s}\n`;if(ex.length)m+=`Me interesa también: ${ex.join('; ')}\n`}
  if(vv){m+=`\nQUIERO VIDEOS\nLote: ${L[0]} video${L[0]>1?'s':''} (${L[1]})\n`;if(est.size)m+=`Estilo: ${[...est].map(i=>ES[i][1]).join(', ')}\n`;if(obj.size)m+=`Para: ${[...obj].map(i=>OB[i]).join(', ')}\n`;const dc=$('dec').value.trim();if(dc)m+=`Que diga: ${dc}\n`}
+ if(wG){m+=`\nQUIERO MI FICHA DE GOOGLE MAPS (₡12.000)\n`;if(gS)m+=`¿Ya sale en Maps?: ${gS}\n`;if($('gD').checked)m+=`También que me la mantengan al día (₡7.500 al mes)\n`}
  if(red)m+=`\nMe encuentran en: ${red}\n`;
  location.href=`https://wa.me/${WA}?text=${encodeURIComponent(m.trim())}`;
 });
