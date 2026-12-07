@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Marea Alta Bar &amp; Restaurante · Bahía Drake, Costa Rica</title>
+<meta name="description" content="Ceviche, sopa de mariscos, pescado al ajillo y casado tradicional, al aire libre con vista a la montaña.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0e7490">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--c1:#0e7490;--c2:#facc15;--bg:#fffaf2;--tx:#0f172a;--mu:#5b6475;--ln:rgba(15,23,42,.1);--card:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--bg);color:var(--tx);line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden;padding-bottom:84px}
+html[data-l="es"] [lang="en"],html[data-l="en"] [lang="es"]{display:none}
+.w{max-width:1080px;margin:0 auto;padding:0 16px}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;letter-spacing:-.02em;line-height:1.05}
+header{position:sticky;top:0;z-index:20;background:rgba(255,250,242,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--ln)}
+header .w{display:flex;align-items:center;gap:10px;height:58px}
+.logo{font-family:Fraunces;font-weight:800;font-size:20px;display:flex;gap:8px;align-items:center;min-width:0}
+.logo i{font-style:normal;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--c1),var(--c2));font-size:18px;flex:none}
+.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lg{margin-left:auto;display:flex;border:1px solid var(--ln);border-radius:99px;overflow:hidden;flex:none}
+.lg button{border:0;background:transparent;font:800 13px "Plus Jakarta Sans";padding:7px 11px;cursor:pointer;color:var(--mu)}
+.lg button.on{background:var(--tx);color:#fff}
+.hero{position:relative;color:#fff;overflow:hidden;background:linear-gradient(180deg,var(--c1) 0%,color-mix(in srgb,var(--c1) 60%,#000) 100%)}
+.hero .sun{position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,var(--c2) 0%,transparent 68%);opacity:.75}
+.hero .w{position:relative;padding-top:42px;padding-bottom:120px}
+.kick{display:inline-flex;gap:6px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);padding:6px 12px;border-radius:99px;font-weight:800;font-size:12.5px;letter-spacing:.03em}
+.hero h1{font-size:clamp(36px,10vw,64px);margin-top:14px;max-width:720px}
+.hero p.lead{font-size:17px;margin-top:12px;max-width:600px;color:rgba(255,255,255,.92)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:14px;padding:14px 18px;font:800 15.5px "Plus Jakarta Sans";cursor:pointer;text-decoration:none}
+.btn.wa{background:#25d366;color:#05371b}
+.btn.gh{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:90px}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:-58px;position:relative;z-index:2}
+.chips li{background:var(--card);border:1px solid var(--ln);box-shadow:0 8px 24px -14px rgba(0,0,0,.35);border-radius:99px;padding:9px 14px;font-weight:700;font-size:13.5px}
+section{padding:44px 0 8px}
+.h2{font-size:clamp(28px,7vw,40px)}
+.sub{color:var(--mu);margin-top:6px}
+.grid{display:grid;gap:14px;margin-top:20px}
+@media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+.tc{display:flex;gap:14px;background:var(--card);border:1px solid var(--ln);border-radius:22px;padding:16px;box-shadow:0 10px 30px -22px rgba(0,0,0,.4)}
+.ti{flex:none;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;font-size:30px;background:color-mix(in srgb,var(--c1) 14%,#fff)}
+.tb{flex:1;min-width:0}
+.tb h3{font-size:20px}
+.tb p{color:var(--mu);font-size:14.5px;margin-top:4px}
+.tf{display:flex;align-items:center;gap:10px;margin-top:10px}
+.pr{font-weight:800;font-size:16px}
+.pr.q{font-size:13px;color:var(--mu);font-weight:700}
+.bk{margin-left:auto;border:0;background:var(--tx);color:#fff;font:800 14px "Plus Jakarta Sans";padding:10px 14px;border-radius:12px;cursor:pointer}
+.form{background:var(--card);border:1px solid var(--ln);border-radius:24px;padding:20px;margin-top:20px;display:grid;gap:12px}
+@media(min-width:760px){.form{grid-template-columns:1fr 1fr} .form .full{grid-column:1/-1}}
+label{font-weight:800;font-size:13px;display:grid;gap:6px}
+input,select,textarea{font:600 16px "Plus Jakarta Sans";padding:12px;border:1.5px solid var(--ln);border-radius:12px;background:#fff;color:var(--tx);width:100%}
+.form .btn.wa{justify-content:center;font-size:17px}
+.note{font-size:13px;color:var(--mu)}
+.rv{margin-top:18px;background:color-mix(in srgb,var(--c2) 14%,#fff);border-radius:20px;padding:16px}
+.rv .st{color:#d97706;letter-spacing:2px}
+.rv p{font-weight:700;margin-top:4px}
+.donde{display:grid;gap:16px}
+@media(min-width:760px){.donde{grid-template-columns:1fr 1fr}}
+.dato{margin-top:10px;font-size:15px}
+.dato b{display:block;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--mu)}
+iframe{width:100%;height:260px;border:0;border-radius:20px}
+.muestra{margin:34px 0 10px;text-align:center;font-size:12.5px;color:var(--mu);border:1px dashed var(--ln);border-radius:14px;padding:10px}
+.flota{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#05371b;border-radius:99px;padding:13px 18px;font-weight:800;text-decoration:none;box-shadow:0 12px 30px -10px rgba(0,0,0,.5);display:flex;gap:8px;align-items:center}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo"><i>🐟</i><span>Marea Alta</span></div>
+<div class="lg"><button data-l="es" class="on">ES</button><button data-l="en">EN</button></div></div></header>
+<div class="hero"><div class="sun"></div><div class="w">
+<span class="kick">📍 Bahía Drake, Costa Rica</span>
+<h1><span lang="es">Mariscos y comida típica en Bahía Drake</span><span lang="en">Seafood and Costa Rican food in Drake Bay</span></h1>
+<p class="lead"><span lang="es">Ceviche, sopa de mariscos, pescado al ajillo y casado tradicional, al aire libre con vista a la montaña.</span><span lang="en">Ceviche, seafood soup, garlic fish and traditional casado, outdoors with mountain views.</span></p>
+<div class="cta"><a class="btn wa" href="#reservar">💬 <span lang="es">Reservar por WhatsApp</span><span lang="en">Book on WhatsApp</span></a><a class="btn gh" href="#oferta"><span lang="es">Ver el menú</span><span lang="en">See the menu</span></a></div>
+</div><svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 50c160 30 320 40 480 20S800 10 960 30s320 40 480 10v50H0z" fill="var(--bg)"/></svg></div>
+<div class="w"><ul class="chips"><li>⭐ <span lang="es">Google 4,4 · 326 reseñas</span><span lang="en">Google 4.4 · 326 reviews</span></li><li>🦉 <span lang="es">TripAdvisor 4,5</span><span lang="en">TripAdvisor 4.5</span></li><li>🌿 <span lang="es">Al aire libre</span><span lang="en">Open-air</span></li></ul></div>
+
+<section id="oferta"><div class="w">
+<h2 class="h2"><span lang="es">Del menú</span><span lang="en">From the menu</span></h2>
+<p class="sub"><span lang="es">Pregunte precios o reserve su mesa por WhatsApp.</span><span lang="en">Ask for prices or book your table on WhatsApp.</span></p>
+<div class="grid"><article class="tc"><div class="ti">🍋</div><div class="tb">
+<h3><span lang="es">Ceviche</span><span lang="en">Ceviche</span></h3></div></article><article class="tc"><div class="ti">🍲</div><div class="tb">
+<h3><span lang="es">Sopa de mariscos</span><span lang="en">Seafood soup</span></h3></div></article><article class="tc"><div class="ti">🐟</div><div class="tb">
+<h3><span lang="es">Filete de pescado al ajillo y pescado del día</span><span lang="en">Garlic fish fillet and catch of the day</span></h3></div></article><article class="tc"><div class="ti">🍛</div><div class="tb">
+<h3><span lang="es">Casado tradicional</span><span lang="en">Traditional casado</span></h3></div></article><article class="tc"><div class="ti">🍟</div><div class="tb">
+<h3><span lang="es">Fish and chips especial</span><span lang="en">Special fish and chips</span></h3></div></article><article class="tc"><div class="ti">🍍</div><div class="tb">
+<h3><span lang="es">Nachos, guacamole y piña colada con helado</span><span lang="en">Nachos, guacamole and piña colada with ice cream</span></h3></div></article></div>
+</div></section>
+
+<section id="reservar"><div class="w">
+<h2 class="h2"><span lang="es">Reserve en 1 minuto</span><span lang="en">Book in 1 minute</span></h2>
+<p class="sub"><span lang="es">Sin pagar nada aquí: le confirmamos disponibilidad por WhatsApp.</span><span lang="en">No payment here: we confirm availability on WhatsApp.</span></p>
+<form class="form" id="fm">
+<label class="full"><span lang="es">¿Qué le interesa?</span><span lang="en">What are you interested in?</span><select id="fo"><option value="f0" data-es="Reservar mesa" data-en="Book a table">Reservar mesa</option></select></label>
+<label><span lang="es">Fecha</span><span lang="en">Date</span><input type="date" id="fd" required></label>
+<label><span lang="es">Personas</span><span lang="en">People</span><input type="number" id="fp" min="1" value="2" required></label>
+<label class="full"><span lang="es">Su nombre</span><span lang="en">Your name</span><input id="fn" autocomplete="name" required></label>
+<label class="full"><span lang="es">Comentario (opcional)</span><span lang="en">Comment (optional)</span><textarea id="fc" rows="2"></textarea></label>
+<button class="btn wa full" type="submit">💬 <span lang="es">Enviar por WhatsApp</span><span lang="en">Send on WhatsApp</span></button>
+</form></div></section>
+
+<section><div class="w donde"><div>
+<h2 class="h2"><span lang="es">Cómo llegar</span><span lang="en">How to find us</span></h2><p class="dato"><b><span lang="es">Dónde</span><span lang="en">Where</span></b><span lang="es">Agujitas de Drake, Península de Osa</span><span lang="en">Agujitas, Drake Bay, Osa Peninsula</span></p><p class="dato"><b><span lang="es">Horario</span><span lang="en">Hours</span></b><span lang="es">12:00 m. d. a 9:00 p. m. · Martes cerrado</span><span lang="en">Noon to 9:00 p.m. · Closed Tuesdays</span></p>
+</div><iframe loading="lazy" title="Mapa" src="https://www.google.com/maps?q=Marea%20Alta%2C%20Drake%20Bay%2C%20Costa%20Rica&output=embed"></iframe></div>
+<div class="w"><div class="muestra"><span lang="es">Página de muestra hecha para <b>Marea Alta Bar &amp; Restaurante</b> · Si le gusta, es suya</span><span lang="en">Sample page made for <b>Marea Alta Bar &amp; Restaurante</b></span></div></div></section>
+
+<a class="flota" href="https://wa.me/50683352206" id="fl">💬 WhatsApp</a>
+<script>
+const N="Marea Alta Bar & Restaurante";const R=document.documentElement;let L='es';
+function setL(l){L=l;R.dataset.l=l;R.lang=l;document.querySelectorAll('.lg button').forEach(b=>b.classList.toggle('on',b.dataset.l==l));
+document.querySelectorAll('#fo option').forEach(o=>o.textContent=o.dataset[l]);try{localStorage.setItem('lang',l)}catch(e){}}
+document.querySelectorAll('.lg button').forEach(b=>b.onclick=()=>setL(b.dataset.l));
+let pl='es';try{pl=localStorage.getItem('lang')||((navigator.language||'es').startsWith('es')?'es':'en')}catch(e){}setL(pl);
+const fd=document.getElementById('fd');fd.min=new Date().toISOString().slice(0,10);
+document.querySelectorAll('.bk').forEach(b=>b.onclick=()=>{document.getElementById('fo').value=b.dataset.i;document.getElementById('reservar').scrollIntoView({behavior:'smooth'});});
+document.getElementById('fm').onsubmit=e=>{e.preventDefault();const o=document.getElementById('fo').selectedOptions[0];
+const fv=fd.value.split('-').reverse().join('/');const m=L=='es'?`Hola ${N} 👋 Vengo de su página:\n• ${o.dataset.es}\n• Fecha: ${fv}\n• Personas: ${fp.value}\n• Nombre: ${fn.value}`+(fc.value?`\n• Nota: ${fc.value}`:''):
+`Hi ${N} 👋 Booking request:\n• ${o.dataset.en}\n• Date: ${fv}\n• People: ${fp.value}\n• Name: ${fn.value}`+(fc.value?`\n• Note: ${fc.value}`:'');
+location.href='https://wa.me/50683352206?text='+encodeURIComponent(m);};
+</script>
+</body>
+</html>
